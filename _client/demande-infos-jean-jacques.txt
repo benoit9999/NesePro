@@ -2,7 +2,7 @@ Salut Jean-Jacques !
 
 Encore merci pour ta confiance, content que la démo t'ait plu. Pour passer à la version finale du site, j'ai besoin de quelques infos. Pas besoin de tout envoyer d'un coup : réponds au fur et à mesure, par écrit ou en vocal, comme ça t'arrange. Les points marqués (prioritaire) sont les plus urgents pour la mise en ligne.
 
-Tu peux suivre l'avancée du site à tout moment sur ce lien : [LIEN]
+Tu peux suivre l'avancée du site à tout moment sur ce lien : https://benoit9999.github.io/NesePro/
 
 *1. L'entreprise*
 1.1 (prioritaire) Comment tu veux que le nom soit écrit : « Nese Pro », « NesePro » ou « NESE PRO » ?
