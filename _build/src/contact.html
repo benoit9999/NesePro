@@ -1,0 +1,132 @@
+
+<section class="page-hero">
+  <div class="page-hero__frame on-dark">
+    <div class="container page-hero__grid">
+      <div>
+        <nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a>{{ico:chevron}}<span>Contact</span></nav>
+        <h1><span class="split-line"><span>Parlons de</span></span><span class="split-line"><span style="--d:.1s"><em>votre intérieur.</em></span></span></h1>
+        <p class="lead" data-reveal style="--d:.2s">Un devis gratuit, une question, une demande particulière ? Remplissez le formulaire en 1 minute : une vraie personne vous répond sous 24 h.</p>
+        <div class="page-hero__ctas" data-reveal style="--d:.3s">
+          <a class="btn btn--butter" href="#devis">Mon devis gratuit <span class="btn__icon">{{ico:arrow}}</span></a>
+          <a class="btn btn--ghost-light" href="tel:{{PHONE_TEL}}">{{ico:phone}} {{PHONE}}</a>
+        </div>
+      </div>
+      <div class="page-hero__media" data-reveal="scale" style="--d:.15s">
+        <div class="arch"><img src="{{U:photo-1713110824336-f78c320dcf8e:900}}" alt="Plumeau dépoussiérant un plan de travail" fetchpriority="high"></div>
+        <div class="chip-float chip-float--a"><span class="mini-feat__ico">{{ico:clock}}</span><div><b>Réponse sous 24 h</b><span>Du lundi au samedi</span></div></div>
+        <div class="chip-float chip-float--b"><span class="mini-feat__ico">{{ico:lock}}</span><div><b>Sans engagement</b><span>Devis 100 % gratuit</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="devis" aria-label="Formulaire de devis et coordonnées">
+  <div class="container contact__grid">
+
+    <form class="form-card" data-wizard data-reveal novalidate>
+      <div class="form-body">
+        <span class="wizard__steplabel">Étape 1 sur 3</span>
+        <h2 style="margin-top:6px">Votre devis gratuit</h2>
+        <div class="wizard__progress" aria-hidden="true"><span></span><span></span><span></span></div>
+
+        <fieldset class="wstep" style="border:0;padding:0;margin:0">
+          <legend class="sr-only">Service</legend>
+          <h3>Quel service vous intéresse&nbsp;?</h3>
+          <div class="opt-cards">
+            <div class="opt"><input type="radio" name="w-svc" id="w1" required><label for="w1">{{ico:home}}<b>Ménage régulier</b><span>Hebdo ou bimensuel</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w2" required><label for="w2">{{ico:sparkle}}<b>Grand nettoyage</b><span>En profondeur</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w3" required><label for="w3">{{ico:shirt}}<b>Repassage</b><span>À domicile</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w4" required><label for="w4">{{ico:window}}<b>Vitres</b><span>Intérieur &amp; extérieur</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w5" required><label for="w5">{{ico:key}}<b>Fin de bail</b><span>Kot, appart, maison</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w6" required><label for="w6">{{ico:roller}}<b>Après travaux</b><span>Fin de chantier</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w7" required><label for="w7">{{ico:building}}<b>Bureaux</b><span>&amp; commerces</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w8" required><label for="w8">{{ico:chat}}<b>Autre</b><span>Une question ?</span></label></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="wstep" style="border:0;padding:0;margin:0">
+          <legend class="sr-only">Votre espace</legend>
+          <h3>Parlez-nous de votre espace</h3>
+          <div class="form-grid" style="margin-top:0">
+            <div class="field field--full">
+              <span class="label">Type de lieu *</span>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="w-place" required><span>Kot / studio</span></label>
+                <label class="chip"><input type="radio" name="w-place" required><span>Appartement</span></label>
+                <label class="chip"><input type="radio" name="w-place" required><span>Maison</span></label>
+                <label class="chip"><input type="radio" name="w-place" required><span>Bureau / commerce</span></label>
+              </div>
+            </div>
+            <div class="field field--boxed">
+              <label for="w-surf">Surface approximative</label>
+              <select id="w-surf"><option>Moins de 50 m²</option><option selected>50 à 100 m²</option><option>100 à 150 m²</option><option>150 à 250 m²</option><option>Plus de 250 m²</option></select>
+            </div>
+            <div class="field field--boxed">
+              <label for="w-date">Date de début souhaitée</label>
+              <input id="w-date" type="date">
+            </div>
+            <div class="field field--full">
+              <span class="label">Fréquence</span>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="w-freq"><span>Une fois</span></label>
+                <label class="chip"><input type="radio" name="w-freq"><span>Toutes les 2 semaines</span></label>
+                <label class="chip"><input type="radio" name="w-freq" checked><span>Chaque semaine</span></label>
+                <label class="chip"><input type="radio" name="w-freq"><span>À définir ensemble</span></label>
+              </div>
+            </div>
+            <div class="field field--boxed field--full"><label for="w-msg">Vos priorités, vos questions (facultatif)</label><textarea id="w-msg" placeholder="ex. 2 enfants, un chat, priorité à la cuisine et aux salles de bain…"></textarea></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="wstep" style="border:0;padding:0;margin:0">
+          <legend class="sr-only">Coordonnées</legend>
+          <h3>Comment vous joindre&nbsp;?</h3>
+          <div class="form-grid" style="margin-top:0">
+            <div class="field field--boxed"><label for="w-fn">Prénom *</label><input id="w-fn" required autocomplete="given-name"></div>
+            <div class="field field--boxed"><label for="w-ln">Nom *</label><input id="w-ln" required autocomplete="family-name"></div>
+            <div class="field field--boxed"><label for="w-tel">Téléphone *</label><input id="w-tel" type="tel" required autocomplete="tel" placeholder="04xx xx xx xx"></div>
+            <div class="field field--boxed"><label for="w-mail">E-mail *</label><input id="w-mail" type="email" required autocomplete="email" placeholder="vous@exemple.be"></div>
+            <div class="field field--boxed"><label for="w-zip">Code postal *</label><input id="w-zip" inputmode="numeric" maxlength="4" required autocomplete="postal-code" placeholder="1348"></div>
+            <div class="field field--boxed"><label for="w-city">Commune</label><input id="w-city" autocomplete="address-level2" placeholder="Louvain-la-Neuve"></div>
+            <div class="field field--full">
+              <span class="label">On vous recontacte plutôt par…</span>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="w-pref" checked><span>{{ico:phone}} Téléphone</span></label>
+                <label class="chip"><input type="radio" name="w-pref"><span>{{ico:mail}} E-mail</span></label>
+                <label class="chip"><input type="radio" name="w-pref"><span>{{ico:chat}} WhatsApp</span></label>
+              </div>
+            </div>
+            <label class="check field--full"><input type="checkbox" required><span>J'accepte que Nese Pro utilise ces informations pour me recontacter au sujet de ma demande. *</span></label>
+          </div>
+        </fieldset>
+
+        <p class="wizard__error" aria-live="polite"></p>
+        <div class="wizard__nav">
+          <button type="button" class="wizard__back">{{ico:arrow}} Retour</button>
+          <button type="submit" class="btn wizard__next"><span class="btn__label">Continuer</span> <span class="btn__icon">{{ico:arrow}}</span></button>
+        </div>
+      </div>
+      <div class="form-success" role="status">
+        <div class="form-success__icon">{{ico:check}}</div>
+        <h3>Demande bien reçue&nbsp;!</h3>
+        <p>Merci ! Un membre de l'équipe Nese Pro vous recontacte sous 24 h pour affiner votre devis — et planifier, si vous le souhaitez, une visite gratuite.</p>
+        <a class="btn btn--butter" href="index.html" style="margin-top:26px">Retour à l'accueil <span class="btn__icon">{{ico:arrow}}</span></a>
+      </div>
+    </form>
+
+    <aside class="info-stack" data-reveal style="--d:.1s">
+      <a class="info-card" href="tel:{{PHONE_TEL}}"><span class="ico-box">{{ico:phone}}</span><div><small>Appelez-nous</small><b>{{PHONE}}</b></div></a>
+      <a class="info-card" href="mailto:{{EMAIL}}"><span class="ico-box">{{ico:mail}}</span><div><small>Écrivez-nous</small><b>{{EMAIL}}</b></div></a>
+      <a class="info-card" href="https://www.google.com/maps/search/?api=1&amp;query=Rue+Achille+Chav%C3%A9e+1+1348+Ottignies-Louvain-la-Neuve" target="_blank" rel="noopener"><span class="ico-box">{{ico:pin}}</span><div><small>Nos bureaux</small><b>Rue Achille Chavée 1</b><br><span class="muted small">1348 Ottignies-Louvain-la-Neuve</span></div></a>
+      <div class="info-card info-card--pine">
+        <small>Horaires du service client</small>
+        <div class="hours">
+          <div><span>Lundi – vendredi</span><b>8 h – 18 h</b></div>
+          <div><span>Samedi</span><b>9 h – 13 h</b></div>
+          <div><span>Dimanche</span><b>Fermé</b></div>
+        </div>
+      </div>
+      <div class="map"><iframe title="Carte : Nese Pro, Rue Achille Chavée 1, Ottignies-Louvain-la-Neuve" src="https://www.google.com/maps?q=Rue+Achille+Chav%C3%A9e+1,+1348+Ottignies-Louvain-la-Neuve&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </aside>
+  </div>
+</section>

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="fr-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarifs & simulateur de prix — Nese Pro</title>
+<meta name="description" content="Des tarifs clairs, sans frais cachés. Estimez le prix de votre ménage en 30 secondes avec le simulateur Nese Pro.">
+<meta name="theme-color" content="#0B3B33">
+<meta property="og:title" content="Tarifs & simulateur de prix — Nese Pro">
+<meta property="og:description" content="Des tarifs clairs, sans frais cachés. Estimez le prix de votre ménage en 30 secondes avec le simulateur Nese Pro.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="tarifs">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol><symbol id="i-arrow-ur" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></symbol><symbol id="i-sparkle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M12 2c.8 5.5 4.5 9.2 10 10-5.5.8-9.2 4.5-10 10-.8-5.5-4.5-9.2-10-10 5.5-.8 9.2-4.5 10-10z"/></symbol><symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol><symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="m3 7 9 6 9-6"/></symbol><symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 7v5l3.5 2"/></symbol><symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></symbol><symbol id="i-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></symbol><symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="2"/><path d="M9 21.5v-4h6v4M8.5 7h.01M12 7h.01M15.5 7h.01M8.5 11h.01M12 11h.01M15.5 11h.01M8.5 15h.01M15.5 15h.01"/></symbol><symbol id="i-iron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18l-1.6-6.2A3.5 3.5 0 0 0 16 9.2H10A7 7 0 0 0 3 16z"/><path d="M9 9.2V6.5A1.5 1.5 0 0 1 10.5 5H18"/></symbol><symbol id="i-window" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3" width="17" height="18" rx="2"/><path d="M12 3v18M3.5 12h17"/></symbol><symbol id="i-box" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21 8-9-5-9 5v8l9 5 9-5z"/><path d="m3 8 9 5 9-5M12 13v8"/></symbol><symbol id="i-roller" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="15" height="6" rx="2"/><path d="M18 6h2.5v5.5H11V15"/><rect x="9" y="15" width="4" height="6.5" rx="1"/></symbol><symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6"/></symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol><symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-user-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="7" r="4"/><path d="M2 21v-2a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v2"/><path d="m16 11 2 2 4-4"/></symbol><symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4.5" width="18" height="17" rx="2"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></symbol><symbol id="i-euro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 7a7 7 0 1 0 0 10M4 10h10M4 14h10"/></symbol><symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10"/></symbol><symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6 6 18"/></symbol><symbol id="i-spray" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 10h6l1 11H8z"/><path d="M10.5 10V6.5h3V10M13.5 6.5H17l2-2"/><path d="M19.5 8h.01M21 10.5h.01M21 5.5h.01"/></symbol><symbol id="i-smile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M8 14s1.5 2 4 2 4-2 4-2M9 9.5h.01M15 9.5h.01"/></symbol><symbol id="i-car" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17H3v-4l2-5.5h14L21 13v4h-2"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M9.5 17h5M3 13h18"/></symbol><symbol id="i-grad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9.5 12 4.5 2 9.5l10 5z"/><path d="M6 11.5V16c3 2.2 9 2.2 12 0v-4.5M22 9.5V15"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.4L21 8"/><path d="M21 3v5h-5"/></symbol><symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.8-9.8M16 7l3 3M18.5 4.5l2 2"/></symbol><symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9.5 4.5 4h15L21 9.5"/><path d="M3 9.5a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12.5V20h14v-7.5M10 20v-5h4v5"/></symbol><symbol id="i-bath" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h18v3a5 5 0 0 1-5 5H8a5 5 0 0 1-5-5z"/><path d="M6 12V5.5A2.5 2.5 0 0 1 8.5 3c1.2 0 2.2.8 2.5 2M7 20l-1 1.5M17 20l1 1.5"/></symbol><symbol id="i-oven" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 8h18"/><rect x="7" y="11" width="10" height="6.5" rx="1"/><path d="M7 5.5h.01M10 5.5h.01"/></symbol><symbol id="i-fridge" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2.5" width="14" height="19" rx="2"/><path d="M5 10h14M8.5 6v1.5M8.5 13v3"/></symbol><symbol id="i-paw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="4.5" r="2"/><circle cx="18" cy="8.5" r="2"/><circle cx="4" cy="8.5" r="2"/><path d="M8 14.5a4 4 0 0 1 7 0l1.5 2.6a2.5 2.5 0 0 1-2.9 3.6c-1-.3-1.8-.5-2.6-.5s-1.6.2-2.6.5a2.5 2.5 0 0 1-2.9-3.6z"/></symbol><symbol id="i-shirt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 6.6 16 3.5a4 4 0 0 1-8 0L3.6 6.6a1 1 0 0 0-.4 1.1l1 3a1 1 0 0 0 1.2.6L7 10.8V20a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-9.2l1.6.5a1 1 0 0 0 1.2-.6l1-3a1 1 0 0 0-.4-1.1z"/></symbol><symbol id="i-sofa" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3"/><path d="M2 16a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-4a2 2 0 0 0-4 0v1.5H6V12a2 2 0 0 0-4 0z"/><path d="M5 18v2M19 18v2"/></symbol><symbol id="i-drag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 7-5 5 5 5M15 7l5 5-5 5"/></symbol><symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7z"/></symbol><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol><symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol><symbol id="i-award" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.5" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></symbol><symbol id="i-broom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m19.5 2.5-7.2 7.2"/><path d="M14.5 12.2 11.8 9.5c-2.3-.7-4.7.3-5.9 2.4L3 17l4 4 5.1-2.9c2.1-1.2 3.1-3.6 2.4-5.9z"/><path d="m7.5 14.5 2 2"/></symbol><symbol id="i-bubbles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="14" r="6.5"/><circle cx="18" cy="6" r="3.5"/><path d="M5.8 11.6a3.6 3.6 0 0 1 2.4-2.1"/></symbol><symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol><symbol id="i-route" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol><symbol id="i-instagram" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></symbol><symbol id="i-facebook" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol><symbol id="i-linkedin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol><symbol id="i-thumb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v11M15 5.9 14 10h5.8a2 2 0 0 1 1.9 2.6l-2.3 7A2 2 0 0 1 17.5 21H4a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1h2.8a2 2 0 0 0 1.8-1.1L12 2a3.1 3.1 0 0 1 3 3.9z"/></symbol><symbol id="logo-mark" viewBox="0 0 40 40"><circle cx="17" cy="23" r="15" fill="#FFE8A3"/><circle cx="33" cy="7.5" r="4.5" fill="none" stroke="#FFE8A3" stroke-width="2.2"/><path d="M17 13c.7 5 3.3 8.3 8.5 10-5.2 1.7-7.8 5-8.5 10-.7-5-3.3-8.3-8.5-10 5.2-1.7 7.8-5 8.5-10z" fill="#0B3B33"/><path d="M7.2 19.4a10.6 10.6 0 0 1 5.2-6.3" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none" opacity=".85"/></symbol></defs></svg>
+<a class="sr-only" href="#main">Aller au contenu</a>
+<header class="header">
+  <div class="header__bar">
+    <a href="index.html" class="logo" aria-label="Nese Pro — accueil"><svg aria-hidden="true"><use href="#logo-mark"/></svg><span>Nese<em>pro</em></span></a>
+    <nav class="nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="services.html">Services</a><a href="tarifs.html" aria-current="page">Tarifs</a><a href="a-propos.html">À propos</a><a href="recrutement.html">Jobs</a><a href="contact.html">Contact</a></nav>
+    <div class="header__actions">
+      <a class="header__phone" href="tel:+32470000000"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span>0470 00 00 00</span></a>
+      <a class="btn btn--butter" href="contact.html">Devis gratuit <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
+      <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+<div class="mnav" aria-label="Menu mobile">
+  <nav class="mnav__links"><a href="index.html">Accueil<svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a><a href="services.html">Services<svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a><a href="tarifs.html" aria-current="page">Tarifs<svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a><a href="a-propos.html">À propos<svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a><a href="recrutement.html">Jobs<svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a><a href="contact.html">Contact<svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></nav>
+  <div class="mnav__foot">
+    <a class="btn btn--butter" href="contact.html">Demander mon devis gratuit <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
+    <a class="btn btn--ghost-light" href="tel:+32470000000"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg> 0470 00 00 00</a>
+  </div>
+</div>
+<main id="main">
+
+<section class="page-hero">
+  <div class="page-hero__frame on-dark">
+    <div class="container page-hero__grid">
+      <div>
+        <nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><svg class="i" aria-hidden="true"><use href="#i-chevron"/></svg><span>Tarifs</span></nav>
+        <h1><span class="split-line"><span>Le juste prix,</span></span><span class="split-line"><span style="--d:.1s"><em>sans petites lignes.</em></span></span></h1>
+        <p class="lead" data-reveal style="--d:.2s">Pas de frais de dossier, pas de déplacement facturé, pas d'engagement de durée. Vous payez les heures prestées, point.</p>
+        <div class="page-hero__ctas" data-reveal style="--d:.3s">
+          <a class="btn btn--butter" href="#simulateur">Estimer mon prix <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+          <a class="btn btn--ghost-light" href="contact.html">Devis personnalisé</a>
+        </div>
+      </div>
+      <div class="page-hero__media" data-reveal="scale" style="--d:.15s">
+        <div class="arch"><img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=900&q=80" alt="Vaporisateur jaune sur fond menthe" fetchpriority="high"></div>
+        <div class="chip-float chip-float--a"><span class="mini-feat__ico"><svg class="i" aria-hidden="true"><use href="#i-euro"/></svg></span><div><b>Dès 27 € / heure</b><span>Formule hebdomadaire</span></div></div>
+        <div class="chip-float chip-float--b"><span class="mini-feat__ico"><svg class="i" aria-hidden="true"><use href="#i-gift"/></svg></span><div><b>−20 %</b><span>sur le 1er grand nettoyage</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SIMULATEUR ===================== -->
+<section class="section" id="simu" aria-labelledby="sim-title">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__text" data-reveal>
+        <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg> Simulateur</span>
+        <h2 class="h2" id="sim-title">Estimez votre prix <em>en 30 secondes.</em></h2>
+      </div>
+      <p class="lead" data-reveal style="--d:.1s;max-width:420px">Jouez avec les options : l'estimation se met à jour en direct. Le prix final est confirmé après un court échange.</p>
+    </div>
+
+    <form class="sim" id="simulateur" onsubmit="return false" aria-label="Simulateur de prix">
+      <div class="sim__panel" data-reveal>
+        <div class="sim__group">
+          <h3><span class="n">1</span> Votre logement</h3>
+          <div class="opt-cards">
+            <div class="opt"><input type="radio" name="home" id="h-kot" value="kot"><label for="h-kot"><svg class="i" aria-hidden="true"><use href="#i-key"/></svg><b>Kot / studio</b><span>≈ 20 m²</span></label></div>
+            <div class="opt"><input type="radio" name="home" id="h-app" value="appart" checked><label for="h-app"><svg class="i" aria-hidden="true"><use href="#i-building"/></svg><b>Appartement</b><span>≈ 70 m²</span></label></div>
+            <div class="opt"><input type="radio" name="home" id="h-mai" value="maison"><label for="h-mai"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg><b>Maison</b><span>≈ 130 m²</span></label></div>
+            <div class="opt"><input type="radio" name="home" id="h-vil" value="villa"><label for="h-vil"><svg class="i" aria-hidden="true"><use href="#i-sofa"/></svg><b>Grande maison</b><span>200 m² et +</span></label></div>
+          </div>
+          <div style="margin-top:26px">
+            <label class="label" for="sim-surface" style="font-size:14px;font-weight:500">Surface habitable</label>
+            <div class="range-row"><input class="range" type="range" id="sim-surface" min="15" max="300" step="5" value="70"><output id="sim-surface-out">70 m²</output></div>
+            <div class="range-scale"><span>15 m²</span><span>150 m²</span><span>300 m²</span></div>
+          </div>
+          <div class="inline-row" style="margin-top:12px">
+            <span>Salles de bain / salles d'eau</span>
+            <div class="stepper"><button type="button" data-step-btn="-1" aria-label="Moins">−</button><output id="sim-baths-out">1</output><input type="hidden" id="sim-baths" value="1"><button type="button" data-step-btn="1" aria-label="Plus">+</button></div>
+          </div>
+        </div>
+
+        <div class="sim__group">
+          <h3><span class="n">2</span> Fréquence</h3>
+          <div class="opt-cards opt-cards--3">
+            <div class="opt"><input type="radio" name="freq" id="f-once" value="once"><label for="f-once"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg><b>Une fois</b><span>32 € / heure</span></label></div>
+            <div class="opt"><input type="radio" name="freq" id="f-bi" value="bi"><label for="f-bi"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg><b>Toutes les 2 sem.</b><span>29 € / heure</span></label><span class="save">−9 %</span></div>
+            <div class="opt"><input type="radio" name="freq" id="f-w" value="weekly" checked><label for="f-w"><svg class="i" aria-hidden="true"><use href="#i-refresh"/></svg><b>Chaque semaine</b><span>27 € / heure</span></label><span class="save">−16 %</span></div>
+          </div>
+        </div>
+
+        <div class="sim__group">
+          <h3><span class="n">3</span> Options</h3>
+          <div class="toggles">
+            <label class="tgl"><span>Repassage<small>+ 1 h</small></span><input type="checkbox" data-hours="1"><span class="sw"></span></label>
+            <label class="tgl"><span>Vitres intérieures<small>+ 1 h</small></span><input type="checkbox" data-hours="1"><span class="sw"></span></label>
+            <label class="tgl"><span>Intérieur du four<small>+ 30 min</small></span><input type="checkbox" data-hours=".5"><span class="sw"></span></label>
+            <label class="tgl"><span>Intérieur du frigo<small>+ 30 min</small></span><input type="checkbox" data-hours=".5"><span class="sw"></span></label>
+            <label class="tgl"><span>Placards &amp; armoires<small>+ 1 h</small></span><input type="checkbox" data-hours="1"><span class="sw"></span></label>
+            <label class="tgl"><span>Animaux à la maison<small>+ 30 min</small></span><input type="checkbox" data-hours=".5"><span class="sw"></span></label>
+          </div>
+        </div>
+      </div>
+
+      <aside class="sim__result" data-reveal style="--d:.1s" aria-live="polite">
+        <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-euro"/></svg> Votre estimation</span>
+        <p style="color:rgba(255,255,255,.65);font-size:15px;margin-bottom:6px">Prix par passage</p>
+        <div class="sim__big"><span id="sim-price">0</span><small>€ TVAC</small></div>
+        <div class="sim__lines">
+          <div><span>Fréquence</span><b id="sim-freq">—</b></div>
+          <div><span>Durée estimée</span><b id="sim-hours">—</b></div>
+          <div><span>Tarif horaire</span><b id="sim-rate">—</b></div>
+          <div><span>Budget mensuel</span><b id="sim-month">—</b></div>
+          <div><span>Économie vs ponctuel</span><b id="sim-save">—</b></div>
+        </div>
+        <a class="btn btn--butter btn--block" href="contact.html">Recevoir ce devis <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
+        <p class="sim__fine">Estimation indicative pour un logement standard. Le prix définitif est confirmé gratuitement après un court échange avec notre équipe.</p>
+      </aside>
+    </form>
+  </div>
+</section>
+
+<!-- ===================== FORMULES ===================== -->
+<section class="section section--pine section--round" aria-labelledby="price-title">
+  <div class="container" style="position:relative;z-index:2">
+    <div class="section-head section-head--center" data-reveal>
+      <div class="section-head__text">
+        <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-euro"/></svg> Formules</span>
+        <h2 class="h2" id="price-title">Choisissez votre rythme, <em>on s'occupe du reste.</em></h2>
+        <p class="lead">Déplacement, assurance et suivi compris. Vous ne payez que les heures prestées.</p>
+      </div>
+      <div class="toggle" data-toggle role="group" aria-label="Type de client">
+        <span class="toggle__pill"></span>
+        <button type="button" class="is-active" aria-pressed="true" data-show="#plans-part">Particuliers</button>
+        <button type="button" aria-pressed="false" data-show="#plans-pro">Professionnels</button>
+      </div>
+    </div>
+    <div class="plans-wrap">
+      <div class="plans" id="plans-part">
+        <article class="plan" data-reveal>
+          <div class="plan__name">Ponctuel</div>
+          <p class="plan__desc">Un coup de frais avant une réception, un retour de vacances…</p>
+          <div><span class="plan__from">À partir de</span><div class="plan__price">32<sup>€</sup><small>/ heure</small></div></div>
+          <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Minimum 3 heures</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Matériel professionnel inclus</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Idéal pour un besoin unique</li></ul>
+          <a class="btn btn--ghost-light" href="contact.html">Réserver <span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+        </article>
+        <article class="plan plan--featured" data-reveal style="--d:.08s">
+          <div class="plan__name">Chaque semaine <span class="badge"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg> Le plus choisi</span></div>
+          <p class="plan__desc">Une maison toujours nette, sans même y penser.</p>
+          <div><span class="plan__from">À partir de</span><div class="plan__price">27<sup>€</sup><small>/ heure</small></div></div>
+          <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Aide-ménagère attitrée</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Créneau fixe réservé pour vous</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Pause vacances sans frais</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Repassage possible pendant le passage</li></ul>
+          <a class="btn" href="contact.html">Je choisis cette formule <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
+        </article>
+        <article class="plan" data-reveal style="--d:.16s">
+          <div class="plan__name">Toutes les 2 semaines</div>
+          <p class="plan__desc">Le bon équilibre pour un entretien régulier.</p>
+          <div><span class="plan__from">À partir de</span><div class="plan__price">29<sup>€</sup><small>/ heure</small></div></div>
+          <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Aide-ménagère attitrée</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Créneau fixe</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Report gratuit 48 h avant</li></ul>
+          <a class="btn btn--ghost-light" href="contact.html">Réserver <span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+        </article>
+      </div>
+      <div class="plans" id="plans-pro" hidden>
+        <article class="plan">
+          <div class="plan__name">Bureaux</div>
+          <p class="plan__desc">PME, indépendants, espaces de coworking.</p>
+          <div><span class="plan__from">À partir de</span><div class="plan__price">29<sup>€</sup><small>HTVA / h</small></div></div>
+          <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Open spaces et salles de réunion</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Sanitaires et cuisine</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Avant ou après les heures de bureau</li></ul>
+          <a class="btn btn--ghost-light" href="contact.html">Demander un devis <span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+        </article>
+        <article class="plan plan--featured">
+          <div class="plan__name">Commerces &amp; cabinets <span class="badge"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg> Sur mesure</span></div>
+          <p class="plan__desc">Cabinets médicaux, salons, boutiques, showrooms.</p>
+          <div><span class="plan__from">À partir de</span><div class="plan__price">31<sup>€</sup><small>HTVA / h</small></div></div>
+          <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Protocoles d'hygiène renforcés</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Vitrine et accueil inclus</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Interlocuteur dédié</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Contrat flexible, sans durée imposée</li></ul>
+          <a class="btn" href="contact.html">Parler à un conseiller <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
+        </article>
+        <article class="plan">
+          <div class="plan__name">Copropriétés</div>
+          <p class="plan__desc">Halls, cages d'escalier et communs d'immeubles.</p>
+          <div><span class="plan__from">À partir de</span><div class="plan__price">149<sup>€</sup><small>/ mois</small></div></div>
+          <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Halls, escaliers et ascenseurs</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Sortie des poubelles</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Rapport de passage au syndic</li></ul>
+          <a class="btn btn--ghost-light" href="contact.html">Demander un devis <span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+        </article>
+      </div>
+    </div>
+    <p class="pricing-note"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg> Prix TVAC pour les particuliers, HTVA pour les professionnels · Devis gratuit · Aucun frais de dossier</p>
+  </div>
+</section>
+
+<!-- ===================== FORFAITS ===================== -->
+<section class="section" aria-labelledby="forf-title">
+  <div class="container">
+    <div class="section-head">
+      <div class="section-head__text" data-reveal>
+        <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-gift"/></svg> Forfaits</span>
+        <h2 class="h2" id="forf-title">Prestations ponctuelles, <em>prix fixés d'avance.</em></h2>
+      </div>
+      <p class="lead" data-reveal style="--d:.1s;max-width:420px">Pour les grands moments : déménagement, fin de chantier, changement de saison. Le prix est fixé avant de commencer.</p>
+    </div>
+    <div class="forfaits">
+      <article class="forfait" data-reveal><span class="ico-box"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg></span><h3>Grand nettoyage</h3><p>Appartement ou maison, du sol au plafond, recoins et placards compris.</p><div class="forfait__price">Dès<b>199 €</b></div></article>
+      <article class="forfait" data-reveal style="--d:.06s"><span class="ico-box"><svg class="i" aria-hidden="true"><use href="#i-key"/></svg></span><h3>Fin de bail</h3><p>Kot ou studio prêt pour l'état des lieux. Appartements et maisons sur devis.</p><div class="forfait__price">Kot dès<b>129 €</b></div></article>
+      <article class="forfait" data-reveal style="--d:.12s"><span class="ico-box"><svg class="i" aria-hidden="true"><use href="#i-window"/></svg></span><h3>Vitres</h3><p>Intérieur et extérieur, châssis et appuis compris, jusqu'à 10 fenêtres.</p><div class="forfait__price">Dès<b>69 €</b></div></article>
+      <article class="forfait" data-reveal style="--d:.18s"><span class="ico-box"><svg class="i" aria-hidden="true"><use href="#i-roller"/></svg></span><h3>Après travaux</h3><p>Poussière fine, traces de chantier, sols et sanitaires : prêt à emménager.</p><div class="forfait__price">Dès<b>249 €</b></div></article>
+    </div>
+
+    <div style="margin-top:clamp(64px,8vw,110px)" data-reveal>
+      <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Toujours inclus</span>
+      <h2 class="h2" style="margin-top:18px">Ce que vous <em>ne paierez jamais en plus.</em></h2>
+      <ul class="included">
+        <li><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Déplacement dans le Brabant wallon</li>
+        <li><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Assurance RC professionnelle</li>
+        <li><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Aide-ménagère attitrée</li>
+        <li><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Visite de découverte gratuite</li>
+        <li><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Garantie satisfaction 48 h</li>
+        <li><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>Facture mensuelle claire</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== FAQ TARIFS ===================== -->
+<section class="section section--white section--round" aria-labelledby="faq-t">
+  <div class="container faq__grid">
+    <div class="faq__aside" data-reveal>
+      <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg> Questions tarifs</span>
+      <h2 class="h2" id="faq-t" style="margin-top:18px">Tout savoir <em>avant de vous lancer.</em></h2>
+      <div class="help-card">
+        <h3>Un cas particulier ?</h3>
+        <p>Grande surface, besoin urgent, prestation inhabituelle : parlons-en, on trouve toujours une solution.</p>
+        <a class="btn btn--butter" href="contact.html">Nous écrire <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
+      </div>
+    </div>
+    <div data-acc="single" data-reveal style="--d:.1s">
+      <div class="acc is-open" data-acc-item><button class="acc__head" data-acc-head>Le devis est-il vraiment gratuit ?<span class="acc__icon"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></span></button><div class="acc__panel"><div><p>Oui, toujours. Le devis, la visite de découverte et les conseils sont offerts, sans aucun engagement de votre part.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Y a-t-il un minimum d'heures ?<span class="acc__icon"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></span></button><div class="acc__panel"><div><p>Pour un ménage régulier, le minimum est de 2 heures par passage. Pour une prestation ponctuelle, il est de 3 heures.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Les prix incluent-ils la TVA ?<span class="acc__icon"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></span></button><div class="acc__panel"><div><p>Les prix affichés pour les particuliers sont TVAC. Les tarifs professionnels sont indiqués HTVA.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Comment se passe la facturation ?<span class="acc__icon"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></span></button><div class="acc__panel"><div><p>Vous recevez une facture mensuelle détaillée, payable par virement ou par domiciliation. Aucun paiement en liquide à prévoir.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Et si je dois annuler un passage ?<span class="acc__icon"><svg class="i" aria-hidden="true"><use href="#i-plus"/></svg></span></button><div class="acc__panel"><div><p>Jusqu'à 48 h avant : c'est gratuit. En dessous, le passage peut être facturé — mais on reste toujours arrangeants en cas d'imprévu.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+
+<section class="cta section--tight" aria-labelledby="cta-title">
+  <div class="cta__box">
+    <div style="position:relative;z-index:2" data-reveal>
+      <span class="eyebrow" style="color:var(--butter);background:rgba(255,232,163,.1)"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg> Prêt·e pour un intérieur impeccable&nbsp;?</span>
+      <h2 class="h2" id="cta-title" style="margin-top:18px">Ce soir, rentrez dans une maison <em>qui sent bon le propre.</em></h2>
+      <p class="lead">Dites-nous ce dont vous avez besoin : on vous rappelle sous 24 h avec un devis clair, sans engagement.</p>
+      <div class="cta__btns">
+        <a class="btn btn--butter" href="contact.html">Obtenir mon devis gratuit <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
+        <a class="btn btn--ghost-light" href="tel:+32470000000"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg> 0470 00 00 00</a>
+      </div>
+      <ul class="perks">
+        <li><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span> Devis gratuit sous 24 h</li>
+        <li><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span> Sans engagement</li>
+        <li><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span> −20 % sur le premier grand nettoyage</li>
+      </ul>
+    </div>
+    <div class="cta__media" data-reveal="scale" style="--d:.15s">
+      <div class="arch arch--1"><img src="https://images.unsplash.com/photo-1713110824336-f78c320dcf8e?auto=format&fit=crop&w=700&q=80" alt="Plumeau dépoussiérant un plan de travail" loading="lazy"></div>
+      <div class="arch arch--2"><img src="https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=700&q=80" alt="Mains gantées essuyant une surface" loading="lazy"></div>
+      <div class="cta__sticker"><div><span>−20%</span><small>1er grand<br>nettoyage</small></div></div>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a href="index.html" class="logo" aria-label="Nese Pro — accueil"><svg aria-hidden="true"><use href="#logo-mark"/></svg><span style="color:#fff">Nese<em>pro</em></span></a>
+        <p>L'entreprise de nettoyage du Brabant wallon qui prend soin de votre intérieur — et de ceux qui l'entretiennent.</p>
+        <form class="newsletter" data-newsletter>
+          <label class="sr-only" for="nl">Votre e-mail</label>
+          <input id="nl" type="email" placeholder="Astuces ménage &amp; offres" required>
+          <button type="submit">S'abonner</button>
+        </form>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="i" aria-hidden="true"><use href="#i-facebook"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#menage">Ménage régulier</a></li>
+          <li><a href="services.html#grand-nettoyage">Grand nettoyage</a></li>
+          <li><a href="services.html#repassage">Repassage</a></li>
+          <li><a href="services.html#vitres">Vitres</a></li>
+          <li><a href="services.html#fin-de-bail">Fin de bail</a></li>
+          <li><a href="services.html#bureaux">Bureaux &amp; commerces</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Nese Pro</h4>
+        <ul>
+          <li><a href="a-propos.html">Notre histoire</a></li>
+          <li><a href="tarifs.html">Tarifs &amp; simulateur</a></li>
+          <li><a href="recrutement.html">Jobs — on recrute !</a></li>
+          <li><a href="contact.html">Devis gratuit</a></li>
+          <li><a href="index.html#faq">Questions fréquentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer__contact">
+          <li><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+32470000000">0470 00 00 00</a></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:contact@nesepro.be">contact@nesepro.be</a></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg><span>Rue Achille Chavée 1<br>1348 Ottignies-Louvain-la-Neuve</span></li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg><span>Lun – ven : 8 h – 18 h<br>Sam : 9 h – 13 h</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Nese Pro SRL · TVA BE 1044.241.325 · Maquette de démonstration</span>
+      <nav aria-label="Liens légaux"><a href="#">Mentions légales</a><a href="#">Confidentialité</a><a href="#">Cookies</a></nav>
+    </div>
+  </div>
+  <div class="footer__giant" aria-hidden="true">nese<em>pro</em></div>
+</footer>
+<nav class="mbar" aria-label="Actions rapides">
+  <a href="tel:+32470000000"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg> Appeler</a>
+  <a href="contact.html"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg> Devis gratuit</a>
+</nav>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
