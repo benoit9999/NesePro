@@ -166,13 +166,6 @@
     }
   };
 
-  /* ---------- Boucles infinies (rubans, avis) ---------- */
-  $$(".ribbon__track, .tcol__track").forEach(t => {
-    const clone = t.innerHTML;
-    t.insertAdjacentHTML("beforeend", clone);
-    [...t.children].slice(t.children.length / 2).forEach(c => c.setAttribute("aria-hidden", "true"));
-  });
-
   /* ---------- Switch Particuliers / Professionnels ---------- */
   $$("[data-toggle]").forEach(tg => {
     const pill = $(".toggle__pill", tg);

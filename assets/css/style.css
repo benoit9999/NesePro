@@ -299,18 +299,6 @@ body.menu-open { overflow: hidden; }
 .stat--butter .stat__ico { background: rgba(11, 59, 51, .08); }
 .stat--butter .stat__label { color: rgba(11, 59, 51, .75); }
 
-/* ---------- Rubans croisés ---------- */
-.ribbons { position: relative; height: clamp(170px, 18vw, 240px); overflow: hidden; display: grid; place-items: center; margin-top: 24px; }
-.ribbon { position: absolute; left: -5%; width: 110%; padding: clamp(14px, 1.6vw, 20px) 0; overflow: hidden; white-space: nowrap; }
-.ribbon--a { background: var(--pine); color: var(--butter); transform: rotate(-3deg); z-index: 2; box-shadow: 0 20px 40px -20px rgba(6, 38, 33, .6); }
-.ribbon--b { background: var(--butter); color: var(--pine); transform: rotate(2.4deg); }
-.ribbon__track { display: inline-flex; animation: marquee 45s linear infinite; }
-.ribbon--b .ribbon__track { animation-direction: reverse; animation-duration: 55s; }
-.ribbon__track span { display: inline-flex; align-items: center; gap: clamp(24px, 3vw, 44px); padding-right: clamp(24px, 3vw, 44px); font-size: clamp(24px, 3vw, 42px); font-weight: 600; letter-spacing: -.035em; }
-.ribbon__track em { font-weight: 400; }
-.ribbon__track .i { width: .62em; height: .62em; }
-@keyframes marquee { to { transform: translateX(-50%); } }
-
 /* ---------- À propos (texte révélé) ---------- */
 .about__grid { display: grid; grid-template-columns: .75fr 1.6fr; gap: clamp(40px, 6vw, 96px); align-items: start; }
 .about__side { display: flex; flex-direction: column; gap: 28px; position: sticky; top: 120px; }
@@ -927,3 +915,9 @@ a.info-card:hover { transform: translateX(4px); border-color: var(--pine-3); }
 .plans--light .plan--featured li { color: rgba(255, 255, 255, .9); }
 .pricing-note--light { color: var(--muted); }
 .pricing-note--light .i { color: var(--pine-3); }
+
+/* Signature du site */
+.footer__credit { display: inline-flex; align-items: center; gap: 6px; transition: color .3s; }
+.footer__credit b { font-weight: 500; }
+.footer__credit-logo { width: 15px; height: 15px; flex: none; }
+.footer__credit:hover { color: #fff; }

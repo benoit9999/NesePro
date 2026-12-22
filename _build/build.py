@@ -36,6 +36,8 @@ PHONE_TEL = "+32485001391"
 EMAIL = "contact@nesepro.com"
 HOURS = "Tous les jours, 9 h – 17 h"
 
+NEODASTES = (ROOT / "partials" / "neodastes.svg").read_text(encoding="utf-8").strip()
+
 def asset(path):
     """Adresse d'un fichier avec l'empreinte de son contenu : elle change a chaque
     modification, donc un navigateur ne melange jamais une nouvelle page et d'anciens styles."""
@@ -202,6 +204,7 @@ FOOTER = f'''
     <div class="footer__bottom">
       <span>© <span data-year>2026</span> Nese Pro SRL · BCE / TVA BE 1044.241.325</span>
       <nav aria-label="Liens légaux"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="confidentialite.html#cookies">Cookies</a></nav>
+      <a class="footer__credit" href="https://neodastes.com/" target="_blank" rel="noopener">Site créé par <b>Neodastes</b>{NEODASTES}</a>
     </div>
   </div>
   <div class="footer__giant" aria-hidden="true">nese <em>pro</em></div>
