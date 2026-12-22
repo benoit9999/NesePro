@@ -694,7 +694,8 @@ input[type="range"].range::-moz-range-thumb { width: 22px; height: 22px; border-
 .sim__big small { font-size: .3em; letter-spacing: -.01em; color: rgba(255, 255, 255, .7); font-weight: 500; margin-left: 6px; }
 .sim__lines { margin-top: 28px; border-top: 1px solid var(--line-light); }
 .sim__lines div { display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; border-bottom: 1px solid var(--line-light); font-size: 15px; color: rgba(255, 255, 255, .72); }
-.sim__lines b { color: #fff; font-weight: 600; font-variant-numeric: tabular-nums; }
+.sim__lines span { white-space: nowrap; }
+.sim__lines b { color: #fff; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
 .sim__result .btn { margin-top: 28px; }
 .sim__fine { font-size: 12.5px; color: rgba(255, 255, 255, .5); margin-top: 16px; line-height: 1.5; }
 

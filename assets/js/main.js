@@ -248,7 +248,6 @@
     };
     // Temps estimé par visite selon la surface (à ajuster avec Jean-Jacques)
     const baseHours = m2 => m2 <= 70 ? 2 : m2 <= 110 ? 2.5 : m2 <= 150 ? 3 : 3 + Math.ceil((m2 - 150) / 50) * 0.5;
-    const hoursFmt = h => { const H = Math.floor(h), M = Math.round((h - H) * 60); return M ? `${H} h ${String(M).padStart(2, "0")}` : `${H} h`; };
     let shown = 0, raf = 0;
     const tween = to => {
       cancelAnimationFrame(raf);
@@ -266,16 +265,17 @@
       const m2 = +surface.value;
       $("#sim-surface-out", sim).textContent = m2 + " m²";
       surface.style.setProperty("--fill", ((m2 - surface.min) / (surface.max - surface.min) * 100) + "%");
-      let h = baseHours(m2);
-      $$("input[data-hours]:checked", sim).forEach(o => { h += +o.dataset.hours; });
-      out.hours.textContent = "≈ " + hoursFmt(h);
-      out.prod.textContent = $("#sim-products", sim).checked ? "Les nôtres (petit supplément)" : "Les vôtres";
+      const h = baseHours(m2);
+      const confort = $$("input[data-confort]:checked", sim).length > 0;
+      const extra = $("#sim-extra", sim).checked;
+      out.prod.textContent = $("#sim-products", sim).checked ? "Les nôtres (supplément)" : "Les vôtres";
       let f;
-      if (freq === "weekly") f = h <= 2 ? ["Sérénité", 220, "€ / mois", "4 visites de 2 h par mois"]
-                                        : ["Sérénité sur mesure", null, "Sur devis", "Un passage chaque semaine, plus long"];
-      else f = h <= 2 ? ["Essentielle", 55, "€ / visite", "2 heures de ménage"]
-             : h <= 3 ? ["Confort", 80, "€ / visite", "3 heures de ménage"]
-             : ["Sur mesure", null, "Sur devis", "Un grand nettoyage adapté"];
+      if (freq === "weekly") f = !extra && h <= 2 ? ["Sérénité", 220, "€ / mois", "Tâches selon vos besoins", "4 × 2 h par mois"]
+                                                  : ["Sérénité sur mesure", null, "Sur devis", "Un rendez-vous par semaine", "À définir ensemble"];
+      else f = extra || h > 3 ? ["Sur mesure", null, "Sur devis", "Adapté à votre logement", "À définir ensemble"]
+             : confort || h > 2 ? ["Confort", 80, "€ / visite", "Général, draps, linge simple", "3 heures"]
+             : ["Essentielle", 55, "€ / visite", "Sols, poussière, cuisine, sanitaires", "2 heures"];
+      out.hours.textContent = f[4];
       out.formula.textContent = f[0];
       out.detail.textContent = f[3];
       out.unit.textContent = f[2];

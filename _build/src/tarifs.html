@@ -59,9 +59,9 @@
         <div class="sim__group">
           <h3><span class="n">3</span> Vos besoins en plus</h3>
           <div class="toggles">
-            <label class="tgl"><span>Repassage<small>prend du temps sur la visite</small></span><input type="checkbox" data-hours="1"><span class="sw"></span></label>
-            <label class="tgl"><span>Vitres intérieures<small>prend du temps sur la visite</small></span><input type="checkbox" data-hours="1"><span class="sw"></span></label>
-            <label class="tgl"><span>Four et frigo<small>prend du temps sur la visite</small></span><input type="checkbox" data-hours=".5"><span class="sw"></span></label>
+            <label class="tgl"><span>Draps à changer<small>compris dans Confort</small></span><input type="checkbox" data-confort><span class="sw"></span></label>
+            <label class="tgl"><span>Linge simple à plier<small>compris dans Confort, selon le temps</small></span><input type="checkbox" data-confort><span class="sw"></span></label>
+            <label class="tgl"><span>Repassage, vitres, four ou frigo<small>temps à prévoir en plus</small></span><input type="checkbox" id="sim-extra"><span class="sw"></span></label>
             <label class="tgl"><span>Produits apportés par Nese Pro<small>avec supplément</small></span><input type="checkbox" id="sim-products"><span class="sw"></span></label>
           </div>
         </div>
@@ -72,8 +72,8 @@
         <p class="sim__formula" id="sim-formula">Sérénité</p>
         <div class="sim__big"><span id="sim-price">220</span><small id="sim-unit">€ / mois</small></div>
         <div class="sim__lines">
-          <div><span>Temps estimé par visite</span><b id="sim-hours">—</b></div>
-          <div><span>Ce que comprend la formule</span><b id="sim-detail">—</b></div>
+          <div><span>Durée de la visite</span><b id="sim-hours">—</b></div>
+          <div><span>Au programme</span><b id="sim-detail">—</b></div>
           <div><span>Produits et matériel</span><b id="sim-prod">Les vôtres</b></div>
         </div>
         <p class="sim__nego">{{ico:chat}} Tarif négociable : parlons-en lors de la visite gratuite.</p>
@@ -104,22 +104,22 @@
         <article class="plan" data-reveal>
           <div class="plan__name">Essentielle</div>
           <p class="plan__desc">Une visite de ménage, pour un studio ou un appartement.</p>
-          <div><span class="plan__from">2 heures de ménage</span><div class="plan__price">55<sup>€</sup><small>/ visite</small></div></div>
-          <ul><li>{{ico:check}} 2 heures de nettoyage</li><li>{{ico:check}} Pièces de vie, cuisine et salle de bain</li><li>{{ico:check}} Vos produits, ou les nôtres (supplément)</li></ul>
+          <div><span class="plan__from">2 heures de nettoyage</span><div class="plan__price">55<sup>€</sup><small>/ visite</small></div></div>
+          <ul><li>{{ico:check}} Aspirateur et sols</li><li>{{ico:check}} Dépoussiérage</li><li>{{ico:check}} Cuisine et sanitaires</li><li>{{ico:check}} Entretien des surfaces accessibles</li></ul>
           <a class="btn btn--ghost-light" href="contact.html">Réserver <span>{{ico:arrow}}</span></a>
         </article>
         <article class="plan plan--featured" data-reveal style="--d:.08s">
           <div class="plan__name">Sérénité <span class="badge">{{ico:star}} Chaque semaine</span></div>
           <p class="plan__desc">Une maison toujours nette, sans même y penser.</p>
-          <div><span class="plan__from">4 visites de 2 h par mois</span><div class="plan__price">220<sup>€</sup><small>/ mois</small></div></div>
-          <ul><li>{{ico:check}} Un passage chaque semaine</li><li>{{ico:check}} Toujours la même aide-ménagère</li><li>{{ico:check}} Créneau fixe réservé pour vous</li><li>{{ico:check}} Repassage possible pendant le passage</li></ul>
+          <div><span class="plan__from">4 visites de 2 heures</span><div class="plan__price">220<sup>€</sup><small>/ mois</small></div></div>
+          <ul><li>{{ico:check}} Un rendez-vous chaque semaine</li><li>{{ico:check}} Tâches organisées selon vos besoins</li><li>{{ico:check}} Intervenant habituel, dans la mesure du possible</li><li>{{ico:check}} Un proche tenu informé, avec votre accord</li></ul>
           <a class="btn" href="contact.html">Je choisis Sérénité <span class="btn__icon">{{ico:arrow-ur}}</span></a>
         </article>
         <article class="plan" data-reveal style="--d:.16s">
           <div class="plan__name">Confort</div>
           <p class="plan__desc">Plus de temps, pour un grand logement ou un ménage plus poussé.</p>
-          <div><span class="plan__from">3 heures de ménage</span><div class="plan__price">80<sup>€</sup><small>/ visite</small></div></div>
-          <ul><li>{{ico:check}} 3 heures de nettoyage</li><li>{{ico:check}} Idéal pour une maison</li><li>{{ico:check}} Repassage ou vitres intérieures possibles</li></ul>
+          <div><span class="plan__from">3 heures de nettoyage</span><div class="plan__price">80<sup>€</sup><small>/ visite</small></div></div>
+          <ul><li>{{ico:check}} Nettoyage général</li><li>{{ico:check}} Salle de bain et cuisine</li><li>{{ico:check}} Changement des draps</li><li>{{ico:check}} Pliage de linge simple, selon le temps disponible</li></ul>
           <a class="btn btn--ghost-light" href="contact.html">Réserver <span>{{ico:arrow}}</span></a>
         </article>
       </div>
@@ -174,7 +174,7 @@
       <ul class="included">
         <li><span class="tick">{{ico:check}}</span>Le déplacement</li>
         <li><span class="tick">{{ico:check}}</span>L'assurance RC professionnelle</li>
-        <li><span class="tick">{{ico:check}}</span>Une aide-ménagère attitrée</li>
+        <li><span class="tick">{{ico:check}}</span>Le devis, envoyé sous 24 h</li>
         <li><span class="tick">{{ico:check}}</span>La visite gratuite avant de commencer</li>
         <li><span class="tick">{{ico:check}}</span>La garantie satisfaction 48 h</li>
         <li><span class="tick">{{ico:check}}</span>L'annulation d'un passage</li>

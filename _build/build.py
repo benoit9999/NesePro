@@ -31,8 +31,8 @@ NAV = [("index.html", "home", "Accueil"), ("services.html", "services", "Service
        ("recrutement.html", "jobs", "Jobs"), ("contact.html", "contact", "Contact")]
 
 # --- Coordonnées : à remplacer par les vraies dès qu'on les a ---
-PHONE = "0470 00 00 00"
-PHONE_TEL = "+32470000000"
+PHONE = "0485 00 13 91"
+PHONE_TEL = "+32485001391"
 EMAIL = "contact@nesepro.com"
 HOURS = "Tous les jours, 9 h – 17 h"
 
