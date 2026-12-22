@@ -15,7 +15,7 @@ PAGES = [
     ("tarifs.html", "tarifs", "Tarifs & formules — Nese Pro",
      "Formules Essentielle, Confort et Sérénité dès 55 € la visite. Trouvez la vôtre en 30 secondes avec le simulateur Nese Pro. Devis gratuit, tarifs négociables."),
     ("a-propos.html", "apropos", "À propos — Nese Pro",
-     "Plus de 10 ans d'expérience dans le nettoyage. Découvrez Nese Pro, son fondateur Jean-Jacques, ses valeurs et ses engagements."),
+     "Plus de 10 ans d'expérience dans le nettoyage. Découvrez l'histoire de Nese Pro, ses valeurs et ses engagements."),
     ("recrutement.html", "jobs", "Jobs nettoyage — Rejoindre Nese Pro",
      "Nese Pro recrute des aide-ménagères et agents d'entretien expérimentés : période d'essai puis CDD ou CDI, missions chez les particuliers et les professionnels."),
     ("contact.html", "contact", "Contact & devis gratuit — Nese Pro",

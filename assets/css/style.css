@@ -945,5 +945,5 @@ a.info-card:hover { transform: translateX(4px); border-color: var(--pine-3); }
 .prose ul { list-style: disc; padding-left: 22px; display: grid; gap: 8px; }
 .prose a { color: var(--pine-3); text-decoration: underline; text-underline-offset: 3px; }
 .prose strong { color: var(--ink); }
-.footer__giant { font-size: clamp(80px, 19vw, 300px); }
+.footer__giant { font-size: clamp(80px, 19vw, 300px); pointer-events: none; }
 .info-card b a:hover { color: var(--pine-3); }

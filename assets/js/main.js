@@ -246,7 +246,7 @@
       formula: $("#sim-formula"), price: $("#sim-price"), unit: $("#sim-unit"),
       hours: $("#sim-hours"), detail: $("#sim-detail"), prod: $("#sim-prod")
     };
-    // Temps estimé par visite selon la surface (à ajuster avec Jean-Jacques)
+    // Temps estimé par visite selon la surface (à ajuster avec le client)
     const baseHours = m2 => m2 <= 70 ? 2 : m2 <= 110 ? 2.5 : m2 <= 150 ? 3 : 3 + Math.ceil((m2 - 150) / 50) * 0.5;
     let shown = 0, raf = 0;
     const tween = to => {
