@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tarifs & formules — Nese Pro</title>
-<meta name="description" content="Formules Essentielle, Confort et Sérénité dès 55 € la visite. Trouvez la vôtre en 30 secondes avec le simulateur Nese Pro. Devis gratuit, tarifs négociables.">
+<meta name="description" content="Formules Essentielle, Confort et Sérénité dès 55 € la visite. Devis gratuit, tarifs négociables.">
 <meta name="theme-color" content="#0B3B33">
 <meta property="og:title" content="Tarifs & formules — Nese Pro">
-<meta property="og:description" content="Formules Essentielle, Confort et Sérénité dès 55 € la visite. Trouvez la vôtre en 30 secondes avec le simulateur Nese Pro. Devis gratuit, tarifs négociables.">
+<meta property="og:description" content="Formules Essentielle, Confort et Sérénité dès 55 € la visite. Devis gratuit, tarifs négociables.">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,155 +39,83 @@
 </div>
 <main id="main">
 
-<section class="page-hero">
+<section class="page-hero page-hero--simple">
   <div class="page-hero__frame on-dark">
     <div class="container page-hero__grid">
       <div>
         <nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a><svg class="i" aria-hidden="true"><use href="#i-chevron"/></svg><span>Tarifs</span></nav>
-        <h1><span class="split-line"><span>Le juste prix,</span></span><span class="split-line"><span style="--d:.1s"><em>sans petites lignes.</em></span></span></h1>
-        <p class="lead" data-reveal style="--d:.2s">Trois formules claires pour les particuliers, des devis sur mesure pour les professionnels. Pas de frais de dossier ni de déplacement, annulation sans frais — et des tarifs qui restent négociables.</p>
-        <div class="page-hero__ctas" data-reveal style="--d:.3s">
-          <a class="btn btn--butter" href="#simu">Trouver ma formule <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
-          <a class="btn btn--ghost-light" href="contact.html">Devis personnalisé</a>
-        </div>
-      </div>
-      <div class="page-hero__media" data-reveal="scale" style="--d:.15s">
-        <div class="arch"><img src="https://images.unsplash.com/photo-1563453392212-326f5e854473?auto=format&fit=crop&w=900&q=80" alt="Vaporisateur jaune sur fond menthe" fetchpriority="high"></div>
-        <div class="chip-float chip-float--a"><span class="mini-feat__ico"><svg class="i" aria-hidden="true"><use href="#i-euro"/></svg></span><div><b>Dès 55 € la visite</b><span>2 heures de ménage</span></div></div>
-        <div class="chip-float chip-float--b"><span class="mini-feat__ico"><svg class="i" aria-hidden="true"><use href="#i-gift"/></svg></span><div><b>−20 %</b><span>sur le 1er grand nettoyage</span></div></div>
+        <h1>Le juste prix, <em>sans petites lignes.</em></h1>
+        <p class="lead">Trois formules claires pour les particuliers, un devis sur mesure pour les professionnels. Et des tarifs qui restent négociables.</p>
       </div>
     </div>
-  </div>
-</section>
-
-<!-- ===================== SIMULATEUR ===================== -->
-<section class="section" id="simu" aria-labelledby="sim-title">
-  <div class="container">
-    <div class="section-head">
-      <div class="section-head__text" data-reveal>
-        <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg> Simulateur</span>
-        <h2 class="h2" id="sim-title">Trouvez votre formule <em>en 30 secondes.</em></h2>
-      </div>
-      <p class="lead" data-reveal style="--d:.1s;max-width:420px">Décrivez votre logement : on vous propose la formule adaptée. Le prix final est confirmé après la visite gratuite.</p>
-    </div>
-
-    <form class="sim" id="simulateur" onsubmit="return false" aria-label="Simulateur de formule">
-      <div class="sim__panel" data-reveal>
-        <div class="sim__group">
-          <h3><span class="n">1</span> Votre logement</h3>
-          <div class="opt-cards">
-            <div class="opt"><input type="radio" name="home" id="h-kot" value="kot"><label for="h-kot"><svg class="i" aria-hidden="true"><use href="#i-key"/></svg><b>Kot / studio</b><span>≈ 25 m²</span></label></div>
-            <div class="opt"><input type="radio" name="home" id="h-app" value="appart" checked><label for="h-app"><svg class="i" aria-hidden="true"><use href="#i-building"/></svg><b>Appartement</b><span>≈ 70 m²</span></label></div>
-            <div class="opt"><input type="radio" name="home" id="h-mai" value="maison"><label for="h-mai"><svg class="i" aria-hidden="true"><use href="#i-home"/></svg><b>Maison</b><span>≈ 120 m²</span></label></div>
-            <div class="opt"><input type="radio" name="home" id="h-vil" value="villa"><label for="h-vil"><svg class="i" aria-hidden="true"><use href="#i-sofa"/></svg><b>Grande maison</b><span>180 m² et +</span></label></div>
-          </div>
-          <div style="margin-top:26px">
-            <label class="label" for="sim-surface" style="font-size:14px;font-weight:500">Surface habitable</label>
-            <div class="range-row"><input class="range" type="range" id="sim-surface" min="15" max="300" step="5" value="70"><output id="sim-surface-out">70 m²</output></div>
-            <div class="range-scale"><span>15 m²</span><span>150 m²</span><span>300 m²</span></div>
-          </div>
-        </div>
-
-        <div class="sim__group">
-          <h3><span class="n">2</span> Fréquence</h3>
-          <div class="opt-cards opt-cards--2">
-            <div class="opt"><input type="radio" name="freq" id="f-once" value="once"><label for="f-once"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg><b>Une visite</b><span>Quand vous en avez besoin</span></label></div>
-            <div class="opt"><input type="radio" name="freq" id="f-w" value="weekly" checked><label for="f-w"><svg class="i" aria-hidden="true"><use href="#i-refresh"/></svg><b>Chaque semaine</b><span>Formule mensuelle</span></label></div>
-          </div>
-        </div>
-
-        <div class="sim__group">
-          <h3><span class="n">3</span> Vos besoins en plus</h3>
-          <div class="toggles">
-            <label class="tgl"><span>Draps à changer<small>compris dans Confort</small></span><input type="checkbox" data-confort><span class="sw"></span></label>
-            <label class="tgl"><span>Linge simple à plier<small>compris dans Confort, selon le temps</small></span><input type="checkbox" data-confort><span class="sw"></span></label>
-            <label class="tgl"><span>Repassage, vitres, four ou frigo<small>temps à prévoir en plus</small></span><input type="checkbox" id="sim-extra"><span class="sw"></span></label>
-            <label class="tgl"><span>Produits apportés par Nese Pro<small>avec supplément</small></span><input type="checkbox" id="sim-products"><span class="sw"></span></label>
-          </div>
-        </div>
-      </div>
-
-      <aside class="sim__result" data-reveal style="--d:.1s" aria-live="polite">
-        <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-euro"/></svg> Votre formule</span>
-        <p class="sim__formula" id="sim-formula">Sérénité</p>
-        <div class="sim__big"><span id="sim-price">220</span><small id="sim-unit">€ / mois</small></div>
-        <div class="sim__lines">
-          <div><span>Durée de la visite</span><b id="sim-hours">—</b></div>
-          <div><span>Au programme</span><b id="sim-detail">—</b></div>
-          <div><span>Produits et matériel</span><b id="sim-prod">Les vôtres</b></div>
-        </div>
-        <p class="sim__nego"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg> Tarif négociable : parlons-en lors de la visite gratuite.</p>
-        <a class="btn btn--butter btn--block" href="contact.html">Recevoir mon devis <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
-        <p class="sim__fine">Estimation indicative pour un logement standard. Le prix définitif est confirmé gratuitement, après une courte visite.</p>
-      </aside>
-    </form>
   </div>
 </section>
 
 <!-- ===================== FORMULES ===================== -->
-<section class="section section--pine section--round" aria-labelledby="price-title">
-  <div class="container" style="position:relative;z-index:2">
-    <div class="section-head section-head--center" data-reveal>
-      <div class="section-head__text">
-        <span class="eyebrow"><svg class="i" aria-hidden="true"><use href="#i-euro"/></svg> Formules</span>
-        <h2 class="h2" id="price-title">Choisissez votre rythme, <em>on s'occupe du reste.</em></h2>
-        <p class="lead">Pas de frais de dossier ni de déplacement. Vos produits, ou les nôtres moyennant un petit supplément.</p>
-      </div>
-      <div class="toggle" data-toggle role="group" aria-label="Type de client">
+<section class="section section--tight" id="formules" aria-labelledby="price-title">
+  <div class="container">
+    <div class="plans-top" data-reveal>
+      <h2 class="h2" id="price-title">Choisissez <em>votre formule.</em></h2>
+      <div class="toggle toggle--light" data-toggle role="group" aria-label="Type de client">
         <span class="toggle__pill"></span>
         <button type="button" class="is-active" aria-pressed="true" data-show="#plans-part">Particuliers</button>
         <button type="button" aria-pressed="false" data-show="#plans-pro">Professionnels</button>
       </div>
     </div>
     <div class="plans-wrap">
-      <div class="plans" id="plans-part">
+      <div class="plans plans--light" id="plans-part">
         <article class="plan" data-reveal>
           <div class="plan__name">Essentielle</div>
-          <p class="plan__desc">Une visite de ménage, pour un studio ou un appartement.</p>
+          <p class="plan__desc"><b>Idéal pour</b> un kot, un studio ou un appartement.</p>
           <div><span class="plan__from">2 heures de nettoyage</span><div class="plan__price">55<sup>€</sup><small>/ visite</small></div></div>
           <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Aspirateur et sols</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Dépoussiérage</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Cuisine et sanitaires</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Entretien des surfaces accessibles</li></ul>
-          <a class="btn btn--ghost-light" href="contact.html">Réserver <span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
-        </article>
-        <article class="plan plan--featured" data-reveal style="--d:.08s">
-          <div class="plan__name">Sérénité <span class="badge"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg> Chaque semaine</span></div>
-          <p class="plan__desc">Une maison toujours nette, sans même y penser.</p>
-          <div><span class="plan__from">4 visites de 2 heures</span><div class="plan__price">220<sup>€</sup><small>/ mois</small></div></div>
-          <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Un rendez-vous chaque semaine</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Tâches organisées selon vos besoins</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Intervenant habituel, dans la mesure du possible</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Un proche tenu informé, avec votre accord</li></ul>
-          <a class="btn" href="contact.html">Je choisis Sérénité <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
+          <a class="btn btn--ghost" href="contact.html">Réserver <span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
         </article>
         <article class="plan" data-reveal style="--d:.16s">
           <div class="plan__name">Confort</div>
-          <p class="plan__desc">Plus de temps, pour un grand logement ou un ménage plus poussé.</p>
+          <p class="plan__desc"><b>Idéal pour</b> une maison, ou un ménage plus poussé.</p>
           <div><span class="plan__from">3 heures de nettoyage</span><div class="plan__price">80<sup>€</sup><small>/ visite</small></div></div>
           <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Nettoyage général</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Salle de bain et cuisine</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Changement des draps</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Pliage de linge simple, selon le temps disponible</li></ul>
-          <a class="btn btn--ghost-light" href="contact.html">Réserver <span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+          <a class="btn btn--ghost" href="contact.html">Réserver <span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
         </article>
+        <article class="plan plan--featured" data-reveal style="--d:.08s">
+          <div class="plan__name">Sérénité <span class="badge"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg> Chaque semaine</span></div>
+          <p class="plan__desc"><b>Idéal pour</b> une maison nette toute l'année, sans y penser.</p>
+          <div><span class="plan__from">4 visites de 2 heures</span><div class="plan__price">220<sup>€</sup><small>/ mois</small></div></div>
+          <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Un rendez-vous chaque semaine</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Tâches organisées selon vos besoins</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Intervenant habituel, dans la mesure du possible</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Un proche tenu informé, avec votre accord</li></ul>
+          <a class="btn btn--butter" href="contact.html">Je choisis Sérénité <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
+        </article>
+        <div class="guarantee" data-reveal>
+          <span class="guarantee__seal"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg></span>
+          <div class="guarantee__text"><h3>Grande maison, repassage, vitres ? <em>On fait sur mesure.</em></h3><p>Dites-nous ce qu'il vous faut : vous recevez un devis gratuit sous 24 h.</p></div>
+          <a class="btn" href="contact.html">Demander un devis <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
+        </div>
       </div>
-      <div class="plans" id="plans-pro" hidden>
+      <div class="plans plans--light" id="plans-pro" hidden>
         <article class="plan">
           <div class="plan__name">Bureaux &amp; commerces</div>
           <p class="plan__desc">PME, indépendants, cabinets, boutiques.</p>
           <div><span class="plan__from">Tarif au m²</span><div class="plan__price plan__price--text">Sur devis</div></div>
           <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Un prix fixe par passage, pas à l'heure</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Sanitaires, cuisine et accueil</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Avant ou après vos heures d'ouverture</li></ul>
-          <a class="btn btn--ghost-light" href="contact.html">Demander un devis <span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+          <a class="btn btn--ghost" href="contact.html">Demander un devis <span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
         </article>
         <article class="plan plan--featured">
           <div class="plan__name">Restaurants <span class="badge"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg> Sur mesure</span></div>
           <p class="plan__desc">Salle, cuisine et sanitaires, nettoyés chaque jour.</p>
           <div><span class="plan__from">À l'heure, prix négocié</span><div class="plan__price plan__price--text">Sur devis</div></div>
           <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Nettoyage quotidien</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Intervention tôt le matin ou la nuit</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Tout est prêt avant l'ouverture</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Un interlocuteur unique</li></ul>
-          <a class="btn" href="contact.html">Parler de mon restaurant <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
+          <a class="btn btn--butter" href="contact.html">Parler de mon restaurant <span class="btn__icon"><svg class="i" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span></a>
         </article>
         <article class="plan">
           <div class="plan__name">Immeubles</div>
           <p class="plan__desc">Halls, cages d'escalier, communs et vitres.</p>
           <div><span class="plan__from">Contrat régulier</span><div class="plan__price plan__price--text">Sur devis</div></div>
           <ul><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Halls, escaliers et ascenseurs</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Vitres et façades, même en hauteur</li><li><svg class="i" aria-hidden="true"><use href="#i-check"/></svg> Partout en Belgique</li></ul>
-          <a class="btn btn--ghost-light" href="contact.html">Demander un devis <span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+          <a class="btn btn--ghost" href="contact.html">Demander un devis <span><svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
         </article>
       </div>
     </div>
-    <p class="pricing-note"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg> Tarifs négociables · Devis et visite gratuits · Annulation sans frais</p>
+    <p class="pricing-note pricing-note--light"><svg class="i" aria-hidden="true"><use href="#i-sparkle"/></svg> Vos produits, ou les nôtres avec supplément · Visite et devis gratuits · Annulation sans frais</p>
   </div>
 </section>
 

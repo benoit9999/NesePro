@@ -237,58 +237,6 @@
     form.addEventListener("submit", e => { e.preventDefault(); check(); });
   });
 
-  /* ---------- Simulateur : formule recommandée ---------- */
-  const sim = $("#simulateur");
-  if (sim) {
-    const PRESET = { kot: 25, appart: 70, maison: 120, villa: 180 };
-    const surface = $("#sim-surface", sim);
-    const out = {
-      formula: $("#sim-formula"), price: $("#sim-price"), unit: $("#sim-unit"),
-      hours: $("#sim-hours"), detail: $("#sim-detail"), prod: $("#sim-prod")
-    };
-    // Temps estimé par visite selon la surface (à ajuster avec le client)
-    const baseHours = m2 => m2 <= 70 ? 2 : m2 <= 110 ? 2.5 : m2 <= 150 ? 3 : 3 + Math.ceil((m2 - 150) / 50) * 0.5;
-    let shown = 0, raf = 0;
-    const tween = to => {
-      cancelAnimationFrame(raf);
-      const from = shown, t0 = performance.now(), dur = 600;
-      const tick = t => {
-        const p = clamp((t - t0) / dur, 0, 1), e = 1 - Math.pow(1 - p, 3);
-        shown = from + (to - from) * e;
-        out.price.textContent = fmt(Math.round(shown), 0);
-        if (p < 1) raf = requestAnimationFrame(tick);
-      };
-      raf = requestAnimationFrame(tick);
-    };
-    const calc = () => {
-      const freq = $("input[name=freq]:checked", sim).value;
-      const m2 = +surface.value;
-      $("#sim-surface-out", sim).textContent = m2 + " m²";
-      surface.style.setProperty("--fill", ((m2 - surface.min) / (surface.max - surface.min) * 100) + "%");
-      const h = baseHours(m2);
-      const confort = $$("input[data-confort]:checked", sim).length > 0;
-      const extra = $("#sim-extra", sim).checked;
-      out.prod.textContent = $("#sim-products", sim).checked ? "Les nôtres (supplément)" : "Les vôtres";
-      let f;
-      if (freq === "weekly") f = !extra && h <= 2 ? ["Sérénité", 220, "€ / mois", "Tâches selon vos besoins", "4 × 2 h par mois"]
-                                                  : ["Sérénité sur mesure", null, "Sur devis", "Un rendez-vous par semaine", "À définir ensemble"];
-      else f = extra || h > 3 ? ["Sur mesure", null, "Sur devis", "Adapté à votre logement", "À définir ensemble"]
-             : confort || h > 2 ? ["Confort", 80, "€ / visite", "Général, draps, linge simple", "3 heures"]
-             : ["Essentielle", 55, "€ / visite", "Sols, poussière, cuisine, sanitaires", "2 heures"];
-      out.hours.textContent = f[4];
-      out.formula.textContent = f[0];
-      out.detail.textContent = f[3];
-      out.unit.textContent = f[2];
-      out.price.parentElement.classList.toggle("is-quote", f[1] === null);
-      if (f[1] === null) { cancelAnimationFrame(raf); out.price.textContent = ""; shown = 0; }
-      else tween(f[1]);
-    };
-    $$("input[name=home]", sim).forEach(r => r.addEventListener("change", () => { surface.value = PRESET[r.value]; calc(); }));
-    sim.addEventListener("input", calc);
-    sim.addEventListener("change", calc);
-    calc();
-  }
-
   /* ---------- Formulaires de démo ---------- */
   const validate = (scope) => {
     let ok = true, first = null;
