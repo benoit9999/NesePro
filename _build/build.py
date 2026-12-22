@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Assemble les pages statiques Nese Pro (partials + contenu)."""
-import re, sys, pathlib
+import hashlib, re, sys, pathlib
 
 ROOT = pathlib.Path(__file__).parent
 SRC = ROOT / "src"
@@ -35,6 +35,12 @@ PHONE = "0485 00 13 91"
 PHONE_TEL = "+32485001391"
 EMAIL = "contact@nesepro.com"
 HOURS = "Tous les jours, 9 h – 17 h"
+
+def asset(path):
+    """Adresse d'un fichier avec l'empreinte de son contenu : elle change a chaque
+    modification, donc un navigateur ne melange jamais une nouvelle page et d'anciens styles."""
+    data = (ROOT.parent / path).read_bytes().replace(b"\r\n", b"\n")
+    return f"{path}?v={hashlib.md5(data).hexdigest()[:8]}"
 
 def ico(name, cls="i"):
     return f'<svg class="{cls}" aria-hidden="true"><use href="#i-{name}"/></svg>'
@@ -123,7 +129,7 @@ def head(title, desc):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="{asset("assets/css/style.css")}">
 </head>'''
 
 
@@ -204,7 +210,7 @@ FOOTER = f'''
   <a href="tel:{PHONE_TEL}">{ico("phone")} Appeler</a>
   <a href="contact.html">{ico("sparkle")} Devis gratuit</a>
 </nav>
-<script src="assets/js/main.js" defer></script>
+<script src="{asset("assets/js/main.js")}" defer></script>
 </body>
 </html>
 '''
