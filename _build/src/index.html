@@ -6,19 +6,16 @@
 
     <div class="container hero__grid">
       <div>
-        <div class="hero__rating" data-reveal>
-          <div class="avatars" aria-hidden="true"><span class="avatar">SD</span><span class="avatar">MJ</span><span class="avatar">CL</span><span class="avatar">+</span></div>
-          <div><div class="stars" aria-label="5 étoiles">{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}</div>Une aide-ménagère attitrée, près de chez vous</div>
-        </div>
+        <div class="hero__trust" data-reveal>{{ico:shield}} Plus de 10 ans d'expérience · Personnel déclaré &amp; assuré</div>
         <h1 class="h1">
-          <span class="split-line"><span>Votre <span class="rotator" data-words="maison,appartement,kot,bureau">maison</span></span></span>
+          <span class="split-line"><span>Votre <span class="rotator" data-words="maison,appartement,bureau,restaurant,kot">maison</span></span></span>
           <span class="split-line"><span style="--d:.08s">impeccable,</span></span>
           <span class="split-line"><span style="--d:.16s"><em>sans lever le petit doigt.</em></span></span>
         </h1>
-        <p class="hero__lead" data-reveal style="--d:.25s">Nese Pro envoie chez vous une aide-ménagère de confiance, formée et assurée — toujours la même, aux horaires qui vous arrangent. Ottignies, Louvain-la-Neuve, Wavre et tout le Brabant wallon.</p>
+        <p class="hero__lead" data-reveal style="--d:.25s">Nese Pro envoie chez vous une aide-ménagère de confiance, formée et assurée — toujours la même. Particuliers, seniors, bureaux et restaurants : basés à Ottignies-Louvain-la-Neuve, nous intervenons partout en Belgique.</p>
         <div class="hero__ctas" data-reveal style="--d:.35s">
           <a class="btn btn--butter" href="#services">Découvrir nos services <span class="btn__icon">{{ico:arrow}}</span></a>
-          <a class="link-arrow" href="tarifs.html#simulateur">Estimer mon prix en 30 s {{ico:arrow}}</a>
+          <a class="link-arrow" href="tarifs.html#simu">Trouver ma formule en 30 s {{ico:arrow}}</a>
         </div>
       </div>
 
@@ -38,8 +35,8 @@
               <label for="q-svc">Service</label>
               <select id="q-svc" required>
                 <option value="">Choisir un service</option>
-                <option>Ménage régulier</option><option>Grand nettoyage</option><option>Repassage</option>
-                <option>Vitres</option><option>Fin de bail / déménagement</option><option>Après travaux</option><option>Bureaux &amp; commerces</option>
+                <option>Ménage régulier</option><option>Ménage seniors</option><option>Grand nettoyage</option>
+                <option>Vitres &amp; façades</option><option>Fin de bail / après travaux</option><option>Bureaux &amp; commerces</option><option>Restaurant</option>
               </select>
             </div>
             <div class="field"><label for="q-zip">Code postal</label><input id="q-zip" inputmode="numeric" maxlength="4" required placeholder="1348" autocomplete="postal-code"></div>
@@ -47,25 +44,25 @@
               <span class="label">Fréquence souhaitée</span>
               <div class="chips">
                 <label class="chip"><input type="radio" name="q-freq" value="once"><span>Une fois</span></label>
-                <label class="chip"><input type="radio" name="q-freq" value="bi"><span>Toutes les 2 sem.</span></label>
                 <label class="chip"><input type="radio" name="q-freq" value="weekly" checked><span>Chaque semaine</span></label>
+                <label class="chip"><input type="radio" name="q-freq" value="tbd"><span>À définir</span></label>
               </div>
             </div>
           </div>
           <button class="btn btn--block" type="submit">Recevoir mon devis gratuit <span class="btn__icon">{{ico:arrow}}</span></button>
-          <p class="form-note">{{ico:lock}} Vos données restent chez nous. Jamais revendues.</p>
+          <p class="form-note">{{ico:lock}} Vos données restent chez nous. <a href="confidentialite.html" style="text-decoration:underline">Confidentialité</a></p>
         </div>
         <div class="form-success" role="status">
           <div class="form-success__icon">{{ico:check}}</div>
           <h3>Merci, c'est noté&nbsp;!</h3>
-          <p>Un membre de l'équipe Nese Pro vous rappelle sous 24 h pour affiner votre devis.</p>
+          <p>Nese Pro vous rappelle sous 24 h pour affiner votre devis.</p>
         </div>
       </form>
     </div>
   </div>
 </section>
 
-<!-- ===================== ENGAGEMENTS CHIFFRÉS ===================== -->
+<!-- ===================== CHIFFRES ===================== -->
 <section class="stats" aria-label="Nos engagements">
   <div class="stats__grid">
     <div class="stat stat--pine" data-reveal>
@@ -73,12 +70,12 @@
       <p class="stat__label"><b>Pour vous répondre</b>Devis personnalisé envoyé en moins d'une journée.</p>
     </div>
     <div class="stat" data-reveal style="--d:.08s">
-      <div class="stat__top"><div class="stat__num"><span data-count="100">100</span><small>%</small></div><span class="stat__ico">{{ico:shield}}</span></div>
-      <p class="stat__label"><b>Personnel déclaré</b>Formé, salarié et couvert par notre assurance.</p>
+      <div class="stat__top"><div class="stat__num"><span data-count="10">10</span><small>+ ans</small></div><span class="stat__ico">{{ico:award}}</span></div>
+      <p class="stat__label"><b>D'expérience</b>Chez les particuliers comme chez les pros.</p>
     </div>
     <div class="stat" data-reveal style="--d:.16s">
-      <div class="stat__top"><div class="stat__num">1</div><span class="stat__ico">{{ico:user-check}}</span></div>
-      <p class="stat__label"><b>Seule aide-ménagère</b>La même personne, à chaque passage.</p>
+      <div class="stat__top"><div class="stat__num"><span data-count="100">100</span><small>%</small></div><span class="stat__ico">{{ico:shield}}</span></div>
+      <p class="stat__label"><b>Personnel déclaré</b>Formé et couvert par notre assurance.</p>
     </div>
     <div class="stat stat--butter" data-reveal style="--d:.24s">
       <div class="stat__top"><div class="stat__num"><span data-count="48">48</span><small>h</small></div><span class="stat__ico">{{ico:refresh}}</span></div>
@@ -89,8 +86,8 @@
 
 <!-- ===================== RUBANS ===================== -->
 <div class="ribbons" aria-hidden="true">
-  <div class="ribbon ribbon--b"><div class="ribbon__track"><span>Propre {{ico:sparkle}} <em>Ponctuel</em> {{ico:sparkle}} Discret {{ico:sparkle}} <em>Assuré</em> {{ico:sparkle}} Local {{ico:sparkle}} <em>Souriant</em> {{ico:sparkle}} Fiable {{ico:sparkle}} <em>Flexible</em> {{ico:sparkle}}</span></div></div>
-  <div class="ribbon ribbon--a"><div class="ribbon__track"><span>Ménage régulier {{ico:sparkle}} <em>Grand nettoyage</em> {{ico:sparkle}} Repassage {{ico:sparkle}} <em>Vitres</em> {{ico:sparkle}} Fin de bail {{ico:sparkle}} <em>Après travaux</em> {{ico:sparkle}} Bureaux {{ico:sparkle}} <em>Commerces</em> {{ico:sparkle}}</span></div></div>
+  <div class="ribbon ribbon--b"><div class="ribbon__track"><span>Propre {{ico:sparkle}} <em>Ponctuel</em> {{ico:sparkle}} Discret {{ico:sparkle}} <em>Assuré</em> {{ico:sparkle}} Rapide {{ico:sparkle}} <em>Souriant</em> {{ico:sparkle}} Fiable {{ico:sparkle}} <em>Flexible</em> {{ico:sparkle}}</span></div></div>
+  <div class="ribbon ribbon--a"><div class="ribbon__track"><span>Ménage régulier {{ico:sparkle}} <em>Seniors</em> {{ico:sparkle}} Grand nettoyage {{ico:sparkle}} <em>Vitres</em> {{ico:sparkle}} Fin de bail {{ico:sparkle}} <em>Après travaux</em> {{ico:sparkle}} Bureaux {{ico:sparkle}} <em>Restaurants</em> {{ico:sparkle}}</span></div></div>
 </div>
 
 <!-- ===================== À PROPOS ===================== -->
@@ -99,18 +96,18 @@
     <aside class="about__side" data-reveal>
       <div class="arch"><img src="{{U:photo-1642505172378-a6f5e5b15580:700}}" alt="Évier de cuisine nettoyé avec un chiffon" loading="lazy"></div>
       <div>
-        <p class="about__since"><span class="dot"></span> Fondée en <b>2026</b> · Ottignies-Louvain-la-Neuve</p>
+        <p class="about__since"><span class="dot"></span> Plus de <b>10 ans</b> d'expérience · Nese Pro SRL</p>
         <a class="btn" href="a-propos.html" style="margin-top:18px">Notre histoire <span class="btn__icon">{{ico:arrow}}</span></a>
       </div>
     </aside>
     <div>
       <span class="eyebrow">{{ico:sparkle}} Bonjour, nous sommes Nese Pro</span>
       <h2 class="sr-only" id="about-title">À propos de Nese Pro</h2>
-      <p class="reveal-text">Nese Pro est née à Ottignies d'une conviction simple&nbsp;: <em>un intérieur propre, c'est du temps et de la sérénité retrouvés.</em> Nous sélectionnons, formons et accompagnons nos aide-ménagères pour qu'elles prennent soin de chez vous comme de chez elles.</p>
+      <p class="reveal-text">Derrière Nese Pro, il y a Jean-Jacques et plus de dix ans passés à faire briller maisons, bureaux et restaurants. Une conviction&nbsp;: <em>un intérieur propre, c'est du temps et de la sérénité retrouvés.</em> Avec son équipe, il prend soin de chez vous comme de chez lui.</p>
       <div class="mini-feats">
         <div class="mini-feat" data-reveal><span class="mini-feat__ico">{{ico:user-check}}</span><div><b>Aide-ménagère attitrée</b><span>Elle connaît vos habitudes et vos priorités.</span></div></div>
         <div class="mini-feat" data-reveal style="--d:.08s"><span class="mini-feat__ico">{{ico:shield}}</span><div><b>Déclarée &amp; assurée</b><span>Aucun risque, aucune paperasse pour vous.</span></div></div>
-        <div class="mini-feat" data-reveal style="--d:.16s"><span class="mini-feat__ico">{{ico:leaf}}</span><div><b>Produits éco-responsables</b><span>Sûrs pour les enfants et les animaux.</span></div></div>
+        <div class="mini-feat" data-reveal style="--d:.16s"><span class="mini-feat__ico">{{ico:leaf}}</span><div><b>Vos produits, vos habitudes</b><span>On travaille avec les vôtres, ou on apporte les nôtres.</span></div></div>
       </div>
     </div>
   </div>
@@ -125,33 +122,52 @@
         <h2 class="h2" id="svc-title">Le bon nettoyage, <em>pour chaque espace.</em></h2>
       </div>
       <div class="section-head__side" data-reveal style="--d:.1s">
-        <p class="lead">De l'entretien hebdomadaire au grand ménage de fin de bail, choisissez le service qui vous ressemble.</p>
+        <p class="lead">Du ménage hebdomadaire au restaurant nettoyé avant l'ouverture : choisissez le service qui vous ressemble.</p>
         <a class="btn" href="services.html">Tous nos services <span class="btn__icon">{{ico:arrow}}</span></a>
       </div>
     </div>
 
     <div class="svc-acc" data-acc="single">
       <article class="svc is-open" data-acc-item data-reveal>
-        <button class="svc__head" data-acc-head><span class="svc__title"><span class="svc__num">01</span>Ménage régulier à domicile</span><span class="svc__tag">dès 27 €/h</span><span class="svc__toggle">{{ico:plus}}</span></button>
+        <button class="svc__head" data-acc-head><span class="svc__title"><span class="svc__num">01</span>Ménage régulier à domicile</span><span class="svc__tag">dès 55 € la visite</span><span class="svc__toggle">{{ico:plus}}</span></button>
         <div class="svc__panel"><div class="svc__inner"><div class="svc__body">
           <div class="svc__content">
             <span class="eyebrow">{{ico:home}} Particuliers</span>
             <h3>Un chez-vous frais, <em>sans la corvée.</em></h3>
-            <p>Chaque semaine ou toutes les deux semaines, votre aide-ménagère attitrée entretient les pièces que vous vivez le plus, selon vos priorités.</p>
+            <p>Une visite ponctuelle ou un passage chaque semaine : votre aide-ménagère attitrée entretient les pièces que vous vivez le plus, selon vos priorités.</p>
             <ul class="checklist">
               <li><span class="tick">{{ico:check}}</span>Dépoussiérage et surfaces</li>
               <li><span class="tick">{{ico:check}}</span>Aspirateur et lavage des sols</li>
               <li><span class="tick">{{ico:check}}</span>Cuisine : plans, évier, électroménager</li>
               <li><span class="tick">{{ico:check}}</span>Salle de bain et sanitaires</li>
             </ul>
-            <div class="svc__actions"><a class="btn" href="contact.html">Demander un devis <span class="btn__icon">{{ico:arrow-ur}}</span></a><a class="link-arrow" href="services.html#menage">En savoir plus {{ico:arrow}}</a></div>
+            <div class="svc__actions"><a class="btn" href="tarifs.html">Voir les formules <span class="btn__icon">{{ico:arrow-ur}}</span></a><a class="link-arrow" href="services.html#menage">En savoir plus {{ico:arrow}}</a></div>
           </div>
-          <div class="svc__media"><img src="{{U:photo-1758272422155-d898efd14f81:1100}}" alt="Aide-ménagère passant la serpillière dans un salon" loading="lazy"><span class="price-tag">dès <b>27 €</b>/ heure</span></div>
+          <div class="svc__media"><img src="{{U:photo-1758272422155-d898efd14f81:1100}}" alt="Aide-ménagère passant la serpillière dans un salon" loading="lazy"><span class="price-tag">dès <b>55 €</b>/ visite de 2 h</span></div>
         </div></div></div>
       </article>
 
       <article class="svc" data-acc-item data-reveal>
-        <button class="svc__head" data-acc-head><span class="svc__title"><span class="svc__num">02</span>Grand nettoyage</span><span class="svc__tag">dès 199 €</span><span class="svc__toggle">{{ico:plus}}</span></button>
+        <button class="svc__head" data-acc-head><span class="svc__title"><span class="svc__num">02</span>Ménage seniors</span><span class="svc__tag">Nouveau</span><span class="svc__toggle">{{ico:plus}}</span></button>
+        <div class="svc__panel"><div class="svc__inner"><div class="svc__body">
+          <div class="svc__content">
+            <span class="eyebrow">{{ico:heart}} Nos aînés</span>
+            <h3>Un coup de main, <em>en toute bienveillance.</em></h3>
+            <p>Pour les personnes âgées ou malades qui ne peuvent plus faire le ménage seules — et pour leurs proches, qui les savent bien entourées. Une personne de confiance, patiente et attentive, toujours la même.</p>
+            <ul class="checklist">
+              <li><span class="tick">{{ico:check}}</span>Ménage complet du logement</li>
+              <li><span class="tick">{{ico:check}}</span>Linge, lit et repassage</li>
+              <li><span class="tick">{{ico:check}}</span>Avec les produits que vous connaissez</li>
+              <li><span class="tick">{{ico:check}}</span>Un moment de présence et d'échange</li>
+            </ul>
+            <div class="svc__actions"><a class="btn" href="contact.html">Demander un devis <span class="btn__icon">{{ico:arrow-ur}}</span></a><a class="link-arrow" href="services.html#seniors">En savoir plus {{ico:arrow}}</a></div>
+          </div>
+          <div class="svc__media"><img src="{{U:photo-1765896387387-0538bc9f997e:1100}}" alt="Aide souriante avec une dame âgée" loading="lazy"><span class="price-tag">dès <b>55 €</b>/ visite de 2 h</span></div>
+        </div></div></div>
+      </article>
+
+      <article class="svc" data-acc-item data-reveal>
+        <button class="svc__head" data-acc-head><span class="svc__title"><span class="svc__num">03</span>Grand nettoyage</span><span class="svc__tag">−20 % la 1re fois</span><span class="svc__toggle">{{ico:plus}}</span></button>
         <div class="svc__panel"><div class="svc__inner"><div class="svc__body">
           <div class="svc__content">
             <span class="eyebrow">{{ico:sparkle}} Ponctuel</span>
@@ -165,83 +181,64 @@
             </ul>
             <div class="svc__actions"><a class="btn" href="contact.html">Demander un devis <span class="btn__icon">{{ico:arrow-ur}}</span></a><a class="link-arrow" href="services.html#grand-nettoyage">En savoir plus {{ico:arrow}}</a></div>
           </div>
-          <div class="svc__media"><img src="{{U:photo-1740657254989-42fe9c3b8cce:1100}}" alt="Mains gantées frottant un sol" loading="lazy"><span class="price-tag">dès <b>199 €</b>forfait</span></div>
+          <div class="svc__media"><img src="{{U:photo-1740657254989-42fe9c3b8cce:1100}}" alt="Mains gantées frottant un sol" loading="lazy"><span class="price-tag"><b>−20 %</b>sur le premier</span></div>
         </div></div></div>
       </article>
 
       <article class="svc" data-acc-item data-reveal>
-        <button class="svc__head" data-acc-head><span class="svc__title"><span class="svc__num">03</span>Repassage</span><span class="svc__tag">pendant le ménage</span><span class="svc__toggle">{{ico:plus}}</span></button>
-        <div class="svc__panel"><div class="svc__inner"><div class="svc__body">
-          <div class="svc__content">
-            <span class="eyebrow">{{ico:shirt}} Linge</span>
-            <h3>Vos chemises <em>comme au pressing.</em></h3>
-            <p>Ajoutez une heure de repassage à votre passage : votre linge est repassé, plié et rangé avant même que vous rentriez.</p>
-            <ul class="checklist">
-              <li><span class="tick">{{ico:check}}</span>Repassage à domicile</li>
-              <li><span class="tick">{{ico:check}}</span>Pliage et rangement dans vos armoires</li>
-              <li><span class="tick">{{ico:check}}</span>Linge de maison et draps</li>
-              <li><span class="tick">{{ico:check}}</span>Chemises sur cintre</li>
-            </ul>
-            <div class="svc__actions"><a class="btn" href="contact.html">Demander un devis <span class="btn__icon">{{ico:arrow-ur}}</span></a><a class="link-arrow" href="services.html#repassage">En savoir plus {{ico:arrow}}</a></div>
-          </div>
-          <div class="svc__media"><img src="{{U:photo-1740684589228-54b6fba08985:1100}}" alt="Repassage d'une chemise verte" loading="lazy"><span class="price-tag">dès <b>27 €</b>/ heure</span></div>
-        </div></div></div>
-      </article>
-
-      <article class="svc" data-acc-item data-reveal>
-        <button class="svc__head" data-acc-head><span class="svc__title"><span class="svc__num">04</span>Vitres &amp; châssis</span><span class="svc__tag">dès 69 €</span><span class="svc__toggle">{{ico:plus}}</span></button>
+        <button class="svc__head" data-acc-head><span class="svc__title"><span class="svc__num">04</span>Vitres &amp; façades</span><span class="svc__tag">sur devis</span><span class="svc__toggle">{{ico:plus}}</span></button>
         <div class="svc__panel"><div class="svc__inner"><div class="svc__body">
           <div class="svc__content">
             <span class="eyebrow">{{ico:window}} Lumière</span>
             <h3>Des vitres <em>qui disparaissent.</em></h3>
-            <p>Plus aucune trace, plus aucun voile : laissez entrer la lumière dans toute la maison, à l'intérieur comme à l'extérieur.</p>
+            <p>Fenêtres, vérandas, vitrines… et même les façades vitrées en hauteur : nous louons le matériel adapté à chaque chantier.</p>
             <ul class="checklist">
               <li><span class="tick">{{ico:check}}</span>Vitres intérieures et extérieures</li>
               <li><span class="tick">{{ico:check}}</span>Châssis, cadres et appuis de fenêtre</li>
-              <li><span class="tick">{{ico:check}}</span>Vérandas et portes-fenêtres</li>
-              <li><span class="tick">{{ico:check}}</span>Miroirs et parois de douche</li>
+              <li><span class="tick">{{ico:check}}</span>Vérandas, vitrines et portes-fenêtres</li>
+              <li><span class="tick">{{ico:check}}</span>Façades et immeubles, même en hauteur</li>
             </ul>
             <div class="svc__actions"><a class="btn" href="contact.html">Demander un devis <span class="btn__icon">{{ico:arrow-ur}}</span></a><a class="link-arrow" href="services.html#vitres">En savoir plus {{ico:arrow}}</a></div>
           </div>
-          <div class="svc__media"><img src="{{U:photo-1581578731548-c64695cc6952:1100}}" alt="Nettoyage d'une fenêtre avec des gants jaunes" loading="lazy"><span class="price-tag">dès <b>69 €</b>forfait</span></div>
+          <div class="svc__media"><img src="{{U:photo-1581578731548-c64695cc6952:1100}}" alt="Nettoyage d'une fenêtre avec des gants jaunes" loading="lazy"><span class="price-tag"><b>Devis</b>gratuit sous 24 h</span></div>
         </div></div></div>
       </article>
 
       <article class="svc" data-acc-item data-reveal>
-        <button class="svc__head" data-acc-head><span class="svc__title"><span class="svc__num">05</span>Fin de bail &amp; déménagement</span><span class="svc__tag">kots dès 129 €</span><span class="svc__toggle">{{ico:plus}}</span></button>
+        <button class="svc__head" data-acc-head><span class="svc__title"><span class="svc__num">05</span>Fin de bail &amp; après travaux</span><span class="svc__tag">sur devis</span><span class="svc__toggle">{{ico:plus}}</span></button>
         <div class="svc__panel"><div class="svc__inner"><div class="svc__body">
           <div class="svc__content">
             <span class="eyebrow">{{ico:key}} État des lieux</span>
-            <h3>Récupérez <em>votre garantie locative.</em></h3>
-            <p>Kot, studio, appartement ou maison : on rend les lieux impeccables pour l'état des lieux de sortie — ou pour votre emménagement.</p>
+            <h3>Rendez les clés <em>l'esprit tranquille.</em></h3>
+            <p>Kot, studio, appartement ou maison : on rend les lieux impeccables pour l'état des lieux — ou on efface les traces du chantier pour que vous puissiez enfin emménager.</p>
             <ul class="checklist">
               <li><span class="tick">{{ico:check}}</span>Kots, studios, appartements, maisons</li>
               <li><span class="tick">{{ico:check}}</span>Intérieur des armoires et électroménagers</li>
-              <li><span class="tick">{{ico:check}}</span>Sols, plinthes, portes, interrupteurs</li>
+              <li><span class="tick">{{ico:check}}</span>Poussière et traces de chantier</li>
               <li><span class="tick">{{ico:check}}</span>Prêt pour la remise des clés</li>
             </ul>
             <div class="svc__actions"><a class="btn" href="contact.html">Demander un devis <span class="btn__icon">{{ico:arrow-ur}}</span></a><a class="link-arrow" href="services.html#fin-de-bail">En savoir plus {{ico:arrow}}</a></div>
           </div>
-          <div class="svc__media"><img src="{{U:photo-1757387240036-d7eb9b096c40:1100}}" alt="Cuisine lumineuse vide et propre" loading="lazy"><span class="price-tag">dès <b>129 €</b>kot / studio</span></div>
+          <div class="svc__media"><img src="{{U:photo-1757387240036-d7eb9b096c40:1100}}" alt="Cuisine lumineuse vide et propre" loading="lazy"><span class="price-tag"><b>Devis</b>gratuit sous 24 h</span></div>
         </div></div></div>
       </article>
 
       <article class="svc" data-acc-item data-reveal>
-        <button class="svc__head" data-acc-head><span class="svc__title"><span class="svc__num">06</span>Bureaux &amp; commerces</span><span class="svc__tag">dès 29 € HTVA/h</span><span class="svc__toggle">{{ico:plus}}</span></button>
+        <button class="svc__head" data-acc-head><span class="svc__title"><span class="svc__num">06</span>Bureaux, commerces &amp; restaurants</span><span class="svc__tag">sur devis</span><span class="svc__toggle">{{ico:plus}}</span></button>
         <div class="svc__panel"><div class="svc__inner"><div class="svc__body">
           <div class="svc__content">
             <span class="eyebrow">{{ico:building}} Professionnels</span>
-            <h3>Un lieu de travail <em>qui donne envie.</em></h3>
-            <p>Bureaux, cabinets, boutiques : accueillez vos équipes et vos clients dans un espace net, à l'heure qui vous convient.</p>
+            <h3>Prêt avant l'ouverture, <em>tous les jours.</em></h3>
+            <p>Bureaux, commerces, restaurants : on intervient quand vous êtes fermés — tôt le matin, le soir ou même la nuit — pour que tout soit impeccable quand vous ouvrez.</p>
             <ul class="checklist">
-              <li><span class="tick">{{ico:check}}</span>Bureaux, open spaces, salles de réunion</li>
-              <li><span class="tick">{{ico:check}}</span>Cuisines, sanitaires et espaces communs</li>
-              <li><span class="tick">{{ico:check}}</span>Vitrines et zone d'accueil</li>
-              <li><span class="tick">{{ico:check}}</span>Tôt le matin, en soirée ou le week-end</li>
+              <li><span class="tick">{{ico:check}}</span>Bureaux et open spaces, au m²</li>
+              <li><span class="tick">{{ico:check}}</span>Restaurants : salle, cuisine, sanitaires</li>
+              <li><span class="tick">{{ico:check}}</span>Commerces, vitrines et accueil</li>
+              <li><span class="tick">{{ico:check}}</span>Copropriétés et communs d'immeubles</li>
             </ul>
-            <div class="svc__actions"><a class="btn" href="contact.html">Demander un devis <span class="btn__icon">{{ico:arrow-ur}}</span></a><a class="link-arrow" href="services.html#bureaux">En savoir plus {{ico:arrow}}</a></div>
+            <div class="svc__actions"><a class="btn" href="contact.html">Parler de mon projet <span class="btn__icon">{{ico:arrow-ur}}</span></a><a class="link-arrow" href="services.html#pros">En savoir plus {{ico:arrow}}</a></div>
           </div>
-          <div class="svc__media"><img src="{{U:photo-1781637590564-01c65dbf2039:1100}}" alt="Nettoyage d'un bureau à l'aspirateur" loading="lazy"><span class="price-tag">dès <b>29 €</b>HTVA / heure</span></div>
+          <div class="svc__media"><img src="{{U:photo-1613274554329-70f997f5789f:1100}}" alt="Salle de restaurant lumineuse et propre" loading="lazy"><span class="price-tag"><b>Tarif</b>négociable</span></div>
         </div></div></div>
       </article>
     </div>
@@ -265,504 +262,7 @@
       <div class="ba__before" aria-hidden="true">
         <img src="{{U:photo-1584622650111-993a426fbf0a:1800}}" alt="">
         <div class="ba__grime"></div>
-        <svg class="ba__dirt" viewBox="0 0 1600 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-        <defs>
-<filter id="dTex" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".005 .011" numOctaves="4" seed="3"/><feColorMatrix values="0 0 0 0 .30  0 0 0 0 .22  0 0 0 0 .11  2.3 0 0 0 -.78"/></filter>
-<filter id="dTex2" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".012 .02" numOctaves="4" seed="11"/><feColorMatrix values="0 0 0 0 .24  0 0 0 0 .18  0 0 0 0 .09  2.6 0 0 0 -.9"/></filter>
-<filter id="dSpeck" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".7" numOctaves="1" seed="5"/><feColorMatrix values="0 0 0 0 .16  0 0 0 0 .12  0 0 0 0 .07  9 0 0 0 -5.7"/></filter>
-<filter id="dRough" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="42"/><feGaussianBlur stdDeviation="1.6"/></filter>
-<filter id="dStain" x="-40%" y="-40%" width="180%" height="180%"><feTurbulence type="fractalNoise" baseFrequency=".025" numOctaves="3" seed="9"/><feDisplacementMap in="SourceGraphic" scale="55"/><feGaussianBlur stdDeviation="7"/></filter>
-<filter id="dSoft"><feGaussianBlur stdDeviation="1.3"/></filter>
-<filter id="dBlur"><feGaussianBlur stdDeviation="14"/></filter>
-<linearGradient id="dFloor" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#fff"/></linearGradient>
-<mask id="dFloorMask"><rect width="1600" height="800" fill="url(#dFloor)"/></mask>
-<radialGradient id="dVig" cx="50%" cy="45%" r="75%"><stop offset=".45" stop-color="#2a1a08" stop-opacity="0"/><stop offset="1" stop-color="#2a1a08" stop-opacity=".6"/></radialGradient>
-</defs>
-        <rect width="1600" height="800" filter="url(#dTex)" opacity=".62"/>
-        <rect width="1600" height="800" filter="url(#dTex2)" mask="url(#dFloorMask)" opacity=".9"/>
-        <ellipse cx="1358" cy="385" rx="35" ry="18" fill="#5a3d1c" opacity="0.35" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="1500" cy="397" rx="42" ry="13" fill="#6b4a22" opacity="0.28" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="1337" cy="487" rx="56" ry="32" fill="#7a5a2e" opacity="0.25" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="1330" cy="534" rx="22" ry="35" fill="#7a5a2e" opacity="0.32" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="1087" cy="562" rx="38" ry="15" fill="#5a3d1c" opacity="0.32" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="789" cy="578" rx="24" ry="25" fill="#5a3d1c" opacity="0.38" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="798" cy="641" rx="62" ry="29" fill="#3f2d17" opacity="0.29" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="883" cy="530" rx="33" ry="20" fill="#5a3d1c" opacity="0.50" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="925" cy="604" rx="44" ry="35" fill="#6b4a22" opacity="0.27" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="358" cy="680" rx="67" ry="30" fill="#6b4a22" opacity="0.31" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="412" cy="709" rx="35" ry="38" fill="#6b4a22" opacity="0.47" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="1321" cy="756" rx="33" ry="13" fill="#3f2d17" opacity="0.31" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="141" cy="777" rx="49" ry="32" fill="#6b4a22" opacity="0.43" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="641" cy="777" rx="44" ry="19" fill="#6b4a22" opacity="0.40" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="859" cy="752" rx="43" ry="28" fill="#3f2d17" opacity="0.28" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="1556" cy="716" rx="26" ry="13" fill="#5a3d1c" opacity="0.21" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="153" cy="447" rx="51" ry="23" fill="#7a5a2e" opacity="0.37" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="623" cy="533" rx="23" ry="32" fill="#3f2d17" opacity="0.48" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="257" cy="261" rx="30" ry="12" fill="#3f2d17" opacity="0.47" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <ellipse cx="502" cy="364" rx="27" ry="30" fill="#6b4a22" opacity="0.27" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        
-        
-        <circle cx="1181" cy="521" r="23" fill="none" stroke="#5c3b17" stroke-width="4.5" opacity=".42" filter="url(#dRough)"/>
-        <circle cx="1423" cy="558" r="28" fill="none" stroke="#5c3b17" stroke-width="3.3" opacity=".42" filter="url(#dRough)"/>
-        <circle cx="1357" cy="555" r="24" fill="none" stroke="#5c3b17" stroke-width="4.1" opacity=".42" filter="url(#dRough)"/>
-        <circle cx="435" cy="601" r="44" fill="#fff" opacity="0.14" filter="url(#dBlur)"/>
-        <circle cx="479" cy="471" r="30" fill="#fff" opacity="0.13" filter="url(#dBlur)"/>
-        <circle cx="314" cy="568" r="32" fill="#fff" opacity="0.10" filter="url(#dBlur)"/>
-        <circle cx="153" cy="111" r="34" fill="#fff" opacity="0.13" filter="url(#dBlur)"/>
-        <circle cx="124" cy="468" r="22" fill="#fff" opacity="0.09" filter="url(#dBlur)"/>
-        <circle cx="136" cy="272" r="33" fill="#fff" opacity="0.10" filter="url(#dBlur)"/>
-        <circle cx="372" cy="380" r="39" fill="#fff" opacity="0.15" filter="url(#dBlur)"/>
-        <circle cx="420" cy="226" r="32" fill="#fff" opacity="0.11" filter="url(#dBlur)"/>
-        <circle cx="169" cy="443" r="29" fill="#fff" opacity="0.11" filter="url(#dBlur)"/>
-        <circle cx="569" cy="128" r="37" fill="#fff" opacity="0.13" filter="url(#dBlur)"/>
-        <circle cx="143" cy="488" r="5.1" fill="#f4f1e6" opacity="0.34" filter="url(#dSoft)"/>
-        <circle cx="213" cy="380" r="2.1" fill="#f4f1e6" opacity="0.37" filter="url(#dSoft)"/>
-        <circle cx="360" cy="570" r="1.8" fill="#f4f1e6" opacity="0.62" filter="url(#dSoft)"/>
-        <circle cx="572" cy="135" r="4.4" fill="#f4f1e6" opacity="0.52" filter="url(#dSoft)"/>
-        <circle cx="118" cy="132" r="4.9" fill="#f4f1e6" opacity="0.39" filter="url(#dSoft)"/>
-        <circle cx="329" cy="350" r="5.4" fill="#f4f1e6" opacity="0.66" filter="url(#dSoft)"/>
-        <circle cx="199" cy="81" r="3.3" fill="#f4f1e6" opacity="0.67" filter="url(#dSoft)"/>
-        <circle cx="534" cy="240" r="4.6" fill="#f4f1e6" opacity="0.59" filter="url(#dSoft)"/>
-        <circle cx="533" cy="451" r="3.7" fill="#f4f1e6" opacity="0.38" filter="url(#dSoft)"/>
-        <circle cx="228" cy="113" r="4.8" fill="#f4f1e6" opacity="0.32" filter="url(#dSoft)"/>
-        <circle cx="279" cy="108" r="3.6" fill="#f4f1e6" opacity="0.67" filter="url(#dSoft)"/>
-        <circle cx="397" cy="112" r="3.8" fill="#f4f1e6" opacity="0.64" filter="url(#dSoft)"/>
-        <circle cx="147" cy="118" r="5.4" fill="#f4f1e6" opacity="0.46" filter="url(#dSoft)"/>
-        <circle cx="618" cy="399" r="4.1" fill="#f4f1e6" opacity="0.32" filter="url(#dSoft)"/>
-        <circle cx="154" cy="448" r="4.0" fill="#f4f1e6" opacity="0.43" filter="url(#dSoft)"/>
-        <circle cx="251" cy="455" r="2.9" fill="#f4f1e6" opacity="0.41" filter="url(#dSoft)"/>
-        <circle cx="181" cy="441" r="3.6" fill="#f4f1e6" opacity="0.67" filter="url(#dSoft)"/>
-        <circle cx="615" cy="85" r="4.3" fill="#f4f1e6" opacity="0.53" filter="url(#dSoft)"/>
-        <circle cx="164" cy="381" r="3.8" fill="#f4f1e6" opacity="0.35" filter="url(#dSoft)"/>
-        <circle cx="298" cy="119" r="2.6" fill="#f4f1e6" opacity="0.41" filter="url(#dSoft)"/>
-        <circle cx="347" cy="384" r="2.9" fill="#f4f1e6" opacity="0.69" filter="url(#dSoft)"/>
-        <circle cx="546" cy="376" r="4.5" fill="#f4f1e6" opacity="0.52" filter="url(#dSoft)"/>
-        <circle cx="613" cy="138" r="5.5" fill="#f4f1e6" opacity="0.41" filter="url(#dSoft)"/>
-        <circle cx="590" cy="496" r="2.2" fill="#f4f1e6" opacity="0.41" filter="url(#dSoft)"/>
-        <circle cx="224" cy="272" r="4.6" fill="#f4f1e6" opacity="0.64" filter="url(#dSoft)"/>
-        <circle cx="383" cy="221" r="5.6" fill="#f4f1e6" opacity="0.32" filter="url(#dSoft)"/>
-        <circle cx="453" cy="544" r="1.7" fill="#f4f1e6" opacity="0.43" filter="url(#dSoft)"/>
-        <circle cx="181" cy="629" r="2.2" fill="#f4f1e6" opacity="0.48" filter="url(#dSoft)"/>
-        <circle cx="491" cy="394" r="2.0" fill="#f4f1e6" opacity="0.68" filter="url(#dSoft)"/>
-        <circle cx="483" cy="163" r="1.7" fill="#f4f1e6" opacity="0.45" filter="url(#dSoft)"/>
-        <circle cx="408" cy="321" r="1.7" fill="#f4f1e6" opacity="0.45" filter="url(#dSoft)"/>
-        <circle cx="614" cy="624" r="1.7" fill="#f4f1e6" opacity="0.44" filter="url(#dSoft)"/>
-        <circle cx="478" cy="453" r="3.1" fill="#f4f1e6" opacity="0.52" filter="url(#dSoft)"/>
-        <circle cx="582" cy="625" r="4.9" fill="#f4f1e6" opacity="0.67" filter="url(#dSoft)"/>
-        <circle cx="238" cy="171" r="5.1" fill="#f4f1e6" opacity="0.37" filter="url(#dSoft)"/>
-        <circle cx="333" cy="180" r="5.7" fill="#f4f1e6" opacity="0.61" filter="url(#dSoft)"/>
-        <circle cx="332" cy="455" r="4.8" fill="#f4f1e6" opacity="0.40" filter="url(#dSoft)"/>
-        <circle cx="196" cy="473" r="3.2" fill="#f4f1e6" opacity="0.32" filter="url(#dSoft)"/>
-        <circle cx="364" cy="192" r="5.6" fill="#f4f1e6" opacity="0.44" filter="url(#dSoft)"/>
-        <circle cx="553" cy="568" r="2.5" fill="#f4f1e6" opacity="0.56" filter="url(#dSoft)"/>
-        <circle cx="325" cy="236" r="1.8" fill="#f4f1e6" opacity="0.61" filter="url(#dSoft)"/>
-        <circle cx="300" cy="365" r="4.6" fill="#f4f1e6" opacity="0.64" filter="url(#dSoft)"/>
-        <circle cx="289" cy="95" r="5.4" fill="#f4f1e6" opacity="0.40" filter="url(#dSoft)"/>
-        <circle cx="424" cy="631" r="1.7" fill="#f4f1e6" opacity="0.54" filter="url(#dSoft)"/>
-        <circle cx="297" cy="520" r="3.5" fill="#f4f1e6" opacity="0.69" filter="url(#dSoft)"/>
-        <circle cx="172" cy="584" r="2.4" fill="#f4f1e6" opacity="0.32" filter="url(#dSoft)"/>
-        <circle cx="345" cy="371" r="5.1" fill="#f4f1e6" opacity="0.57" filter="url(#dSoft)"/>
-        <circle cx="618" cy="493" r="2.4" fill="#f4f1e6" opacity="0.47" filter="url(#dSoft)"/>
-        <circle cx="622" cy="596" r="4.3" fill="#f4f1e6" opacity="0.57" filter="url(#dSoft)"/>
-        <circle cx="177" cy="584" r="3.8" fill="#f4f1e6" opacity="0.57" filter="url(#dSoft)"/>
-        <circle cx="286" cy="470" r="4.0" fill="#f4f1e6" opacity="0.38" filter="url(#dSoft)"/>
-        <circle cx="469" cy="292" r="4.9" fill="#f4f1e6" opacity="0.37" filter="url(#dSoft)"/>
-        <circle cx="417" cy="307" r="5.3" fill="#f4f1e6" opacity="0.42" filter="url(#dSoft)"/>
-        <circle cx="223" cy="520" r="4.2" fill="#f4f1e6" opacity="0.43" filter="url(#dSoft)"/>
-        <circle cx="349" cy="458" r="3.8" fill="#f4f1e6" opacity="0.62" filter="url(#dSoft)"/>
-        <circle cx="628" cy="492" r="4.5" fill="#f4f1e6" opacity="0.41" filter="url(#dSoft)"/>
-        <circle cx="468" cy="427" r="1.9" fill="#f4f1e6" opacity="0.68" filter="url(#dSoft)"/>
-        <circle cx="237" cy="254" r="5.1" fill="#f4f1e6" opacity="0.36" filter="url(#dSoft)"/>
-        <circle cx="135" cy="631" r="4.3" fill="#f4f1e6" opacity="0.61" filter="url(#dSoft)"/>
-        <circle cx="356" cy="576" r="4.1" fill="#f4f1e6" opacity="0.59" filter="url(#dSoft)"/>
-        <circle cx="317" cy="304" r="2.2" fill="#f4f1e6" opacity="0.58" filter="url(#dSoft)"/>
-        <circle cx="592" cy="562" r="5.5" fill="#f4f1e6" opacity="0.61" filter="url(#dSoft)"/>
-        <circle cx="228" cy="530" r="4.6" fill="#f4f1e6" opacity="0.49" filter="url(#dSoft)"/>
-        <circle cx="411" cy="594" r="2.0" fill="#f4f1e6" opacity="0.35" filter="url(#dSoft)"/>
-        <circle cx="361" cy="377" r="4.0" fill="#f4f1e6" opacity="0.43" filter="url(#dSoft)"/>
-        <circle cx="518" cy="328" r="5.2" fill="#f4f1e6" opacity="0.66" filter="url(#dSoft)"/>
-        <circle cx="340" cy="588" r="3.5" fill="#f4f1e6" opacity="0.36" filter="url(#dSoft)"/>
-        <circle cx="575" cy="332" r="4.9" fill="#f4f1e6" opacity="0.64" filter="url(#dSoft)"/>
-        <circle cx="260" cy="515" r="3.7" fill="#f4f1e6" opacity="0.40" filter="url(#dSoft)"/>
-        <circle cx="348" cy="480" r="2.6" fill="#f4f1e6" opacity="0.43" filter="url(#dSoft)"/>
-        <circle cx="592" cy="125" r="2.2" fill="#f4f1e6" opacity="0.45" filter="url(#dSoft)"/>
-        <circle cx="193" cy="200" r="3.4" fill="#f4f1e6" opacity="0.43" filter="url(#dSoft)"/>
-        <circle cx="362" cy="115" r="5.2" fill="#f4f1e6" opacity="0.46" filter="url(#dSoft)"/>
-        <circle cx="526" cy="610" r="1.6" fill="#f4f1e6" opacity="0.65" filter="url(#dSoft)"/>
-        <circle cx="421" cy="347" r="5.7" fill="#f4f1e6" opacity="0.42" filter="url(#dSoft)"/>
-        <circle cx="321" cy="579" r="5.3" fill="#f4f1e6" opacity="0.52" filter="url(#dSoft)"/>
-        <circle cx="507" cy="528" r="5.5" fill="#f4f1e6" opacity="0.50" filter="url(#dSoft)"/>
-        <circle cx="257" cy="352" r="3.2" fill="#f4f1e6" opacity="0.57" filter="url(#dSoft)"/>
-        <circle cx="541" cy="486" r="5.3" fill="#f4f1e6" opacity="0.67" filter="url(#dSoft)"/>
-        <circle cx="640" cy="379" r="5.6" fill="#f4f1e6" opacity="0.54" filter="url(#dSoft)"/>
-        <circle cx="468" cy="127" r="3.4" fill="#f4f1e6" opacity="0.65" filter="url(#dSoft)"/>
-        <circle cx="208" cy="226" r="3.0" fill="#f4f1e6" opacity="0.48" filter="url(#dSoft)"/>
-        <circle cx="292" cy="573" r="2.8" fill="#f4f1e6" opacity="0.68" filter="url(#dSoft)"/>
-        <circle cx="338" cy="548" r="3.6" fill="#f4f1e6" opacity="0.60" filter="url(#dSoft)"/>
-        <circle cx="138" cy="613" r="2.5" fill="#f4f1e6" opacity="0.33" filter="url(#dSoft)"/>
-        <circle cx="627" cy="103" r="1.6" fill="#f4f1e6" opacity="0.40" filter="url(#dSoft)"/>
-        <circle cx="563" cy="428" r="2.6" fill="#f4f1e6" opacity="0.49" filter="url(#dSoft)"/>
-        <circle cx="172" cy="611" r="3.6" fill="#f4f1e6" opacity="0.40" filter="url(#dSoft)"/>
-        <circle cx="309" cy="419" r="5.8" fill="#f4f1e6" opacity="0.59" filter="url(#dSoft)"/>
-        <circle cx="530" cy="172" r="2.9" fill="#f4f1e6" opacity="0.53" filter="url(#dSoft)"/>
-        <path d="M1448 267 q-3 140 -1 281" stroke="#e9e4d4" stroke-width="3.2" stroke-linecap="round" fill="none" opacity="0.40" filter="url(#dSoft)"/>
-        <path d="M1306 147 q-6 118 -2 236" stroke="#e9e4d4" stroke-width="4.6" stroke-linecap="round" fill="none" opacity="0.28" filter="url(#dSoft)"/>
-        <path d="M1527 342 q-2 81 -1 163" stroke="#8a6a3a" stroke-width="2.7" stroke-linecap="round" fill="none" opacity="0.41" filter="url(#dSoft)"/>
-        <path d="M128 211 q-2 96 -1 193" stroke="#8a6a3a" stroke-width="4.7" stroke-linecap="round" fill="none" opacity="0.46" filter="url(#dSoft)"/>
-        <path d="M1129 217 q13 122 4 244" stroke="#8a6a3a" stroke-width="4.7" stroke-linecap="round" fill="none" opacity="0.48" filter="url(#dSoft)"/>
-        <path d="M1225 227 q3 132 1 263" stroke="#8a6a3a" stroke-width="5.5" stroke-linecap="round" fill="none" opacity="0.46" filter="url(#dSoft)"/>
-        <path d="M235 377 q-1 71 -0 141" stroke="#e9e4d4" stroke-width="4.8" stroke-linecap="round" fill="none" opacity="0.33" filter="url(#dSoft)"/>
-        <path d="M822 177 q-4 96 -1 192" stroke="#8a6a3a" stroke-width="3.7" stroke-linecap="round" fill="none" opacity="0.47" filter="url(#dSoft)"/>
-        <path d="M1120 159 q13 46 4 92" stroke="#7a5a30" stroke-width="3.3" stroke-linecap="round" fill="none" opacity="0.35" filter="url(#dSoft)"/>
-        <path d="M909 147 q6 95 2 190" stroke="#8a6a3a" stroke-width="5.3" stroke-linecap="round" fill="none" opacity="0.27" filter="url(#dSoft)"/>
-        <path d="M429 309 q2 77 1 154" stroke="#8a6a3a" stroke-width="4.4" stroke-linecap="round" fill="none" opacity="0.34" filter="url(#dSoft)"/>
-        <path d="M1545 258 q-1 82 -0 164" stroke="#8a6a3a" stroke-width="3.4" stroke-linecap="round" fill="none" opacity="0.28" filter="url(#dSoft)"/>
-        <path d="M387 103 q7 101 2 203" stroke="#7a5a30" stroke-width="3.2" stroke-linecap="round" fill="none" opacity="0.43" filter="url(#dSoft)"/>
-        <path d="M508 272 q3 125 1 250" stroke="#7a5a30" stroke-width="5.4" stroke-linecap="round" fill="none" opacity="0.32" filter="url(#dSoft)"/>
-        <path d="M630 169 q-10 119 -3 239" stroke="#7a5a30" stroke-width="5.9" stroke-linecap="round" fill="none" opacity="0.39" filter="url(#dSoft)"/>
-        <path d="M1114 105 q-0 136 -0 272" stroke="#7a5a30" stroke-width="4.5" stroke-linecap="round" fill="none" opacity="0.37" filter="url(#dSoft)"/>
-        <path d="M744 126 q12 50 4 101" stroke="#8a6a3a" stroke-width="2.9" stroke-linecap="round" fill="none" opacity="0.27" filter="url(#dSoft)"/>
-        <path d="M818 268 q-10 117 -3 234" stroke="#e9e4d4" stroke-width="5.8" stroke-linecap="round" fill="none" opacity="0.27" filter="url(#dSoft)"/>
-        <circle cx="134" cy="749" r="1.7" fill="#1e2318" opacity="0.69"/>
-        <circle cx="275" cy="771" r="1.6" fill="#1e2318" opacity="0.81"/>
-        <circle cx="153" cy="752" r="1.7" fill="#1e2318" opacity="0.68"/>
-        <circle cx="63" cy="791" r="1.0" fill="#1e2318" opacity="0.76"/>
-        <circle cx="278" cy="718" r="1.0" fill="#1e2318" opacity="0.55"/>
-        <circle cx="250" cy="706" r="1.7" fill="#1e2318" opacity="0.73"/>
-        <circle cx="219" cy="693" r="1.4" fill="#1e2318" opacity="0.56"/>
-        <circle cx="367" cy="697" r="1.3" fill="#1e2318" opacity="0.56"/>
-        <circle cx="341" cy="752" r="2.6" fill="#1e2318" opacity="0.53"/>
-        <circle cx="84" cy="714" r="1.1" fill="#1e2318" opacity="0.56"/>
-        <circle cx="94" cy="696" r="2.5" fill="#1e2318" opacity="0.69"/>
-        <circle cx="353" cy="787" r="1.8" fill="#1e2318" opacity="0.64"/>
-        <circle cx="156" cy="732" r="1.4" fill="#1e2318" opacity="0.67"/>
-        <circle cx="206" cy="753" r="2.8" fill="#1e2318" opacity="0.74"/>
-        <circle cx="269" cy="693" r="1.3" fill="#1e2318" opacity="0.72"/>
-        <circle cx="367" cy="752" r="0.8" fill="#1e2318" opacity="0.76"/>
-        <circle cx="352" cy="751" r="2.5" fill="#1e2318" opacity="0.52"/>
-        <circle cx="237" cy="736" r="1.4" fill="#1e2318" opacity="0.85"/>
-        <circle cx="206" cy="775" r="2.9" fill="#1e2318" opacity="0.64"/>
-        <circle cx="195" cy="724" r="1.0" fill="#1e2318" opacity="0.51"/>
-        <circle cx="196" cy="742" r="2.3" fill="#1e2318" opacity="0.61"/>
-        <circle cx="329" cy="694" r="1.0" fill="#1e2318" opacity="0.55"/>
-        <circle cx="84" cy="771" r="2.7" fill="#1e2318" opacity="0.78"/>
-        <circle cx="40" cy="781" r="1.8" fill="#1e2318" opacity="0.47"/>
-        <circle cx="237" cy="755" r="1.9" fill="#1e2318" opacity="0.63"/>
-        <circle cx="60" cy="718" r="1.1" fill="#1e2318" opacity="0.57"/>
-        <circle cx="375" cy="741" r="0.9" fill="#1e2318" opacity="0.70"/>
-        <circle cx="344" cy="765" r="1.5" fill="#1e2318" opacity="0.46"/>
-        <circle cx="195" cy="714" r="2.7" fill="#1e2318" opacity="0.50"/>
-        <circle cx="400" cy="758" r="1.1" fill="#1e2318" opacity="0.82"/>
-        <circle cx="151" cy="764" r="1.7" fill="#1e2318" opacity="0.64"/>
-        <circle cx="219" cy="738" r="1.1" fill="#1e2318" opacity="0.53"/>
-        <circle cx="268" cy="768" r="1.1" fill="#1e2318" opacity="0.48"/>
-        <circle cx="334" cy="780" r="1.5" fill="#1e2318" opacity="0.77"/>
-        <circle cx="142" cy="690" r="2.4" fill="#1e2318" opacity="0.78"/>
-        <circle cx="260" cy="759" r="2.7" fill="#1e2318" opacity="0.63"/>
-        <circle cx="224" cy="725" r="2.5" fill="#1e2318" opacity="0.60"/>
-        <circle cx="394" cy="781" r="3.0" fill="#1e2318" opacity="0.55"/>
-        <circle cx="186" cy="780" r="1.7" fill="#1e2318" opacity="0.58"/>
-        <circle cx="220" cy="786" r="1.6" fill="#1e2318" opacity="0.85"/>
-        <circle cx="341" cy="758" r="1.1" fill="#1e2318" opacity="0.84"/>
-        <circle cx="88" cy="791" r="1.5" fill="#1e2318" opacity="0.49"/>
-        <circle cx="361" cy="700" r="2.8" fill="#1e2318" opacity="0.46"/>
-        <circle cx="95" cy="781" r="2.9" fill="#1e2318" opacity="0.48"/>
-        <circle cx="337" cy="718" r="2.2" fill="#1e2318" opacity="0.61"/>
-        <circle cx="71" cy="724" r="2.3" fill="#1e2318" opacity="0.66"/>
-        <circle cx="403" cy="756" r="2.8" fill="#1e2318" opacity="0.65"/>
-        <circle cx="246" cy="755" r="1.3" fill="#1e2318" opacity="0.72"/>
-        <circle cx="149" cy="714" r="1.0" fill="#1e2318" opacity="0.84"/>
-        <circle cx="329" cy="764" r="1.0" fill="#1e2318" opacity="0.52"/>
-        <circle cx="154" cy="693" r="1.5" fill="#1e2318" opacity="0.47"/>
-        <circle cx="176" cy="735" r="1.3" fill="#1e2318" opacity="0.61"/>
-        <circle cx="299" cy="709" r="1.2" fill="#1e2318" opacity="0.69"/>
-        <circle cx="185" cy="762" r="1.9" fill="#1e2318" opacity="0.68"/>
-        <circle cx="128" cy="757" r="1.8" fill="#1e2318" opacity="0.72"/>
-        <circle cx="382" cy="739" r="1.4" fill="#1e2318" opacity="0.67"/>
-        <circle cx="68" cy="789" r="3.0" fill="#1e2318" opacity="0.57"/>
-        <circle cx="406" cy="762" r="1.8" fill="#1e2318" opacity="0.57"/>
-        <circle cx="420" cy="780" r="1.0" fill="#1e2318" opacity="0.60"/>
-        <circle cx="176" cy="721" r="2.3" fill="#1e2318" opacity="0.46"/>
-        <circle cx="355" cy="732" r="0.8" fill="#1e2318" opacity="0.80"/>
-        <circle cx="336" cy="792" r="2.8" fill="#1e2318" opacity="0.75"/>
-        <circle cx="356" cy="785" r="2.5" fill="#1e2318" opacity="0.54"/>
-        <circle cx="345" cy="713" r="1.2" fill="#1e2318" opacity="0.55"/>
-        <circle cx="327" cy="771" r="2.3" fill="#1e2318" opacity="0.50"/>
-        <circle cx="77" cy="756" r="0.9" fill="#1e2318" opacity="0.77"/>
-        <circle cx="53" cy="728" r="1.1" fill="#1e2318" opacity="0.81"/>
-        <circle cx="164" cy="734" r="1.2" fill="#1e2318" opacity="0.76"/>
-        <circle cx="373" cy="728" r="1.9" fill="#1e2318" opacity="0.56"/>
-        <circle cx="103" cy="786" r="2.9" fill="#1e2318" opacity="0.84"/>
-        <circle cx="152" cy="781" r="2.6" fill="#1e2318" opacity="0.64"/>
-        <circle cx="69" cy="769" r="1.3" fill="#1e2318" opacity="0.72"/>
-        <circle cx="296" cy="732" r="2.7" fill="#1e2318" opacity="0.67"/>
-        <circle cx="74" cy="731" r="1.4" fill="#1e2318" opacity="0.50"/>
-        <circle cx="180" cy="769" r="1.4" fill="#1e2318" opacity="0.60"/>
-        <circle cx="283" cy="729" r="2.3" fill="#1e2318" opacity="0.64"/>
-        <circle cx="275" cy="789" r="1.5" fill="#1e2318" opacity="0.69"/>
-        <circle cx="286" cy="757" r="1.8" fill="#1e2318" opacity="0.73"/>
-        <circle cx="287" cy="702" r="0.9" fill="#1e2318" opacity="0.46"/>
-        <circle cx="418" cy="702" r="1.3" fill="#1e2318" opacity="0.67"/>
-        <circle cx="188" cy="729" r="2.9" fill="#1e2318" opacity="0.73"/>
-        <circle cx="245" cy="752" r="2.4" fill="#1e2318" opacity="0.80"/>
-        <circle cx="289" cy="778" r="2.2" fill="#1e2318" opacity="0.83"/>
-        <circle cx="146" cy="762" r="1.3" fill="#1e2318" opacity="0.63"/>
-        <circle cx="130" cy="728" r="3.0" fill="#1e2318" opacity="0.60"/>
-        <circle cx="383" cy="758" r="0.9" fill="#1e2318" opacity="0.56"/>
-        <circle cx="408" cy="790" r="2.6" fill="#1e2318" opacity="0.49"/>
-        <circle cx="121" cy="757" r="2.9" fill="#1e2318" opacity="0.47"/>
-        <circle cx="167" cy="794" r="2.5" fill="#1e2318" opacity="0.53"/>
-        <circle cx="355" cy="748" r="2.1" fill="#1e2318" opacity="0.78"/>
-        <circle cx="129" cy="771" r="2.5" fill="#1e2318" opacity="0.69"/>
-        <circle cx="145" cy="793" r="3.0" fill="#1e2318" opacity="0.67"/>
-        <circle cx="343" cy="702" r="2.7" fill="#1e2318" opacity="0.50"/>
-        <circle cx="176" cy="773" r="2.1" fill="#1e2318" opacity="0.46"/>
-        <circle cx="141" cy="703" r="1.7" fill="#1e2318" opacity="0.50"/>
-        <circle cx="64" cy="737" r="1.6" fill="#1e2318" opacity="0.69"/>
-        <circle cx="212" cy="713" r="2.2" fill="#1e2318" opacity="0.74"/>
-        <circle cx="385" cy="759" r="1.5" fill="#1e2318" opacity="0.71"/>
-        <circle cx="52" cy="795" r="2.7" fill="#1e2318" opacity="0.62"/>
-        <circle cx="81" cy="765" r="1.8" fill="#1e2318" opacity="0.81"/>
-        <circle cx="162" cy="706" r="1.1" fill="#1e2318" opacity="0.70"/>
-        <circle cx="262" cy="765" r="1.6" fill="#1e2318" opacity="0.69"/>
-        <circle cx="152" cy="743" r="1.7" fill="#1e2318" opacity="0.77"/>
-        <circle cx="83" cy="759" r="2.7" fill="#1e2318" opacity="0.67"/>
-        <circle cx="369" cy="735" r="2.8" fill="#1e2318" opacity="0.62"/>
-        <circle cx="354" cy="732" r="2.4" fill="#1e2318" opacity="0.58"/>
-        <circle cx="159" cy="717" r="2.9" fill="#1e2318" opacity="0.72"/>
-        <circle cx="220" cy="700" r="1.0" fill="#1e2318" opacity="0.62"/>
-        <circle cx="323" cy="729" r="1.1" fill="#1e2318" opacity="0.47"/>
-        <circle cx="404" cy="749" r="2.3" fill="#1e2318" opacity="0.61"/>
-        <circle cx="372" cy="789" r="1.7" fill="#1e2318" opacity="0.82"/>
-        <circle cx="60" cy="720" r="1.5" fill="#1e2318" opacity="0.49"/>
-        <circle cx="233" cy="706" r="1.9" fill="#1e2318" opacity="0.79"/>
-        <circle cx="173" cy="748" r="1.1" fill="#1e2318" opacity="0.56"/>
-        <circle cx="126" cy="735" r="2.0" fill="#1e2318" opacity="0.76"/>
-        <circle cx="276" cy="761" r="2.0" fill="#1e2318" opacity="0.69"/>
-        <circle cx="290" cy="763" r="0.9" fill="#1e2318" opacity="0.56"/>
-        <circle cx="330" cy="787" r="1.6" fill="#1e2318" opacity="0.52"/>
-        <circle cx="94" cy="759" r="1.0" fill="#1e2318" opacity="0.75"/>
-        <circle cx="409" cy="700" r="2.0" fill="#1e2318" opacity="0.60"/>
-        <circle cx="212" cy="707" r="1.5" fill="#1e2318" opacity="0.58"/>
-        <circle cx="398" cy="753" r="2.7" fill="#1e2318" opacity="0.51"/>
-        <circle cx="327" cy="695" r="1.0" fill="#1e2318" opacity="0.63"/>
-        <circle cx="201" cy="754" r="1.7" fill="#1e2318" opacity="0.54"/>
-        <circle cx="235" cy="726" r="1.0" fill="#1e2318" opacity="0.72"/>
-        <circle cx="265" cy="745" r="1.5" fill="#1e2318" opacity="0.54"/>
-        <circle cx="414" cy="696" r="1.2" fill="#1e2318" opacity="0.83"/>
-        <circle cx="332" cy="770" r="1.4" fill="#1e2318" opacity="0.50"/>
-        <circle cx="229" cy="735" r="1.1" fill="#1e2318" opacity="0.66"/>
-        <circle cx="127" cy="749" r="2.3" fill="#1e2318" opacity="0.59"/>
-        <circle cx="191" cy="768" r="1.8" fill="#1e2318" opacity="0.63"/>
-        <circle cx="70" cy="723" r="1.7" fill="#1e2318" opacity="0.61"/>
-        <circle cx="283" cy="720" r="1.7" fill="#1e2318" opacity="0.84"/>
-        <circle cx="105" cy="789" r="1.8" fill="#1e2318" opacity="0.73"/>
-        <circle cx="178" cy="736" r="1.0" fill="#1e2318" opacity="0.62"/>
-        <circle cx="192" cy="698" r="2.7" fill="#1e2318" opacity="0.75"/>
-        <circle cx="124" cy="772" r="1.0" fill="#1e2318" opacity="0.70"/>
-        <circle cx="242" cy="710" r="2.5" fill="#1e2318" opacity="0.59"/>
-        <circle cx="404" cy="758" r="1.1" fill="#1e2318" opacity="0.49"/>
-        <circle cx="137" cy="708" r="1.1" fill="#1e2318" opacity="0.75"/>
-        <circle cx="738" cy="786" r="2.2" fill="#1e2318" opacity="0.64"/>
-        <circle cx="855" cy="752" r="2.3" fill="#1e2318" opacity="0.80"/>
-        <circle cx="874" cy="789" r="1.5" fill="#1e2318" opacity="0.84"/>
-        <circle cx="796" cy="740" r="1.8" fill="#1e2318" opacity="0.70"/>
-        <circle cx="911" cy="753" r="1.6" fill="#1e2318" opacity="0.48"/>
-        <circle cx="831" cy="703" r="1.6" fill="#1e2318" opacity="0.56"/>
-        <circle cx="875" cy="788" r="1.0" fill="#1e2318" opacity="0.69"/>
-        <circle cx="812" cy="752" r="2.9" fill="#1e2318" opacity="0.75"/>
-        <circle cx="730" cy="782" r="2.1" fill="#1e2318" opacity="0.53"/>
-        <circle cx="865" cy="745" r="2.9" fill="#1e2318" opacity="0.63"/>
-        <circle cx="915" cy="775" r="3.0" fill="#1e2318" opacity="0.48"/>
-        <circle cx="875" cy="704" r="2.4" fill="#1e2318" opacity="0.85"/>
-        <circle cx="846" cy="755" r="1.6" fill="#1e2318" opacity="0.82"/>
-        <circle cx="813" cy="770" r="2.3" fill="#1e2318" opacity="0.47"/>
-        <circle cx="871" cy="730" r="1.5" fill="#1e2318" opacity="0.67"/>
-        <circle cx="813" cy="723" r="2.7" fill="#1e2318" opacity="0.84"/>
-        <circle cx="865" cy="714" r="1.0" fill="#1e2318" opacity="0.72"/>
-        <circle cx="940" cy="728" r="2.2" fill="#1e2318" opacity="0.71"/>
-        <circle cx="751" cy="764" r="1.0" fill="#1e2318" opacity="0.67"/>
-        <circle cx="874" cy="730" r="1.1" fill="#1e2318" opacity="0.73"/>
-        <circle cx="947" cy="790" r="2.8" fill="#1e2318" opacity="0.49"/>
-        <circle cx="881" cy="746" r="0.8" fill="#1e2318" opacity="0.57"/>
-        <circle cx="948" cy="731" r="2.5" fill="#1e2318" opacity="0.53"/>
-        <circle cx="960" cy="714" r="1.5" fill="#1e2318" opacity="0.77"/>
-        <circle cx="842" cy="749" r="2.4" fill="#1e2318" opacity="0.66"/>
-        <circle cx="879" cy="779" r="2.2" fill="#1e2318" opacity="0.69"/>
-        <circle cx="757" cy="716" r="2.3" fill="#1e2318" opacity="0.70"/>
-        <circle cx="937" cy="765" r="0.9" fill="#1e2318" opacity="0.60"/>
-        <circle cx="893" cy="787" r="2.1" fill="#1e2318" opacity="0.75"/>
-        <circle cx="908" cy="721" r="1.3" fill="#1e2318" opacity="0.84"/>
-        <circle cx="908" cy="781" r="1.2" fill="#1e2318" opacity="0.72"/>
-        <circle cx="857" cy="740" r="2.5" fill="#1e2318" opacity="0.76"/>
-        <circle cx="841" cy="738" r="1.2" fill="#1e2318" opacity="0.53"/>
-        <circle cx="865" cy="779" r="0.9" fill="#1e2318" opacity="0.64"/>
-        <circle cx="809" cy="784" r="2.4" fill="#1e2318" opacity="0.66"/>
-        <circle cx="750" cy="708" r="1.2" fill="#1e2318" opacity="0.63"/>
-        <circle cx="843" cy="775" r="1.0" fill="#1e2318" opacity="0.81"/>
-        <circle cx="916" cy="780" r="2.8" fill="#1e2318" opacity="0.62"/>
-        <circle cx="815" cy="734" r="1.6" fill="#1e2318" opacity="0.48"/>
-        <circle cx="774" cy="729" r="1.0" fill="#1e2318" opacity="0.74"/>
-        <circle cx="800" cy="713" r="0.9" fill="#1e2318" opacity="0.82"/>
-        <circle cx="833" cy="775" r="2.5" fill="#1e2318" opacity="0.64"/>
-        <circle cx="868" cy="782" r="0.8" fill="#1e2318" opacity="0.54"/>
-        <circle cx="756" cy="785" r="2.1" fill="#1e2318" opacity="0.62"/>
-        <circle cx="906" cy="721" r="1.1" fill="#1e2318" opacity="0.55"/>
-        <circle cx="873" cy="756" r="0.9" fill="#1e2318" opacity="0.78"/>
-        <circle cx="840" cy="748" r="2.2" fill="#1e2318" opacity="0.68"/>
-        <circle cx="892" cy="726" r="0.8" fill="#1e2318" opacity="0.59"/>
-        <circle cx="857" cy="717" r="2.3" fill="#1e2318" opacity="0.66"/>
-        <circle cx="807" cy="786" r="2.0" fill="#1e2318" opacity="0.76"/>
-        <circle cx="842" cy="702" r="2.7" fill="#1e2318" opacity="0.47"/>
-        <circle cx="813" cy="734" r="2.4" fill="#1e2318" opacity="0.59"/>
-        <circle cx="736" cy="722" r="2.2" fill="#1e2318" opacity="0.49"/>
-        <circle cx="860" cy="768" r="1.1" fill="#1e2318" opacity="0.59"/>
-        <circle cx="801" cy="758" r="2.6" fill="#1e2318" opacity="0.72"/>
-        <circle cx="955" cy="743" r="1.2" fill="#1e2318" opacity="0.50"/>
-        <circle cx="892" cy="785" r="0.9" fill="#1e2318" opacity="0.53"/>
-        <circle cx="910" cy="780" r="1.5" fill="#1e2318" opacity="0.57"/>
-        <circle cx="816" cy="773" r="1.8" fill="#1e2318" opacity="0.46"/>
-        <circle cx="875" cy="726" r="2.7" fill="#1e2318" opacity="0.47"/>
-        <circle cx="877" cy="725" r="2.6" fill="#1e2318" opacity="0.62"/>
-        <circle cx="816" cy="740" r="2.9" fill="#1e2318" opacity="0.59"/>
-        <circle cx="765" cy="762" r="1.6" fill="#1e2318" opacity="0.77"/>
-        <circle cx="784" cy="707" r="1.7" fill="#1e2318" opacity="0.62"/>
-        <circle cx="959" cy="716" r="1.4" fill="#1e2318" opacity="0.49"/>
-        <circle cx="799" cy="727" r="1.8" fill="#1e2318" opacity="0.74"/>
-        <circle cx="760" cy="740" r="1.8" fill="#1e2318" opacity="0.74"/>
-        <circle cx="939" cy="755" r="1.8" fill="#1e2318" opacity="0.71"/>
-        <circle cx="910" cy="705" r="2.3" fill="#1e2318" opacity="0.61"/>
-        <circle cx="843" cy="767" r="1.2" fill="#1e2318" opacity="0.46"/>
-        <circle cx="1582" cy="529" r="1.8" fill="#1e2318" opacity="0.50"/>
-        <circle cx="1508" cy="522" r="1.6" fill="#1e2318" opacity="0.83"/>
-        <circle cx="1484" cy="414" r="1.8" fill="#1e2318" opacity="0.60"/>
-        <circle cx="1533" cy="397" r="1.1" fill="#1e2318" opacity="0.60"/>
-        <circle cx="1518" cy="441" r="2.9" fill="#1e2318" opacity="0.46"/>
-        <circle cx="1502" cy="494" r="2.8" fill="#1e2318" opacity="0.50"/>
-        <circle cx="1573" cy="535" r="1.3" fill="#1e2318" opacity="0.69"/>
-        <circle cx="1563" cy="600" r="1.2" fill="#1e2318" opacity="0.50"/>
-        <circle cx="1489" cy="418" r="2.4" fill="#1e2318" opacity="0.85"/>
-        <circle cx="1577" cy="593" r="3.0" fill="#1e2318" opacity="0.72"/>
-        <circle cx="1565" cy="501" r="1.4" fill="#1e2318" opacity="0.57"/>
-        <circle cx="1499" cy="536" r="2.3" fill="#1e2318" opacity="0.52"/>
-        <circle cx="1523" cy="429" r="3.0" fill="#1e2318" opacity="0.77"/>
-        <circle cx="1508" cy="489" r="1.6" fill="#1e2318" opacity="0.68"/>
-        <circle cx="1536" cy="596" r="1.1" fill="#1e2318" opacity="0.80"/>
-        <circle cx="1488" cy="468" r="2.4" fill="#1e2318" opacity="0.64"/>
-        <circle cx="1529" cy="470" r="2.1" fill="#1e2318" opacity="0.50"/>
-        <circle cx="1518" cy="396" r="1.8" fill="#1e2318" opacity="0.66"/>
-        <circle cx="1495" cy="562" r="2.0" fill="#1e2318" opacity="0.69"/>
-        <circle cx="1572" cy="408" r="1.9" fill="#1e2318" opacity="0.80"/>
-        <circle cx="1580" cy="494" r="1.5" fill="#1e2318" opacity="0.51"/>
-        <circle cx="1592" cy="430" r="2.9" fill="#1e2318" opacity="0.66"/>
-        <circle cx="1514" cy="397" r="1.2" fill="#1e2318" opacity="0.83"/>
-        <circle cx="1513" cy="518" r="2.2" fill="#1e2318" opacity="0.49"/>
-        <circle cx="1557" cy="510" r="2.1" fill="#1e2318" opacity="0.52"/>
-        <circle cx="1555" cy="578" r="1.5" fill="#1e2318" opacity="0.82"/>
-        <circle cx="1485" cy="570" r="1.0" fill="#1e2318" opacity="0.83"/>
-        <circle cx="1573" cy="438" r="1.3" fill="#1e2318" opacity="0.68"/>
-        <circle cx="1554" cy="387" r="2.8" fill="#1e2318" opacity="0.67"/>
-        <circle cx="1557" cy="446" r="1.3" fill="#1e2318" opacity="0.77"/>
-        <circle cx="1529" cy="480" r="2.3" fill="#1e2318" opacity="0.51"/>
-        <circle cx="1530" cy="482" r="1.5" fill="#1e2318" opacity="0.51"/>
-        <circle cx="1583" cy="450" r="3.0" fill="#1e2318" opacity="0.59"/>
-        <circle cx="1528" cy="547" r="1.9" fill="#1e2318" opacity="0.49"/>
-        <circle cx="1509" cy="407" r="1.8" fill="#1e2318" opacity="0.51"/>
-        <circle cx="1486" cy="588" r="2.7" fill="#1e2318" opacity="0.62"/>
-        <circle cx="1596" cy="579" r="2.6" fill="#1e2318" opacity="0.82"/>
-        <circle cx="1567" cy="422" r="1.2" fill="#1e2318" opacity="0.85"/>
-        <circle cx="1536" cy="573" r="1.9" fill="#1e2318" opacity="0.49"/>
-        <circle cx="1527" cy="481" r="1.3" fill="#1e2318" opacity="0.68"/>
-        <circle cx="1486" cy="442" r="2.1" fill="#1e2318" opacity="0.79"/>
-        <circle cx="1561" cy="443" r="0.8" fill="#1e2318" opacity="0.49"/>
-        <circle cx="1496" cy="438" r="1.6" fill="#1e2318" opacity="0.61"/>
-        <circle cx="1485" cy="391" r="2.0" fill="#1e2318" opacity="0.60"/>
-        <circle cx="1515" cy="465" r="1.8" fill="#1e2318" opacity="0.67"/>
-        <circle cx="1579" cy="517" r="2.1" fill="#1e2318" opacity="0.50"/>
-        <circle cx="1492" cy="462" r="3.0" fill="#1e2318" opacity="0.67"/>
-        <circle cx="1524" cy="412" r="2.1" fill="#1e2318" opacity="0.61"/>
-        <circle cx="1485" cy="389" r="2.4" fill="#1e2318" opacity="0.77"/>
-        <circle cx="1542" cy="413" r="2.8" fill="#1e2318" opacity="0.51"/>
-        <circle cx="1446" cy="327" r="2.7" fill="#eef3f6" opacity="0.67"/>
-        <circle cx="1415" cy="385" r="3.0" fill="#eef3f6" opacity="0.63"/>
-        <circle cx="1291" cy="378" r="2.9" fill="#eef3f6" opacity="0.46"/>
-        <circle cx="1236" cy="283" r="2.7" fill="#eef3f6" opacity="0.56"/>
-        <circle cx="1435" cy="443" r="3.4" fill="#eef3f6" opacity="0.66"/>
-        <circle cx="1213" cy="398" r="4.4" fill="#eef3f6" opacity="0.65"/>
-        <circle cx="1200" cy="271" r="2.9" fill="#eef3f6" opacity="0.63"/>
-        <circle cx="1372" cy="423" r="2.6" fill="#eef3f6" opacity="0.74"/>
-        <circle cx="1205" cy="380" r="3.6" fill="#eef3f6" opacity="0.52"/>
-        <circle cx="1274" cy="348" r="2.7" fill="#eef3f6" opacity="0.52"/>
-        <circle cx="1296" cy="388" r="2.9" fill="#eef3f6" opacity="0.75"/>
-        <circle cx="1375" cy="408" r="3.1" fill="#eef3f6" opacity="0.65"/>
-        <circle cx="1469" cy="360" r="2.6" fill="#eef3f6" opacity="0.78"/>
-        <circle cx="1281" cy="372" r="3.1" fill="#eef3f6" opacity="0.69"/>
-        <circle cx="1424" cy="403" r="3.9" fill="#eef3f6" opacity="0.54"/>
-        <circle cx="1289" cy="461" r="2.3" fill="#eef3f6" opacity="0.55"/>
-        <circle cx="1450" cy="466" r="3.8" fill="#eef3f6" opacity="0.70"/>
-        <circle cx="1362" cy="363" r="2.9" fill="#eef3f6" opacity="0.65"/>
-        <circle cx="1447" cy="412" r="2.4" fill="#eef3f6" opacity="0.65"/>
-        <circle cx="1310" cy="448" r="2.7" fill="#eef3f6" opacity="0.57"/>
-        <circle cx="1391" cy="291" r="1.6" fill="#eef3f6" opacity="0.78"/>
-        <circle cx="1148" cy="454" r="3.5" fill="#eef3f6" opacity="0.71"/>
-        <ellipse cx="1214" cy="407" rx="12" ry="20" fill="#b9b2a3" opacity=".22" filter="url(#dSoft)"/>
-        <ellipse cx="1231" cy="271" rx="16" ry="16" fill="#b9b2a3" opacity=".22" filter="url(#dSoft)"/>
-        <ellipse cx="1165" cy="422" rx="12" ry="16" fill="#b9b2a3" opacity=".22" filter="url(#dSoft)"/>
-        <ellipse cx="1180" cy="313" rx="14" ry="21" fill="#b9b2a3" opacity=".22" filter="url(#dSoft)"/>
-        <ellipse cx="1191" cy="433" rx="18" ry="16" fill="#b9b2a3" opacity=".22" filter="url(#dSoft)"/>
-        <ellipse cx="1346" cy="417" rx="14" ry="21" fill="#b9b2a3" opacity=".22" filter="url(#dSoft)"/>
-        <polygon points="1195,733 1200,728 1201,734 1194,735 1198,734" fill="#8a6a3f" opacity=".85"/>
-        <polygon points="1561,746 1561,745 1550,742 1551,746 1553,747" fill="#3b2c1a" opacity=".85"/>
-        <polygon points="1393,721 1394,720 1398,720 1390,715 1394,719" fill="#5b4426" opacity=".85"/>
-        <polygon points="345,782 333,785 334,776 337,778 336,778" fill="#a3895c" opacity=".85"/>
-        <polygon points="1485,734 1495,726 1486,729 1491,732 1498,735" fill="#a3895c" opacity=".85"/>
-        <polygon points="1099,758 1110,762 1101,771 1099,766 1109,767" fill="#5b4426" opacity=".85"/>
-        <polygon points="1211,767 1208,764 1213,761 1212,772 1204,767" fill="#5b4426" opacity=".85"/>
-        <polygon points="563,752 563,752 568,751 566,752 562,752" fill="#a3895c" opacity=".85"/>
-        <polygon points="1154,742 1143,738 1144,748 1157,734 1157,733" fill="#3b2c1a" opacity=".85"/>
-        <polygon points="350,724 345,723 346,723 345,711 353,722" fill="#5b4426" opacity=".85"/>
-        <polygon points="1048,737 1049,734 1043,732 1046,738 1048,737" fill="#5b4426" opacity=".85"/>
-        <polygon points="450,738 443,739 446,739 450,732 444,732" fill="#8a6a3f" opacity=".85"/>
-        <polygon points="737,758 740,766 745,770 735,774 736,772" fill="#a3895c" opacity=".85"/>
-        <polygon points="931,780 942,775 933,771 936,776 938,769" fill="#3b2c1a" opacity=".85"/>
-        <polygon points="904,708 903,711 902,707 899,710 900,706" fill="#5b4426" opacity=".85"/>
-        <polygon points="1279,788 1268,784 1269,789 1278,792 1267,790" fill="#5b4426" opacity=".85"/>
-        <polygon points="150,733 160,740 159,735 152,744 154,744" fill="#5b4426" opacity=".85"/>
-        <polygon points="1471,791 1465,792 1465,795 1467,794 1466,792" fill="#a3895c" opacity=".85"/>
-        <polygon points="536,742 540,742 533,732 533,730 543,741" fill="#8a6a3f" opacity=".85"/>
-        <polygon points="465,785 464,788 470,789 468,792 463,793" fill="#3b2c1a" opacity=".85"/>
-        <polygon points="758,771 759,775 767,776 762,774 758,774" fill="#8a6a3f" opacity=".85"/>
-        <polygon points="1207,745 1203,742 1209,744 1214,744 1211,742" fill="#8a6a3f" opacity=".85"/>
-        <polygon points="869,742 866,742 869,742 870,740 870,742" fill="#5b4426" opacity=".85"/>
-        <polygon points="360,751 362,751 365,760 360,755 370,755" fill="#8a6a3f" opacity=".85"/>
-        <polygon points="213,733 214,739 218,743 219,744 213,739" fill="#8a6a3f" opacity=".85"/>
-        <polygon points="421,783 426,789 417,787 422,782 425,779" fill="#5b4426" opacity=".85"/>
-        <polygon points="947,767 944,769 954,771 955,770 953,767" fill="#8a6a3f" opacity=".85"/>
-        <polygon points="821,795 820,794 824,792 823,790 820,796" fill="#3b2c1a" opacity=".85"/>
-        <polygon points="414,756 416,758 415,752 413,752 416,758" fill="#5b4426" opacity=".85"/>
-        <polygon points="1171,732 1174,732 1172,731 1174,734 1174,730" fill="#a3895c" opacity=".85"/>
-        <polygon points="906,751 899,763 904,760 908,755 901,762" fill="#5b4426" opacity=".85"/>
-        <polygon points="280,731 285,732 280,729 282,734 287,728" fill="#8a6a3f" opacity=".85"/>
-        <polygon points="284,704 284,705 280,709 282,707 278,707" fill="#5b4426" opacity=".85"/>
-        <polygon points="787,724 790,726 792,719 787,724 787,726" fill="#5b4426" opacity=".85"/>
-        <path d="M950 722 c15 3 87 -2 110 -2" stroke="#241a12" stroke-width="1.3" fill="none" opacity=".75"/>
-        <path d="M543 744 c26 18 49 -0 104 -10" stroke="#241a12" stroke-width="1.3" fill="none" opacity=".75"/>
-        <path d="M1039 747 c23 -26 89 -1 88 0" stroke="#241a12" stroke-width="1.3" fill="none" opacity=".75"/>
-        <path d="M1393 744 c3 17 45 20 98 6" stroke="#241a12" stroke-width="1.3" fill="none" opacity=".75"/>
-        <path d="M265 755 c13 -9 65 -23 129 7" stroke="#241a12" stroke-width="1.3" fill="none" opacity=".75"/>
-        <path d="M689 753 c37 -4 21 -12 96 1" stroke="#241a12" stroke-width="1.3" fill="none" opacity=".75"/>
-        <path d="M934 726 c-4 -7 74 4 95 -6" stroke="#241a12" stroke-width="1.3" fill="none" opacity=".75"/>
-        <path d="M183 656 c-7 28 28 22 70 -8" stroke="#241a12" stroke-width="1.3" fill="none" opacity=".75"/>
-        <path d="M765 671 c-1 -1 51 10 82 -8" stroke="#241a12" stroke-width="1.3" fill="none" opacity=".75"/>
-        <path d="M532 766 l355 -11" stroke="#3a2814" stroke-width="10" stroke-linecap="round" opacity=".35" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <path d="M647 737 l558 5" stroke="#3a2814" stroke-width="11" stroke-linecap="round" opacity=".35" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <path d="M721 729 l406 10" stroke="#3a2814" stroke-width="10" stroke-linecap="round" opacity=".35" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <path d="M122 700 l326 11" stroke="#3a2814" stroke-width="8" stroke-linecap="round" opacity=".35" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <path d="M271 753 l428 -3" stroke="#3a2814" stroke-width="7" stroke-linecap="round" opacity=".35" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <path d="M526 749 l566 4" stroke="#3a2814" stroke-width="11" stroke-linecap="round" opacity=".35" filter="url(#dStain)" style="mix-blend-mode:multiply"/>
-        <rect width="1600" height="800" filter="url(#dSpeck)" opacity=".8"/>
-        <rect width="1600" height="800" fill="url(#dVig)"/>
-        </svg>
+        {{BA_DIRT}}
       </div>
       <span class="ba__label ba__label--before">Avant</span>
       <span class="ba__label ba__label--after">Après Nese Pro</span>
@@ -793,9 +293,9 @@
         <div class="why__badge"><span class="mini-feat__ico">{{ico:shield}}</span><div><b>Personnel déclaré &amp; assuré</b><span>Responsabilité civile professionnelle incluse</span></div></div>
       </div>
       <div class="why__card" data-reveal style="--d:.05s"><span class="ico-box">{{ico:user-check}}</span><h3>Toujours la même personne</h3><p>Votre aide-ménagère attitrée connaît vos habitudes, vos priorités… et où ranger les tasses.</p></div>
-      <div class="why__card" data-reveal style="--d:.12s"><span class="ico-box">{{ico:grad}}</span><h3>Formée chez nous</h3><p>Techniques, produits, matériaux délicats : chaque aide-ménagère suit notre formation avant sa première mission.</p></div>
-      <div class="why__card" data-reveal style="--d:.19s"><span class="ico-box">{{ico:leaf}}</span><h3>Produits respectueux</h3><p>Des produits écolabellisés, sûrs pour les enfants et les animaux — ou les vôtres, si vous préférez.</p></div>
-      <div class="why__card" data-reveal style="--d:.26s"><span class="ico-box">{{ico:calendar}}</span><h3>Flexible, vraiment</h3><p>Pause pendant les vacances, report d'un passage : prévenez-nous 48 h avant, c'est sans frais.</p></div>
+      <div class="why__card" data-reveal style="--d:.12s"><span class="ico-box">{{ico:award}}</span><h3>10 ans de métier</h3><p>Plus de dix ans d'expérience et une équipe formée : techniques, produits, matériaux délicats.</p></div>
+      <div class="why__card" data-reveal style="--d:.19s"><span class="ico-box">{{ico:leaf}}</span><h3>Des produits choisis avec vous</h3><p>Les vôtres par défaut. Si on apporte les nôtres, on vous dit lesquels à l'avance, en privilégiant l'écologique.</p></div>
+      <div class="why__card" data-reveal style="--d:.26s"><span class="ico-box">{{ico:calendar}}</span><h3>Rapide et flexible</h3><p>Démarrage sous 72 h. Un passage à annuler ou à déplacer ? Prévenez-nous, c'est sans frais.</p></div>
       <div class="guarantee" data-reveal>
         <span class="guarantee__seal">{{ico:refresh}}</span>
         <div class="guarantee__text"><h3>Pas 100 % satisfait·e ? <em>On repasse gratuitement.</em></h3><p>Signalez-nous un oubli dans les 48 h : on revient s'en occuper, sans discussion et sans frais.</p></div>
@@ -820,15 +320,15 @@
     <div class="steps">
       <article class="step" data-reveal>
         <div class="step__media"><img src="{{U:photo-1563453392212-326f5e854473:900}}" alt="Vaporisateur jaune tenu par une main gantée" loading="lazy"><span class="step__num">Étape 01</span></div>
-        <div class="step__body"><h3>Demandez votre devis</h3><p>En une minute en ligne ou par téléphone. Dites-nous ce qui compte pour vous.</p><span class="step__meta">{{ico:clock}} 1 minute chrono</span></div>
+        <div class="step__body"><h3>Demandez votre devis</h3><p>En une minute en ligne ou par téléphone. Dites-nous ce qui compte pour vous.</p><span class="step__meta">{{ico:clock}} Réponse sous 24 h</span></div>
       </article>
       <article class="step" data-reveal style="--d:.1s">
         <div class="step__media"><img src="{{U:photo-1686178827149-6d55c72d81df:900}}" alt="Aide-ménagère passant l'aspirateur sur un canapé" loading="lazy"><span class="step__num">Étape 02</span></div>
-        <div class="step__body"><h3>On fait connaissance</h3><p>Un court échange — ou une visite gratuite — pour cerner vos besoins et vous présenter votre aide-ménagère.</p><span class="step__meta">{{ico:users}} Visite offerte</span></div>
+        <div class="step__body"><h3>On fait connaissance</h3><p>Une visite gratuite pour cerner vos besoins, choisir la bonne formule et vous présenter votre aide-ménagère.</p><span class="step__meta">{{ico:users}} Visite offerte</span></div>
       </article>
       <article class="step" data-reveal style="--d:.2s">
         <div class="step__media"><img src="{{U:photo-1747336754870-ca7b10cc75f5:900}}" alt="Salon chaleureux, propre et rangé" loading="lazy"><span class="step__num">Étape 03</span></div>
-        <div class="step__body"><h3>Profitez de votre temps</h3><p>Elle arrive à l'heure, repart discrètement. Vous rentrez dans un intérieur impeccable.</p><span class="step__meta">{{ico:smile}} Satisfaction garantie</span></div>
+        <div class="step__body"><h3>Profitez de votre temps</h3><p>Elle arrive à l'heure, repart discrètement. Vous rentrez dans un intérieur impeccable.</p><span class="step__meta">{{ico:smile}} Démarrage sous 72 h</span></div>
       </article>
     </div>
   </div>
@@ -840,8 +340,8 @@
     <div class="section-head section-head--center" data-reveal>
       <div class="section-head__text">
         <span class="eyebrow">{{ico:euro}} Tarifs</span>
-        <h2 class="h2" id="price-title">Des prix clairs, <em>sans mauvaise surprise.</em></h2>
-        <p class="lead">Déplacement, assurance et suivi compris. Vous ne payez que les heures prestées.</p>
+        <h2 class="h2" id="price-title">Des formules claires, <em>des prix négociables.</em></h2>
+        <p class="lead">Pas de frais de dossier ni de déplacement. Et chaque situation est différente : on en parle ensemble.</p>
       </div>
       <div class="toggle" data-toggle role="group" aria-label="Type de client">
         <span class="toggle__pill"></span>
@@ -853,89 +353,58 @@
     <div class="plans-wrap">
       <div class="plans" id="plans-part">
         <article class="plan" data-reveal>
-          <div class="plan__name">Ponctuel <span class="muted small" style="color:rgba(255,255,255,.5)">{{ico:sparkle}}</span></div>
-          <p class="plan__desc">Un coup de frais avant une réception, un retour de vacances…</p>
-          <div><span class="plan__from">À partir de</span><div class="plan__price">32<sup>€</sup><small>/ heure</small></div></div>
-          <ul><li>{{ico:check}} Minimum 3 heures</li><li>{{ico:check}} Matériel professionnel inclus</li><li>{{ico:check}} Idéal pour un besoin unique</li></ul>
+          <div class="plan__name">Essentielle</div>
+          <p class="plan__desc">Une visite de ménage, pour un studio ou un appartement.</p>
+          <div><span class="plan__from">2 heures de ménage</span><div class="plan__price">55<sup>€</sup><small>/ visite</small></div></div>
+          <ul><li>{{ico:check}} 2 heures de nettoyage</li><li>{{ico:check}} Pièces de vie, cuisine et salle de bain</li><li>{{ico:check}} Vos produits, ou les nôtres (supplément)</li></ul>
           <a class="btn btn--ghost-light" href="contact.html">Réserver <span>{{ico:arrow}}</span></a>
         </article>
         <article class="plan plan--featured" data-reveal style="--d:.08s">
-          <div class="plan__name">Chaque semaine <span class="badge">{{ico:star}} Le plus choisi</span></div>
+          <div class="plan__name">Sérénité <span class="badge">{{ico:star}} Chaque semaine</span></div>
           <p class="plan__desc">Une maison toujours nette, sans même y penser.</p>
-          <div><span class="plan__from">À partir de</span><div class="plan__price">27<sup>€</sup><small>/ heure</small></div></div>
-          <ul><li>{{ico:check}} Aide-ménagère attitrée</li><li>{{ico:check}} Créneau fixe réservé pour vous</li><li>{{ico:check}} Pause vacances sans frais</li><li>{{ico:check}} Repassage possible pendant le passage</li></ul>
-          <a class="btn" href="contact.html">Je choisis cette formule <span class="btn__icon">{{ico:arrow-ur}}</span></a>
+          <div><span class="plan__from">4 visites de 2 h par mois</span><div class="plan__price">220<sup>€</sup><small>/ mois</small></div></div>
+          <ul><li>{{ico:check}} Un passage chaque semaine</li><li>{{ico:check}} Toujours la même aide-ménagère</li><li>{{ico:check}} Créneau fixe réservé pour vous</li><li>{{ico:check}} Repassage possible pendant le passage</li></ul>
+          <a class="btn" href="contact.html">Je choisis Sérénité <span class="btn__icon">{{ico:arrow-ur}}</span></a>
         </article>
         <article class="plan" data-reveal style="--d:.16s">
-          <div class="plan__name">Toutes les 2 semaines</div>
-          <p class="plan__desc">Le bon équilibre pour un entretien régulier.</p>
-          <div><span class="plan__from">À partir de</span><div class="plan__price">29<sup>€</sup><small>/ heure</small></div></div>
-          <ul><li>{{ico:check}} Aide-ménagère attitrée</li><li>{{ico:check}} Créneau fixe</li><li>{{ico:check}} Report gratuit 48 h avant</li></ul>
+          <div class="plan__name">Confort</div>
+          <p class="plan__desc">Plus de temps, pour un grand logement ou un ménage plus poussé.</p>
+          <div><span class="plan__from">3 heures de ménage</span><div class="plan__price">80<sup>€</sup><small>/ visite</small></div></div>
+          <ul><li>{{ico:check}} 3 heures de nettoyage</li><li>{{ico:check}} Idéal pour une maison</li><li>{{ico:check}} Repassage ou vitres intérieures possibles</li></ul>
           <a class="btn btn--ghost-light" href="contact.html">Réserver <span>{{ico:arrow}}</span></a>
         </article>
       </div>
 
       <div class="plans" id="plans-pro" hidden>
         <article class="plan">
-          <div class="plan__name">Bureaux</div>
-          <p class="plan__desc">PME, indépendants, espaces de coworking.</p>
-          <div><span class="plan__from">À partir de</span><div class="plan__price">29<sup>€</sup><small>HTVA / h</small></div></div>
-          <ul><li>{{ico:check}} Open spaces et salles de réunion</li><li>{{ico:check}} Sanitaires et cuisine</li><li>{{ico:check}} Avant ou après les heures de bureau</li></ul>
+          <div class="plan__name">Bureaux &amp; commerces</div>
+          <p class="plan__desc">PME, indépendants, cabinets, boutiques.</p>
+          <div><span class="plan__from">Tarif au m²</span><div class="plan__price plan__price--text">Sur devis</div></div>
+          <ul><li>{{ico:check}} Un prix fixe par passage, pas à l'heure</li><li>{{ico:check}} Sanitaires, cuisine et accueil</li><li>{{ico:check}} Avant ou après vos heures d'ouverture</li></ul>
           <a class="btn btn--ghost-light" href="contact.html">Demander un devis <span>{{ico:arrow}}</span></a>
         </article>
         <article class="plan plan--featured">
-          <div class="plan__name">Commerces &amp; cabinets <span class="badge">{{ico:sparkle}} Sur mesure</span></div>
-          <p class="plan__desc">Cabinets médicaux, salons, boutiques, showrooms.</p>
-          <div><span class="plan__from">À partir de</span><div class="plan__price">31<sup>€</sup><small>HTVA / h</small></div></div>
-          <ul><li>{{ico:check}} Protocoles d'hygiène renforcés</li><li>{{ico:check}} Vitrine et accueil inclus</li><li>{{ico:check}} Interlocuteur dédié</li><li>{{ico:check}} Contrat flexible, sans durée imposée</li></ul>
-          <a class="btn" href="contact.html">Parler à un conseiller <span class="btn__icon">{{ico:arrow-ur}}</span></a>
+          <div class="plan__name">Restaurants <span class="badge">{{ico:sparkle}} Sur mesure</span></div>
+          <p class="plan__desc">Salle, cuisine et sanitaires, nettoyés chaque jour.</p>
+          <div><span class="plan__from">À l'heure, prix négocié</span><div class="plan__price plan__price--text">Sur devis</div></div>
+          <ul><li>{{ico:check}} Nettoyage quotidien</li><li>{{ico:check}} Intervention tôt le matin ou la nuit</li><li>{{ico:check}} Tout est prêt avant l'ouverture</li><li>{{ico:check}} Un interlocuteur unique</li></ul>
+          <a class="btn" href="contact.html">Parler à Jean-Jacques <span class="btn__icon">{{ico:arrow-ur}}</span></a>
         </article>
         <article class="plan">
-          <div class="plan__name">Copropriétés</div>
-          <p class="plan__desc">Halls, cages d'escalier et communs d'immeubles.</p>
-          <div><span class="plan__from">À partir de</span><div class="plan__price">149<sup>€</sup><small>/ mois</small></div></div>
-          <ul><li>{{ico:check}} Halls, escaliers et ascenseurs</li><li>{{ico:check}} Sortie des poubelles</li><li>{{ico:check}} Rapport de passage au syndic</li></ul>
+          <div class="plan__name">Immeubles</div>
+          <p class="plan__desc">Halls, cages d'escalier, communs et vitres.</p>
+          <div><span class="plan__from">Contrat régulier</span><div class="plan__price plan__price--text">Sur devis</div></div>
+          <ul><li>{{ico:check}} Halls, escaliers et ascenseurs</li><li>{{ico:check}} Vitres et façades, même en hauteur</li><li>{{ico:check}} Partout en Belgique</li></ul>
           <a class="btn btn--ghost-light" href="contact.html">Demander un devis <span>{{ico:arrow}}</span></a>
         </article>
       </div>
     </div>
-    <p class="pricing-note">{{ico:sparkle}} Prix TVAC pour les particuliers · Devis gratuit · Aucun frais de dossier — <a class="link-arrow" href="tarifs.html#simulateur" style="color:var(--butter)">Simuler mon prix {{ico:arrow}}</a></p>
-  </div>
-</section>
-
-<!-- ===================== AVIS ===================== -->
-<section class="section" aria-labelledby="rev-title">
-  <div class="container">
-    <div class="section-head section-head--center" data-reveal style="margin-bottom:40px">
-      <div class="section-head__text">
-        <span class="eyebrow">{{ico:chat}} Ils nous font confiance</span>
-        <h2 class="h2" id="rev-title">Des intérieurs frais, <em>des clients sereins.</em></h2>
-        <div class="reviews-head"><span class="score"><span class="g">4,9</span><span><b>★★★★★</b> note moyenne</span></span></div>
-      </div>
-    </div>
-    <div class="tcols" data-reveal="fade">
-      <div class="tcol"><div class="tcol__track">
-        <article class="tcard"><div class="stars">{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}</div><p>« Je rentre le jeudi soir et tout est impeccable. Ma maison n'a jamais été aussi bien tenue — et j'ai retrouvé mes week-ends. »</p><div class="tcard__who"><span class="avatar">SD</span><div><b>Sophie D.</b><span>Ménage hebdomadaire · Louvain-la-Neuve</span></div></div></article>
-        <article class="tcard"><div class="stars">{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}</div><p>« Fin de bail de mon kot réglée en une matinée. Le propriétaire n'a rien trouvé à redire : garantie récupérée ! »</p><div class="tcard__who"><span class="avatar" style="background:#CFE5DA">TV</span><div><b>Thomas V.</b><span>Fin de bail · Louvain-la-Neuve</span></div></div></article>
-        <article class="tcard"><div class="stars">{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}</div><p>« Ponctuelle, discrète, souriante. On lui confie nos clés les yeux fermés. »</p><div class="tcard__who"><span class="avatar" style="background:#F6D2C4">MJ</span><div><b>Marc &amp; Julie</b><span>Toutes les 2 semaines · Wavre</span></div></div></article>
-      </div></div>
-      <div class="tcol"><div class="tcol__track">
-        <article class="tcard"><div class="stars">{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}</div><p>« Notre cabinet doit être irréprochable. L'équipe a compris nos exigences d'hygiène dès le premier passage. »</p><div class="tcard__who"><span class="avatar" style="background:var(--pine);color:var(--butter)">DL</span><div><b>Dr Lambert</b><span>Cabinet médical · Ottignies</span></div></div></article>
-        <article class="tcard"><div class="stars">{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}</div><p>« Grand nettoyage de printemps : les joints de la salle de bain sont redevenus blancs. Je ne pensais pas ça possible. »</p><div class="tcard__who"><span class="avatar">CL</span><div><b>Claire L.</b><span>Grand nettoyage · Rixensart</span></div></div></article>
-        <article class="tcard"><div class="stars">{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}</div><p>« Le repassage pendant le ménage, c'est un vrai luxe. Mes chemises sont pliées comme en boutique. »</p><div class="tcard__who"><span class="avatar" style="background:#CFE5DA">NB</span><div><b>Nicolas B.</b><span>Ménage + repassage · Genval</span></div></div></article>
-      </div></div>
-      <div class="tcol"><div class="tcol__track">
-        <article class="tcard"><div class="stars">{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}</div><p>« Devis reçu le soir même, aide-ménagère présentée la semaine suivante. Simple et efficace. »</p><div class="tcard__who"><span class="avatar" style="background:#F6D2C4">AR</span><div><b>Amélie R.</b><span>Ménage hebdomadaire · Court-Saint-Étienne</span></div></div></article>
-        <article class="tcard"><div class="stars">{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}</div><p>« Nos bureaux sont nettoyés tôt le matin : on arrive dans un espace frais. Plus besoin d'y penser. »</p><div class="tcard__who"><span class="avatar" style="background:var(--pine);color:var(--butter)">PG</span><div><b>Pauline G.</b><span>Office manager · Wavre</span></div></div></article>
-        <article class="tcard"><div class="stars">{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}{{ico:star}}</div><p>« Après nos travaux, il y avait de la poussière partout. Deux jours plus tard, on pouvait emménager. »</p><div class="tcard__who"><span class="avatar">KL</span><div><b>Karim &amp; Léa</b><span>Après travaux · Mont-Saint-Guibert</span></div></div></article>
-      </div></div>
-    </div>
-    <p class="demo-note">Avis d'exemple pour la maquette — à remplacer par vos avis Google.</p>
+    <p class="pricing-note">{{ico:sparkle}} Tarifs négociables · Devis et visite gratuits · Annulation sans frais — <a class="link-arrow" href="tarifs.html#simu" style="color:var(--butter)">Trouver ma formule {{ico:arrow}}</a></p>
   </div>
 </section>
 
 <!-- ===================== ZONE ===================== -->
-<div class="section--mint section--round">{{ZONE}}</div>
+<div class="section--mint section--round" style="margin-top:12px">{{ZONE}}</div>
 
 <!-- ===================== FAQ ===================== -->
 <section class="section" id="faq" aria-labelledby="faq-title">
@@ -946,17 +415,19 @@
       <p class="lead" style="margin-top:18px">Tout ce qu'on nous demande avant de nous confier ses clés.</p>
       <div class="help-card">
         <h3>Une autre question&nbsp;?</h3>
-        <p>Appelez-nous ou écrivez-nous : une vraie personne vous répond, du lundi au samedi.</p>
+        <p>Appelez-nous tous les jours de 9 h à 17 h : une vraie personne vous répond.</p>
         <a class="btn btn--butter" href="tel:{{PHONE_TEL}}">{{PHONE}} <span class="btn__icon">{{ico:phone}}</span></a>
       </div>
     </div>
     <div data-acc="single" data-reveal style="--d:.1s">
-      <div class="acc is-open" data-acc-item><button class="acc__head" data-acc-head>Est-ce toujours la même aide-ménagère qui vient chez moi ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Oui. Dès le départ, nous vous attribuons une aide-ménagère attitrée. En cas de congé ou de maladie, nous vous proposons une remplaçante formée — uniquement si vous le souhaitez.</p></div></div></div>
+      <div class="acc is-open" data-acc-item><button class="acc__head" data-acc-head>Est-ce toujours la même aide-ménagère qui vient chez moi ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Oui. Dès le départ, nous vous attribuons une aide-ménagère attitrée. En cas d'absence, on vous prévient et on trouve une solution avec vous.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Qui fournit les produits et le matériel ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Par défaut, nous utilisons vos produits et votre matériel. Vous préférez que l'on apporte les nôtres ? C'est possible, avec un supplément.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Vos produits sont-ils dangereux ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Par défaut, nous utilisons les vôtres : vous savez donc ce qui entre chez vous. Si nous apportons les nôtres, on vous dit lesquels à l'avance et on privilégie des produits écologiques. Enfants, animaux, allergies : dites-le-nous, on s'adapte.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Acceptez-vous les titres-services ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Non : Nese Pro est une société de nettoyage, pas une entreprise titres-services. Vous recevez une facture claire, et nous pouvons intervenir rapidement, partout en Belgique.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Les prix sont-ils négociables ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Oui. Nos formules donnent une base claire, mais chaque situation est différente : pour un contrat régulier, un grand logement ou un local professionnel, on en parle ensemble.</p></div></div></div>
       <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Dois-je être présent·e pendant le passage ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Pas du tout. Beaucoup de clients nous confient une clé ou un code d'accès. Les clés sont étiquetées sans adresse et conservées en lieu sûr.</p></div></div></div>
-      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Qui fournit les produits et le matériel ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Comme vous préférez : nous apportons nos produits écolabellisés et notre matériel professionnel, ou nous utilisons les vôtres.</p></div></div></div>
-      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Votre personnel est-il déclaré et assuré ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Oui, à 100 %. Toutes nos aide-ménagères sont salariées, déclarées et couvertes par notre assurance responsabilité civile professionnelle. En cas de casse, vous êtes protégé·e.</p></div></div></div>
-      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Puis-je suspendre ou annuler un passage ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Bien sûr. Prévenez-nous au moins 48 h à l'avance et le passage est reporté ou annulé sans frais. Pendant les vacances, mettez simplement votre formule en pause.</p></div></div></div>
-      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Quels sont les modes de paiement ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Facture mensuelle claire, payable par virement ou domiciliation. Contactez-nous pour connaître toutes les formules possibles selon votre prestation.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Votre personnel est-il déclaré et assuré ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Oui, à 100 %. Notre personnel est déclaré, formé et couvert par notre assurance responsabilité civile professionnelle. En cas de casse, vous êtes protégé·e.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Comment se passent l'annulation et le paiement ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Un passage à annuler ? C'est sans frais, prévenez-nous simplement le plus tôt possible. Le paiement se fait sur facture, par virement — ou en espèces si vous préférez.</p></div></div></div>
     </div>
   </div>
 </section>

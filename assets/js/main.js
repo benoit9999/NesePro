@@ -198,7 +198,7 @@
   });
 
   /* ---------- Zone d'intervention ---------- */
-  const ZONES = {
+  const TOWNS = {
     "1300": "Wavre", "1301": "Bierges", "1310": "La Hulpe", "1315": "Incourt", "1320": "Beauvechain",
     "1325": "Chaumont-Gistoux", "1330": "Rixensart", "1331": "Rosières", "1332": "Genval",
     "1340": "Ottignies", "1341": "Céroux-Mousty", "1342": "Limelette", "1348": "Louvain-la-Neuve",
@@ -207,86 +207,83 @@
     "1457": "Walhain", "1470": "Genappe", "1490": "Court-Saint-Étienne", "1495": "Villers-la-Ville",
     "5030": "Gembloux"
   };
+  // Grandes villes : plage de codes postaux -> [nom, clé sur la carte]
+  const CITIES = [[1000, 1299, "Bruxelles", "bxl"], [3000, 3012, "Leuven", "leuven"],
+                  [5000, 5101, "Namur", "namur"], [6000, 6061, "Charleroi", "charleroi"]];
   $$("[data-zip]").forEach(form => {
     const input = $("input", form);
     const out = $(".zip-result", form.parentElement);
     const scope = form.closest("section") || document;
+    const say = (cls, icon, html) => {
+      out.className = "zip-result " + cls;
+      out.innerHTML = `<span class="zip-result__ico"><svg class="i"><use href="#i-${icon}"/></svg></span><span>${html}</span>`;
+    };
     const check = () => {
       const v = input.value.replace(/\D/g, "").slice(0, 4);
       input.value = v;
       $$(".is-hit", scope).forEach(e => e.classList.remove("is-hit"));
-      if (v.length < 4) {
-        out.className = "zip-result is-idle";
-        out.innerHTML = '<span class="zip-result__ico"><svg class="i"><use href="#i-pin"/></svg></span><span>Entrez vos 4 chiffres, on vous répond tout de suite.</span>';
-        return;
-      }
-      const town = ZONES[v] || ((v >= "1300" && v <= "1499") ? "votre commune du Brabant wallon" : null);
-      $$(`[data-zips~="${v}"]`, scope).forEach(e => e.classList.add("is-hit"));
-      if (town) {
-        out.className = "zip-result is-ok";
-        out.innerHTML = `<span class="zip-result__ico"><svg class="i"><use href="#i-check"/></svg></span><span><b>Bonne nouvelle !</b> Nous intervenons à <b>${town}</b>. Votre aide-ménagère peut commencer très vite.</span>`;
-      } else {
-        out.className = "zip-result is-ko";
-        out.innerHTML = '<span class="zip-result__ico"><svg class="i"><use href="#i-close"/></svg></span><span><b>Pas encore chez vous…</b> Laissez-nous vos coordonnées : on vous prévient dès qu\'on arrive dans votre région.</span>';
-      }
+      if (v.length < 4) return say("is-idle", "pin", "Entrez vos 4 chiffres, on vous répond tout de suite.");
+      const n = +v;
+      const city = CITIES.find(([a, b]) => n >= a && n <= b);
+      const key = city ? city[3] : v;
+      $$(`[data-zips~="${key}"]`, scope).forEach(e => e.classList.add("is-hit"));
+      const core = TOWNS[v] || (key === "bxl" && city[2]) || (n >= 1300 && n <= 1499 ? "votre commune du Brabant wallon" : null);
+      if (core) say("is-ok", "check", `<b>Bonne nouvelle !</b> ${core} fait partie de notre zone principale. Votre aide-ménagère peut commencer sous 72 h.`);
+      else if (city) say("is-ok", "check", `<b>Bonne nouvelle !</b> Nous nous déplaçons aussi à ${city[2]}. Contactez-nous pour organiser votre prestation.`);
+      else if (n >= 1000) say("is-ok", "check", "<b>Bonne nouvelle !</b> Nous intervenons partout en Belgique. Contactez-nous pour organiser votre prestation.");
+      else say("is-ko", "close", "<b>Ce code ne semble pas belge.</b> Vérifiez vos 4 chiffres, ou appelez-nous.");
     };
     input.addEventListener("input", check);
     form.addEventListener("submit", e => { e.preventDefault(); check(); });
   });
 
-  /* ---------- Simulateur de prix ---------- */
+  /* ---------- Simulateur : formule recommandée ---------- */
   const sim = $("#simulateur");
   if (sim) {
-    const RATES = { once: 32, bi: 29, weekly: 27 };
-    const PER_MONTH = { once: 0, bi: 26 / 12, weekly: 52 / 12 };
-    const PRESET = { kot: 20, appart: 70, maison: 130, villa: 220 };
+    const PRESET = { kot: 25, appart: 70, maison: 120, villa: 180 };
     const surface = $("#sim-surface", sim);
-    const surfaceOut = $("#sim-surface-out", sim);
-    const baths = $("#sim-baths", sim);
     const out = {
-      price: $("#sim-price"), hours: $("#sim-hours"), rate: $("#sim-rate"),
-      month: $("#sim-month"), save: $("#sim-save"), freq: $("#sim-freq")
+      formula: $("#sim-formula"), price: $("#sim-price"), unit: $("#sim-unit"),
+      hours: $("#sim-hours"), detail: $("#sim-detail"), prod: $("#sim-prod")
     };
+    // Temps estimé par visite selon la surface (à ajuster avec Jean-Jacques)
+    const baseHours = m2 => m2 <= 70 ? 2 : m2 <= 110 ? 2.5 : m2 <= 150 ? 3 : 3 + Math.ceil((m2 - 150) / 50) * 0.5;
+    const hoursFmt = h => { const H = Math.floor(h), M = Math.round((h - H) * 60); return M ? `${H} h ${String(M).padStart(2, "0")}` : `${H} h`; };
     let shown = 0, raf = 0;
-    const tween = (to) => {
+    const tween = to => {
       cancelAnimationFrame(raf);
       const from = shown, t0 = performance.now(), dur = 600;
       const tick = t => {
         const p = clamp((t - t0) / dur, 0, 1), e = 1 - Math.pow(1 - p, 3);
         shown = from + (to - from) * e;
-        out.price.textContent = p < 1 ? fmt(shown, 0) : fmt(to, Number.isInteger(to) ? 0 : 2);
+        out.price.textContent = fmt(Math.round(shown), 0);
         if (p < 1) raf = requestAnimationFrame(tick);
       };
       raf = requestAnimationFrame(tick);
     };
-    const hoursFmt = h => { const H = Math.floor(h), M = Math.round((h - H) * 60); return M ? `${H} h ${String(M).padStart(2, "0")}` : `${H} h`; };
     const calc = () => {
-      const home = $("input[name=home]:checked", sim).value;
       const freq = $("input[name=freq]:checked", sim).value;
       const m2 = +surface.value;
-      surfaceOut.textContent = m2 + " m²";
+      $("#sim-surface-out", sim).textContent = m2 + " m²";
       surface.style.setProperty("--fill", ((m2 - surface.min) / (surface.max - surface.min) * 100) + "%");
-      const bathsOut = $("#sim-baths-out", sim);
-      if (bathsOut) bathsOut.textContent = baths.value;
-      let h = Math.max(2, Math.round((m2 / 28) * 2) / 2);
-      if (home === "maison" || home === "villa") h += 0.5;
-      h += (+baths.value - 1) * 0.5;
+      let h = baseHours(m2);
       $$("input[data-hours]:checked", sim).forEach(o => { h += +o.dataset.hours; });
-      h = Math.min(h, 9);
-      const rate = RATES[freq];
-      const price = h * rate;
-      tween(price);
-      out.hours.textContent = hoursFmt(h);
-      out.rate.textContent = rate + " €/h";
-      out.freq.textContent = { once: "Une seule fois", bi: "Toutes les 2 semaines", weekly: "Chaque semaine" }[freq];
-      out.month.textContent = PER_MONTH[freq] ? "≈ " + fmt(price * PER_MONTH[freq], 0) + " € / mois" : "Prestation unique";
-      const save = (RATES.once - rate) * h;
-      out.save.textContent = save > 0 ? "− " + fmt(save, 2) + " € / passage" : "—";
+      out.hours.textContent = "≈ " + hoursFmt(h);
+      out.prod.textContent = $("#sim-products", sim).checked ? "Les nôtres (petit supplément)" : "Les vôtres";
+      let f;
+      if (freq === "weekly") f = h <= 2 ? ["Sérénité", 220, "€ / mois", "4 visites de 2 h par mois"]
+                                        : ["Sérénité sur mesure", null, "Sur devis", "Un passage chaque semaine, plus long"];
+      else f = h <= 2 ? ["Essentielle", 55, "€ / visite", "2 heures de ménage"]
+             : h <= 3 ? ["Confort", 80, "€ / visite", "3 heures de ménage"]
+             : ["Sur mesure", null, "Sur devis", "Un grand nettoyage adapté"];
+      out.formula.textContent = f[0];
+      out.detail.textContent = f[3];
+      out.unit.textContent = f[2];
+      out.price.parentElement.classList.toggle("is-quote", f[1] === null);
+      if (f[1] === null) { cancelAnimationFrame(raf); out.price.textContent = ""; shown = 0; }
+      else tween(f[1]);
     };
     $$("input[name=home]", sim).forEach(r => r.addEventListener("change", () => { surface.value = PRESET[r.value]; calc(); }));
-    $$("[data-step-btn]", sim).forEach(b => b.addEventListener("click", () => {
-      baths.value = clamp(+baths.value + +b.dataset.stepBtn, 1, 4); calc();
-    }));
     sim.addEventListener("input", calc);
     sim.addEventListener("change", calc);
     calc();

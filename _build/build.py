@@ -2,31 +2,39 @@
 """Assemble les pages statiques Nese Pro (partials + contenu)."""
 import re, sys, pathlib
 
-SRC = pathlib.Path(__file__).parent / "src"
-OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(__file__).parent.parent
+ROOT = pathlib.Path(__file__).parent
+SRC = ROOT / "src"
+PARTIALS = ROOT / "partials"
+OUT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent
 
 PAGES = [
-    ("index.html", "home", "Nese Pro — Aide-ménagère & nettoyage à Ottignies-Louvain-la-Neuve",
-     "Nese Pro, entreprise de nettoyage à Ottignies-Louvain-la-Neuve : ménage régulier, grand nettoyage, repassage, vitres, fin de bail et bureaux dans tout le Brabant wallon."),
+    ("index.html", "home", "Nese Pro — Société de nettoyage à Ottignies-Louvain-la-Neuve",
+     "Nese Pro, société de nettoyage basée à Ottignies-Louvain-la-Neuve : ménage chez les particuliers et les seniors, grand nettoyage, vitres, fin de bail, bureaux et restaurants, partout en Belgique."),
     ("services.html", "services", "Nos services de nettoyage — Nese Pro",
-     "Ménage à domicile, grand nettoyage, repassage, vitres, fin de bail, après travaux, bureaux et commerces : découvrez tous les services Nese Pro."),
-    ("tarifs.html", "tarifs", "Tarifs & simulateur de prix — Nese Pro",
-     "Des tarifs clairs, sans frais cachés. Estimez le prix de votre ménage en 30 secondes avec le simulateur Nese Pro."),
+     "Ménage régulier, ménage seniors, grand nettoyage, repassage, vitres et façades, fin de bail, après travaux, bureaux, commerces et restaurants : tous les services Nese Pro."),
+    ("tarifs.html", "tarifs", "Tarifs & formules — Nese Pro",
+     "Formules Essentielle, Confort et Sérénité dès 55 € la visite. Trouvez la vôtre en 30 secondes avec le simulateur Nese Pro. Devis gratuit, tarifs négociables."),
     ("a-propos.html", "apropos", "À propos — Nese Pro",
-     "Nese Pro, une entreprise de nettoyage locale née à Ottignies-Louvain-la-Neuve. Nos valeurs, nos engagements, notre équipe."),
-    ("recrutement.html", "jobs", "Jobs aide-ménagère — Rejoindre Nese Pro",
-     "Nese Pro recrute des aide-ménagères dans le Brabant wallon : horaires de jour, secteur proche de chez vous, formation et matériel fournis."),
+     "Plus de 10 ans d'expérience dans le nettoyage. Découvrez Nese Pro, son fondateur Jean-Jacques, ses valeurs et ses engagements."),
+    ("recrutement.html", "jobs", "Jobs nettoyage — Rejoindre Nese Pro",
+     "Nese Pro recrute des aide-ménagères et agents d'entretien expérimentés : période d'essai puis CDD ou CDI, missions chez les particuliers et les professionnels."),
     ("contact.html", "contact", "Contact & devis gratuit — Nese Pro",
-     "Demandez votre devis gratuit en 1 minute. Nese Pro vous répond sous 24 h. Ottignies-Louvain-la-Neuve et tout le Brabant wallon."),
+     "Demandez votre devis gratuit en 1 minute. Nese Pro vous répond sous 24 h, tous les jours de 9 h à 17 h. Intervention partout en Belgique."),
+    ("mentions-legales.html", "legal", "Mentions légales — Nese Pro",
+     "Mentions légales du site de Nese Pro SRL."),
+    ("confidentialite.html", "privacy", "Politique de confidentialité — Nese Pro",
+     "Comment Nese Pro SRL traite vos données personnelles, et vos droits."),
 ]
 
 NAV = [("index.html", "home", "Accueil"), ("services.html", "services", "Services"),
        ("tarifs.html", "tarifs", "Tarifs"), ("a-propos.html", "apropos", "À propos"),
        ("recrutement.html", "jobs", "Jobs"), ("contact.html", "contact", "Contact")]
 
+# --- Coordonnées : à remplacer par les vraies dès qu'on les a ---
 PHONE = "0470 00 00 00"
 PHONE_TEL = "+32470000000"
-EMAIL = "contact@nesepro.be"
+EMAIL = "contact@nesepro.com"
+HOURS = "Tous les jours, 9 h – 17 h"
 
 def ico(name, cls="i"):
     return f'<svg class="{cls}" aria-hidden="true"><use href="#i-{name}"/></svg>'
@@ -118,6 +126,7 @@ def head(title, desc):
 <link rel="stylesheet" href="assets/css/style.css">
 </head>'''
 
+
 def header(active):
     cur = ' aria-current="page"'
     links = "".join(f'<a href="{h}"{cur if k == active else ""}>{t}</a>' for h, k, t in NAV)
@@ -127,7 +136,7 @@ def header(active):
 <a class="sr-only" href="#main">Aller au contenu</a>
 <header class="header">
   <div class="header__bar">
-    <a href="index.html" class="logo" aria-label="Nese Pro — accueil"><svg aria-hidden="true"><use href="#logo-mark"/></svg><span>Nese<em>pro</em></span></a>
+    <a href="index.html" class="logo" aria-label="Nese Pro — accueil"><svg aria-hidden="true"><use href="#logo-mark"/></svg><span>Nese <em>Pro</em></span></a>
     <nav class="nav" aria-label="Navigation principale">{links}</nav>
     <div class="header__actions">
       <a class="header__phone" href="tel:{PHONE_TEL}">{ico("phone")}<span>{PHONE}</span></a>
@@ -149,35 +158,26 @@ FOOTER = f'''
   <div class="container">
     <div class="footer__top">
       <div class="footer__brand">
-        <a href="index.html" class="logo" aria-label="Nese Pro — accueil"><svg aria-hidden="true"><use href="#logo-mark"/></svg><span style="color:#fff">Nese<em>pro</em></span></a>
-        <p>L'entreprise de nettoyage du Brabant wallon qui prend soin de votre intérieur — et de ceux qui l'entretiennent.</p>
-        <form class="newsletter" data-newsletter>
-          <label class="sr-only" for="nl">Votre e-mail</label>
-          <input id="nl" type="email" placeholder="Astuces ménage &amp; offres" required>
-          <button type="submit">S'abonner</button>
-        </form>
-        <div class="socials">
-          <a href="#" aria-label="Instagram">{ico("instagram")}</a>
-          <a href="#" aria-label="Facebook">{ico("facebook")}</a>
-          <a href="#" aria-label="LinkedIn">{ico("linkedin")}</a>
-        </div>
+        <a href="index.html" class="logo" aria-label="Nese Pro — accueil"><svg aria-hidden="true"><use href="#logo-mark"/></svg><span style="color:#fff">Nese <em>Pro</em></span></a>
+        <p>Société de nettoyage basée à Ottignies-Louvain-la-Neuve. Particuliers, seniors et professionnels, partout en Belgique.</p>
+        <a class="btn btn--butter" href="contact.html" style="margin-top:26px">Devis gratuit <span class="btn__icon">{ico("arrow-ur")}</span></a>
       </div>
       <div>
         <h4>Services</h4>
         <ul>
           <li><a href="services.html#menage">Ménage régulier</a></li>
+          <li><a href="services.html#seniors">Ménage seniors</a></li>
           <li><a href="services.html#grand-nettoyage">Grand nettoyage</a></li>
-          <li><a href="services.html#repassage">Repassage</a></li>
-          <li><a href="services.html#vitres">Vitres</a></li>
+          <li><a href="services.html#vitres">Vitres &amp; façades</a></li>
           <li><a href="services.html#fin-de-bail">Fin de bail</a></li>
-          <li><a href="services.html#bureaux">Bureaux &amp; commerces</a></li>
+          <li><a href="services.html#pros">Bureaux &amp; restaurants</a></li>
         </ul>
       </div>
       <div>
         <h4>Nese Pro</h4>
         <ul>
           <li><a href="a-propos.html">Notre histoire</a></li>
-          <li><a href="tarifs.html">Tarifs &amp; simulateur</a></li>
+          <li><a href="tarifs.html">Tarifs &amp; formules</a></li>
           <li><a href="recrutement.html">Jobs — on recrute !</a></li>
           <li><a href="contact.html">Devis gratuit</a></li>
           <li><a href="index.html#faq">Questions fréquentes</a></li>
@@ -188,17 +188,17 @@ FOOTER = f'''
         <ul class="footer__contact">
           <li>{ico("phone")}<a href="tel:{PHONE_TEL}">{PHONE}</a></li>
           <li>{ico("mail")}<a href="mailto:{EMAIL}">{EMAIL}</a></li>
-          <li>{ico("pin")}<span>Rue Achille Chavée 1<br>1348 Ottignies-Louvain-la-Neuve</span></li>
-          <li>{ico("clock")}<span>Lun – ven : 8 h – 18 h<br>Sam : 9 h – 13 h</span></li>
+          <li>{ico("pin")}<span>Ottignies-Louvain-la-Neuve<br>Partout en Belgique</span></li>
+          <li>{ico("clock")}<span>{HOURS}</span></li>
         </ul>
       </div>
     </div>
     <div class="footer__bottom">
-      <span>© <span data-year>2026</span> Nese Pro SRL · TVA BE 1044.241.325 · Maquette de démonstration</span>
-      <nav aria-label="Liens légaux"><a href="#">Mentions légales</a><a href="#">Confidentialité</a><a href="#">Cookies</a></nav>
+      <span>© <span data-year>2026</span> Nese Pro SRL · BCE / TVA BE 1044.241.325</span>
+      <nav aria-label="Liens légaux"><a href="mentions-legales.html">Mentions légales</a><a href="confidentialite.html">Confidentialité</a><a href="confidentialite.html#cookies">Cookies</a></nav>
     </div>
   </div>
-  <div class="footer__giant" aria-hidden="true">nese<em>pro</em></div>
+  <div class="footer__giant" aria-hidden="true">nese <em>pro</em></div>
 </footer>
 <nav class="mbar" aria-label="Actions rapides">
   <a href="tel:{PHONE_TEL}">{ico("phone")} Appeler</a>
@@ -213,16 +213,16 @@ CTA = f'''
 <section class="cta section--tight" aria-labelledby="cta-title">
   <div class="cta__box">
     <div style="position:relative;z-index:2" data-reveal>
-      <span class="eyebrow" style="color:var(--butter);background:rgba(255,232,163,.1)">{ico("sparkle")} Prêt·e pour un intérieur impeccable&nbsp;?</span>
-      <h2 class="h2" id="cta-title" style="margin-top:18px">Ce soir, rentrez dans une maison <em>qui sent bon le propre.</em></h2>
-      <p class="lead">Dites-nous ce dont vous avez besoin : on vous rappelle sous 24 h avec un devis clair, sans engagement.</p>
+      <span class="eyebrow">{ico("sparkle")} Prêt·e pour un intérieur impeccable&nbsp;?</span>
+      <h2 class="h2" id="cta-title" style="margin-top:18px">Ce soir, rentrez dans un lieu <em>qui sent bon le propre.</em></h2>
+      <p class="lead">Dites-nous ce dont vous avez besoin : on vous répond sous 24 h avec un devis clair et gratuit. Et nos tarifs restent négociables.</p>
       <div class="cta__btns">
         <a class="btn btn--butter" href="contact.html">Obtenir mon devis gratuit <span class="btn__icon">{ico("arrow-ur")}</span></a>
         <a class="btn btn--ghost-light" href="tel:{PHONE_TEL}">{ico("phone")} {PHONE}</a>
       </div>
       <ul class="perks">
         <li><span class="tick">{ico("check")}</span> Devis gratuit sous 24 h</li>
-        <li><span class="tick">{ico("check")}</span> Sans engagement</li>
+        <li><span class="tick">{ico("check")}</span> Démarrage sous 72 h</li>
         <li><span class="tick">{ico("check")}</span> −20 % sur le premier grand nettoyage</li>
       </ul>
     </div>
@@ -234,70 +234,68 @@ CTA = f'''
   </div>
 </section>'''
 
-# ---------- Radar zone ----------
+# ---------- Carte de la zone (rayon ~30 km autour d'Ottignies) ----------
+# nom, lat, lon, clé(s) de surbrillance, ancre (s = droite, e = gauche, m = au-dessus), décalage y, grande ville ?
 TOWNS = [
-    # nom, lat, lon, codes postaux, ancre du label (s = start/droite, e = end/gauche), décalage y
-    ("Louvain-la-Neuve", 50.668, 4.612, "1348", "s", 4),
-    ("Wavre", 50.717, 4.601, "1300 1301", "s", 4),
-    ("Rixensart", 50.712, 4.527, "1330 1331 1332", "e", 4),
-    ("La Hulpe", 50.730, 4.486, "1310", "e", 4),
-    ("Waterloo", 50.715, 4.399, "1410", "e", 4),
-    ("Braine-l'Alleud", 50.683, 4.368, "1420", "e", 4),
-    ("Nivelles", 50.598, 4.329, "1400", "s", 4),
-    ("Genappe", 50.611, 4.451, "1470", "s", 4),
-    ("Court-St-Étienne", 50.633, 4.568, "1490", "e", 4),
-    ("Mont-St-Guibert", 50.635, 4.611, "1435", "s", 4),
-    ("Chastre", 50.609, 4.640, "1450", "s", 8),
-    ("Walhain", 50.620, 4.698, "1457", "s", 2),
-    ("Gembloux", 50.561, 4.691, "5030", "s", 4),
-    ("Grez-Doiceau", 50.739, 4.698, "1390", "s", 4),
-    ("Chaumont-Gistoux", 50.677, 4.718, "1325", "s", 0),
-    ("Jodoigne", 50.723, 4.869, "1370", "e", 4),
-    ("Lasne", 50.687, 4.483, "1380", "e", 4),
-    ("Villers-la-Ville", 50.585, 4.531, "1495", "s", 4),
-    ("Perwez", 50.624, 4.813, "1360", "s", 4),
-    ("Beauvechain", 50.781, 4.772, "1320", "s", 4),
-    ("Incourt", 50.693, 4.797, "1315", "s", 4),
+    ("Louvain-la-Neuve", 50.668, 4.612, "1348", "s", 4, False),
+    ("Wavre", 50.717, 4.601, "1300 1301", "s", 4, False),
+    ("Rixensart", 50.712, 4.527, "1330 1331 1332", "m", -11, False),
+    ("Waterloo", 50.715, 4.399, "1410", "e", 4, False),
+    ("Braine-l'Alleud", 50.683, 4.368, "1420", "e", 4, False),
+    ("Nivelles", 50.598, 4.329, "1400", "e", 4, False),
+    ("Genappe", 50.611, 4.451, "1470", "e", 4, False),
+    ("Court-St-Étienne", 50.633, 4.568, "1490", "e", 4, False),
+    ("Mont-St-Guibert", 50.635, 4.611, "1435", "s", 4, False),
+    ("Gembloux", 50.561, 4.691, "5030", "s", 4, False),
+    ("Grez-Doiceau", 50.739, 4.698, "1390", "s", 4, False),
+    ("Chaumont-Gistoux", 50.677, 4.718, "1325", "s", -8, False),
+    ("Jodoigne", 50.723, 4.869, "1370", "s", 4, False),
+    ("Perwez", 50.624, 4.813, "1360", "s", 4, False),
+    ("Bruxelles", 50.8466, 4.3528, "bxl", "e", 5, True),
+    ("Leuven", 50.8798, 4.7005, "leuven", "s", 5, True),
+    ("Namur", 50.4674, 4.8718, "namur", "s", 5, True),
+    ("Charleroi", 50.4108, 4.4446, "charleroi", "s", 5, True),
 ]
-C_LAT, C_LON, K = 50.665, 4.566, 11.5  # Ottignies, px par km
+C_LAT, C_LON, K = 50.665, 4.566, 8.4  # Ottignies, px par km
 
 def radar_svg():
-    parts = ['<svg viewBox="0 0 600 600" role="img" aria-label="Carte de la zone d\'intervention : environ 20 km autour d\'Ottignies-Louvain-la-Neuve">',
+    parts = ['<svg viewBox="0 0 600 600" role="img" aria-label="Carte de la zone d\'intervention : Brabant wallon, Bruxelles, Leuven, Namur, Charleroi et partout en Belgique">',
              '<defs><radialGradient id="rg" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#DCEBE3"/><stop offset="1" stop-color="#F8F5EE" stop-opacity="0"/></radialGradient></defs>',
              '<circle cx="300" cy="300" r="262" fill="url(#rg)"/>']
-    for km in (5, 10, 15, 20):
+    for km in (10, 20, 30):
         r = km * K
         parts.append(f'<circle class="ring" cx="300" cy="300" r="{r:.1f}"/>')
         parts.append(f'<text class="ring-label" x="306" y="{300 - r - 6:.1f}">{km} km</text>')
     parts.append('<path d="M300 40v520M40 300h520" stroke="rgba(11,59,51,.07)"/>')
     parts.append('<text class="ring-label" x="300" y="28" text-anchor="middle" font-weight="600">N</text>')
-    for name, lat, lon, zips, anc, dy in TOWNS:
+    for name, lat, lon, zips, anc, dy, city in TOWNS:
         x = 300 + (lon - C_LON) * 70.6 * K
         y = 300 - (lat - C_LAT) * 111 * K
-        tx = x + 11 if anc == "s" else x - 11
-        a = "start" if anc == "s" else "end"
-        parts.append(f'<g class="town" data-zips="{zips}"><circle cx="{x:.1f}" cy="{y:.1f}" r="5"/>'
-                     f'<text x="{tx:.1f}" y="{y + dy:.1f}" text-anchor="{a}">{name}</text></g>')
+        if anc == "s":   tx, a = x + 11, "start"
+        elif anc == "e": tx, a = x - 11, "end"
+        else:            tx, a = x, "middle"
+        r = 7 if city else 5
+        style = ' style="font-weight:700;font-size:15px"' if city else ""
+        parts.append(f'<g class="town" data-zips="{zips}"><circle cx="{x:.1f}" cy="{y:.1f}" r="{r}"/>'
+                     f'<text x="{tx:.1f}" y="{y + dy:.1f}" text-anchor="{a}"{style}>{name}</text></g>')
     parts.append('<g class="town" data-zips="1340 1341 1342"><circle class="hq-pulse" cx="300" cy="300" r="10"/>'
-                 '<circle cx="300" cy="300" r="11" fill="#0B3B33" style="fill:#0B3B33"/>'
+                 '<circle cx="300" cy="300" r="11" style="fill:#0B3B33"/>'
                  '<path d="M300 293.5c.4 3 2 5 5.2 6.5-3.2 1.5-4.8 3.5-5.2 6.5-.4-3-2-5-5.2-6.5 3.2-1.5 4.8-3.5 5.2-6.5z" fill="#FFE8A3"/>'
                  '<text x="286" y="296" text-anchor="end" style="font-weight:700;font-size:14px">Ottignies</text></g>')
     parts.append('</svg>')
     return "".join(parts)
 
 COMMUNES = [("Ottignies", "1340"), ("Louvain-la-Neuve", "1348"), ("Wavre", "1300"), ("Rixensart", "1330"),
-            ("Genval", "1332"), ("La Hulpe", "1310"), ("Court-St-Étienne", "1490"), ("Mont-St-Guibert", "1435"),
-            ("Chastre", "1450"), ("Walhain", "1457"), ("Chaumont-Gistoux", "1325"), ("Grez-Doiceau", "1390"),
-            ("Lasne", "1380"), ("Waterloo", "1410"), ("Braine-l'Alleud", "1420"), ("Nivelles", "1400"),
-            ("Genappe", "1470"), ("Villers-la-Ville", "1495"), ("Gembloux", "5030"), ("Jodoigne", "1370")]
+            ("Waterloo", "1410"), ("Braine-l'Alleud", "1420"), ("Nivelles", "1400"), ("Gembloux", "5030"),
+            ("Jodoigne", "1370"), ("Bruxelles", "bxl"), ("Leuven", "leuven"), ("Namur", "namur"), ("Charleroi", "charleroi")]
 
 ZONE = f'''
 <section class="section" id="zone" aria-labelledby="zone-title">
   <div class="container zone__grid">
     <div data-reveal>
       <span class="eyebrow">{ico("route")} Zone d'intervention</span>
-      <h2 class="h2" id="zone-title" style="margin-top:18px">Basés à Ottignies, <em>actifs dans tout le Brabant wallon.</em></h2>
-      <p class="lead" style="margin-top:20px">Nos aide-ménagères travaillent près de chez elles — donc près de chez vous. Moins de route, plus de ponctualité.</p>
+      <h2 class="h2" id="zone-title" style="margin-top:18px">Basés à Ottignies, <em>présents partout en Belgique.</em></h2>
+      <p class="lead" style="margin-top:20px">Notre cœur d'activité, c'est le Brabant wallon et Bruxelles. Mais pour une maison, un bureau ou un restaurant, on se déplace partout en Belgique.</p>
       <form class="zip-check" data-zip>
         {ico("pin")}
         <label class="sr-only" for="zip">Votre code postal</label>
@@ -305,11 +303,11 @@ ZONE = f'''
         <button class="btn btn--plain" type="submit">Vérifier</button>
       </form>
       <div class="zip-result is-idle" aria-live="polite"><span class="zip-result__ico">{ico("pin")}</span><span>Entrez vos 4 chiffres, on vous répond tout de suite.</span></div>
-      <ul class="communes">{"".join(f'<li data-zips="{z}">{n}</li>' for n, z in COMMUNES)}<li>+ alentours</li></ul>
+      <ul class="communes">{"".join(f'<li data-zips="{z}">{n}</li>' for n, z in COMMUNES)}<li>+ partout en Belgique</li></ul>
     </div>
     <div data-reveal="scale" style="--d:.1s">
       <div class="radar"><div class="radar__sweep"></div>{radar_svg()}</div>
-      <div class="radar__legend"><span><i class="hq"></i> Siège Nese Pro</span><span><i></i> Communes desservies</span></div>
+      <div class="radar__legend"><span><i class="hq"></i> Siège Nese Pro</span><span><i></i> Quelques villes desservies</span><span>Et partout en Belgique</span></div>
     </div>
   </div>
 </section>'''
@@ -320,13 +318,15 @@ def U(m):
 
 def render(text):
     text = text.replace("{{CTA}}", CTA).replace("{{ZONE}}", ZONE)
-    text = text.replace("{{PHONE}}", PHONE).replace("{{PHONE_TEL}}", PHONE_TEL).replace("{{EMAIL}}", EMAIL)
+    text = text.replace("{{BA_DIRT}}", (PARTIALS / "ba-dirt.svg").read_text(encoding="utf-8"))
+    text = text.replace("{{PHONE}}", PHONE).replace("{{PHONE_TEL}}", PHONE_TEL).replace("{{EMAIL}}", EMAIL).replace("{{HOURS}}", HOURS)
     text = re.sub(r"\{\{ico:([a-z\-]+)\}\}", lambda m: ico(m.group(1)), text)
     text = re.sub(r"\{\{U:([\w\-]+):(\d+)\}\}", U, text)
     return text
 
 for fname, key, title, desc in PAGES:
     if not (SRC / fname).exists():
+        print("-- source absente :", fname)
         continue
     body = (SRC / fname).read_text(encoding="utf-8")
     html = head(title, desc) + f'\n<body data-page="{key}">\n' + SPRITE + header(key) + \

@@ -5,7 +5,7 @@
       <div>
         <nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a>{{ico:chevron}}<span>Contact</span></nav>
         <h1><span class="split-line"><span>Parlons de</span></span><span class="split-line"><span style="--d:.1s"><em>votre intérieur.</em></span></span></h1>
-        <p class="lead" data-reveal style="--d:.2s">Un devis gratuit, une question, une demande particulière ? Remplissez le formulaire en 1 minute : une vraie personne vous répond sous 24 h.</p>
+        <p class="lead" data-reveal style="--d:.2s">Un devis gratuit, une question, une demande particulière ? Remplissez le formulaire en 1 minute : Jean-Jacques vous répond sous 24 h.</p>
         <div class="page-hero__ctas" data-reveal style="--d:.3s">
           <a class="btn btn--butter" href="#devis">Mon devis gratuit <span class="btn__icon">{{ico:arrow}}</span></a>
           <a class="btn btn--ghost-light" href="tel:{{PHONE_TEL}}">{{ico:phone}} {{PHONE}}</a>
@@ -13,8 +13,8 @@
       </div>
       <div class="page-hero__media" data-reveal="scale" style="--d:.15s">
         <div class="arch"><img src="{{U:photo-1713110824336-f78c320dcf8e:900}}" alt="Plumeau dépoussiérant un plan de travail" fetchpriority="high"></div>
-        <div class="chip-float chip-float--a"><span class="mini-feat__ico">{{ico:clock}}</span><div><b>Réponse sous 24 h</b><span>Du lundi au samedi</span></div></div>
-        <div class="chip-float chip-float--b"><span class="mini-feat__ico">{{ico:lock}}</span><div><b>Sans engagement</b><span>Devis 100 % gratuit</span></div></div>
+        <div class="chip-float chip-float--a"><span class="mini-feat__ico">{{ico:clock}}</span><div><b>Réponse sous 24 h</b><span>Tous les jours, 9 h – 17 h</span></div></div>
+        <div class="chip-float chip-float--b"><span class="mini-feat__ico">{{ico:calendar}}</span><div><b>Démarrage sous 72 h</b><span>Après la visite gratuite</span></div></div>
       </div>
     </div>
   </div>
@@ -33,13 +33,13 @@
           <legend class="sr-only">Service</legend>
           <h3>Quel service vous intéresse&nbsp;?</h3>
           <div class="opt-cards">
-            <div class="opt"><input type="radio" name="w-svc" id="w1" required><label for="w1">{{ico:home}}<b>Ménage régulier</b><span>Hebdo ou bimensuel</span></label></div>
-            <div class="opt"><input type="radio" name="w-svc" id="w2" required><label for="w2">{{ico:sparkle}}<b>Grand nettoyage</b><span>En profondeur</span></label></div>
-            <div class="opt"><input type="radio" name="w-svc" id="w3" required><label for="w3">{{ico:shirt}}<b>Repassage</b><span>À domicile</span></label></div>
-            <div class="opt"><input type="radio" name="w-svc" id="w4" required><label for="w4">{{ico:window}}<b>Vitres</b><span>Intérieur &amp; extérieur</span></label></div>
-            <div class="opt"><input type="radio" name="w-svc" id="w5" required><label for="w5">{{ico:key}}<b>Fin de bail</b><span>Kot, appart, maison</span></label></div>
-            <div class="opt"><input type="radio" name="w-svc" id="w6" required><label for="w6">{{ico:roller}}<b>Après travaux</b><span>Fin de chantier</span></label></div>
-            <div class="opt"><input type="radio" name="w-svc" id="w7" required><label for="w7">{{ico:building}}<b>Bureaux</b><span>&amp; commerces</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w1" required><label for="w1">{{ico:home}}<b>Ménage régulier</b><span>Une fois ou chaque semaine</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w2" required><label for="w2">{{ico:heart}}<b>Ménage seniors</b><span>Pour nos aînés</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w3" required><label for="w3">{{ico:sparkle}}<b>Grand nettoyage</b><span>−20 % la 1re fois</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w4" required><label for="w4">{{ico:window}}<b>Vitres &amp; façades</b><span>Même en hauteur</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w5" required><label for="w5">{{ico:key}}<b>Fin de bail</b><span>ou après travaux</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w6" required><label for="w6">{{ico:building}}<b>Bureaux</b><span>&amp; commerces</span></label></div>
+            <div class="opt"><input type="radio" name="w-svc" id="w7" required><label for="w7">{{ico:store}}<b>Restaurant</b><span>Nettoyage quotidien</span></label></div>
             <div class="opt"><input type="radio" name="w-svc" id="w8" required><label for="w8">{{ico:chat}}<b>Autre</b><span>Une question ?</span></label></div>
           </div>
         </fieldset>
@@ -55,6 +55,7 @@
                 <label class="chip"><input type="radio" name="w-place" required><span>Appartement</span></label>
                 <label class="chip"><input type="radio" name="w-place" required><span>Maison</span></label>
                 <label class="chip"><input type="radio" name="w-place" required><span>Bureau / commerce</span></label>
+                <label class="chip"><input type="radio" name="w-place" required><span>Restaurant</span></label>
               </div>
             </div>
             <div class="field field--boxed">
@@ -66,12 +67,19 @@
               <input id="w-date" type="date">
             </div>
             <div class="field field--full">
-              <span class="label">Fréquence</span>
+              <span class="label">Formule qui vous intéresse</span>
               <div class="chips">
-                <label class="chip"><input type="radio" name="w-freq"><span>Une fois</span></label>
-                <label class="chip"><input type="radio" name="w-freq"><span>Toutes les 2 semaines</span></label>
-                <label class="chip"><input type="radio" name="w-freq" checked><span>Chaque semaine</span></label>
-                <label class="chip"><input type="radio" name="w-freq"><span>À définir ensemble</span></label>
+                <label class="chip"><input type="radio" name="w-formula"><span>Essentielle · 2 h</span></label>
+                <label class="chip"><input type="radio" name="w-formula"><span>Confort · 3 h</span></label>
+                <label class="chip"><input type="radio" name="w-formula"><span>Sérénité · chaque semaine</span></label>
+                <label class="chip"><input type="radio" name="w-formula" checked><span>Je ne sais pas encore</span></label>
+              </div>
+            </div>
+            <div class="field field--full">
+              <span class="label">Produits et matériel</span>
+              <div class="chips">
+                <label class="chip"><input type="radio" name="w-prod" checked><span>J'ai mes produits</span></label>
+                <label class="chip"><input type="radio" name="w-prod"><span>Apportez les vôtres (supplément)</span></label>
               </div>
             </div>
             <div class="field field--boxed field--full"><label for="w-msg">Vos priorités, vos questions (facultatif)</label><textarea id="w-msg" placeholder="ex. 2 enfants, un chat, priorité à la cuisine et aux salles de bain…"></textarea></div>
@@ -96,7 +104,7 @@
                 <label class="chip"><input type="radio" name="w-pref"><span>{{ico:chat}} WhatsApp</span></label>
               </div>
             </div>
-            <label class="check field--full"><input type="checkbox" required><span>J'accepte que Nese Pro utilise ces informations pour me recontacter au sujet de ma demande. *</span></label>
+            <label class="check field--full"><input type="checkbox" required><span>J'accepte que Nese Pro utilise ces informations pour me recontacter au sujet de ma demande, conformément à la <a href="confidentialite.html" style="text-decoration:underline">politique de confidentialité</a>. *</span></label>
           </div>
         </fieldset>
 
@@ -109,7 +117,7 @@
       <div class="form-success" role="status">
         <div class="form-success__icon">{{ico:check}}</div>
         <h3>Demande bien reçue&nbsp;!</h3>
-        <p>Merci ! Un membre de l'équipe Nese Pro vous recontacte sous 24 h pour affiner votre devis — et planifier, si vous le souhaitez, une visite gratuite.</p>
+        <p>Merci ! Nese Pro vous recontacte sous 24 h pour affiner votre devis et planifier, si vous le souhaitez, une visite gratuite.</p>
         <a class="btn btn--butter" href="index.html" style="margin-top:26px">Retour à l'accueil <span class="btn__icon">{{ico:arrow}}</span></a>
       </div>
     </form>
@@ -117,16 +125,15 @@
     <aside class="info-stack" data-reveal style="--d:.1s">
       <a class="info-card" href="tel:{{PHONE_TEL}}"><span class="ico-box">{{ico:phone}}</span><div><small>Appelez-nous</small><b>{{PHONE}}</b></div></a>
       <a class="info-card" href="mailto:{{EMAIL}}"><span class="ico-box">{{ico:mail}}</span><div><small>Écrivez-nous</small><b>{{EMAIL}}</b></div></a>
-      <a class="info-card" href="https://www.google.com/maps/search/?api=1&amp;query=Rue+Achille+Chav%C3%A9e+1+1348+Ottignies-Louvain-la-Neuve" target="_blank" rel="noopener"><span class="ico-box">{{ico:pin}}</span><div><small>Nos bureaux</small><b>Rue Achille Chavée 1</b><br><span class="muted small">1348 Ottignies-Louvain-la-Neuve</span></div></a>
+      <div class="info-card"><span class="ico-box">{{ico:route}}</span><div><small>Zone d'intervention</small><b>Partout en Belgique</b><br><span class="muted small">Au départ d'Ottignies-Louvain-la-Neuve</span></div></div>
       <div class="info-card info-card--pine">
         <small>Horaires du service client</small>
         <div class="hours">
-          <div><span>Lundi – vendredi</span><b>8 h – 18 h</b></div>
-          <div><span>Samedi</span><b>9 h – 13 h</b></div>
-          <div><span>Dimanche</span><b>Fermé</b></div>
+          <div><span>Lundi – vendredi</span><b>9 h – 17 h</b></div>
+          <div><span>Samedi – dimanche</span><b>9 h – 17 h</b></div>
         </div>
       </div>
-      <div class="map"><iframe title="Carte : Nese Pro, Rue Achille Chavée 1, Ottignies-Louvain-la-Neuve" src="https://www.google.com/maps?q=Rue+Achille+Chav%C3%A9e+1,+1348+Ottignies-Louvain-la-Neuve&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+      <div class="info-card"><span class="ico-box">{{ico:users}}</span><div><small>Vous cherchez un emploi ?</small><b><a href="recrutement.html">Voir nos offres</a></b></div></div>
     </aside>
   </div>
 </section>

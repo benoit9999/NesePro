@@ -5,15 +5,15 @@
       <div>
         <nav class="crumbs" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a>{{ico:chevron}}<span>Tarifs</span></nav>
         <h1><span class="split-line"><span>Le juste prix,</span></span><span class="split-line"><span style="--d:.1s"><em>sans petites lignes.</em></span></span></h1>
-        <p class="lead" data-reveal style="--d:.2s">Pas de frais de dossier, pas de déplacement facturé, pas d'engagement de durée. Vous payez les heures prestées, point.</p>
+        <p class="lead" data-reveal style="--d:.2s">Trois formules claires pour les particuliers, des devis sur mesure pour les professionnels. Pas de frais de dossier ni de déplacement, annulation sans frais — et des tarifs qui restent négociables.</p>
         <div class="page-hero__ctas" data-reveal style="--d:.3s">
-          <a class="btn btn--butter" href="#simulateur">Estimer mon prix <span class="btn__icon">{{ico:arrow}}</span></a>
+          <a class="btn btn--butter" href="#simu">Trouver ma formule <span class="btn__icon">{{ico:arrow}}</span></a>
           <a class="btn btn--ghost-light" href="contact.html">Devis personnalisé</a>
         </div>
       </div>
       <div class="page-hero__media" data-reveal="scale" style="--d:.15s">
         <div class="arch"><img src="{{U:photo-1563453392212-326f5e854473:900}}" alt="Vaporisateur jaune sur fond menthe" fetchpriority="high"></div>
-        <div class="chip-float chip-float--a"><span class="mini-feat__ico">{{ico:euro}}</span><div><b>Dès 27 € / heure</b><span>Formule hebdomadaire</span></div></div>
+        <div class="chip-float chip-float--a"><span class="mini-feat__ico">{{ico:euro}}</span><div><b>Dès 55 € la visite</b><span>2 heures de ménage</span></div></div>
         <div class="chip-float chip-float--b"><span class="mini-feat__ico">{{ico:gift}}</span><div><b>−20 %</b><span>sur le 1er grand nettoyage</span></div></div>
       </div>
     </div>
@@ -26,67 +26,59 @@
     <div class="section-head">
       <div class="section-head__text" data-reveal>
         <span class="eyebrow">{{ico:sparkle}} Simulateur</span>
-        <h2 class="h2" id="sim-title">Estimez votre prix <em>en 30 secondes.</em></h2>
+        <h2 class="h2" id="sim-title">Trouvez votre formule <em>en 30 secondes.</em></h2>
       </div>
-      <p class="lead" data-reveal style="--d:.1s;max-width:420px">Jouez avec les options : l'estimation se met à jour en direct. Le prix final est confirmé après un court échange.</p>
+      <p class="lead" data-reveal style="--d:.1s;max-width:420px">Décrivez votre logement : on vous propose la formule adaptée. Le prix final est confirmé après la visite gratuite.</p>
     </div>
 
-    <form class="sim" id="simulateur" onsubmit="return false" aria-label="Simulateur de prix">
+    <form class="sim" id="simulateur" onsubmit="return false" aria-label="Simulateur de formule">
       <div class="sim__panel" data-reveal>
         <div class="sim__group">
           <h3><span class="n">1</span> Votre logement</h3>
           <div class="opt-cards">
-            <div class="opt"><input type="radio" name="home" id="h-kot" value="kot"><label for="h-kot">{{ico:key}}<b>Kot / studio</b><span>≈ 20 m²</span></label></div>
+            <div class="opt"><input type="radio" name="home" id="h-kot" value="kot"><label for="h-kot">{{ico:key}}<b>Kot / studio</b><span>≈ 25 m²</span></label></div>
             <div class="opt"><input type="radio" name="home" id="h-app" value="appart" checked><label for="h-app">{{ico:building}}<b>Appartement</b><span>≈ 70 m²</span></label></div>
-            <div class="opt"><input type="radio" name="home" id="h-mai" value="maison"><label for="h-mai">{{ico:home}}<b>Maison</b><span>≈ 130 m²</span></label></div>
-            <div class="opt"><input type="radio" name="home" id="h-vil" value="villa"><label for="h-vil">{{ico:sofa}}<b>Grande maison</b><span>200 m² et +</span></label></div>
+            <div class="opt"><input type="radio" name="home" id="h-mai" value="maison"><label for="h-mai">{{ico:home}}<b>Maison</b><span>≈ 120 m²</span></label></div>
+            <div class="opt"><input type="radio" name="home" id="h-vil" value="villa"><label for="h-vil">{{ico:sofa}}<b>Grande maison</b><span>180 m² et +</span></label></div>
           </div>
           <div style="margin-top:26px">
             <label class="label" for="sim-surface" style="font-size:14px;font-weight:500">Surface habitable</label>
             <div class="range-row"><input class="range" type="range" id="sim-surface" min="15" max="300" step="5" value="70"><output id="sim-surface-out">70 m²</output></div>
             <div class="range-scale"><span>15 m²</span><span>150 m²</span><span>300 m²</span></div>
           </div>
-          <div class="inline-row" style="margin-top:12px">
-            <span>Salles de bain / salles d'eau</span>
-            <div class="stepper"><button type="button" data-step-btn="-1" aria-label="Moins">−</button><output id="sim-baths-out">1</output><input type="hidden" id="sim-baths" value="1"><button type="button" data-step-btn="1" aria-label="Plus">+</button></div>
-          </div>
         </div>
 
         <div class="sim__group">
           <h3><span class="n">2</span> Fréquence</h3>
-          <div class="opt-cards opt-cards--3">
-            <div class="opt"><input type="radio" name="freq" id="f-once" value="once"><label for="f-once">{{ico:sparkle}}<b>Une fois</b><span>32 € / heure</span></label></div>
-            <div class="opt"><input type="radio" name="freq" id="f-bi" value="bi"><label for="f-bi">{{ico:calendar}}<b>Toutes les 2 sem.</b><span>29 € / heure</span></label><span class="save">−9 %</span></div>
-            <div class="opt"><input type="radio" name="freq" id="f-w" value="weekly" checked><label for="f-w">{{ico:refresh}}<b>Chaque semaine</b><span>27 € / heure</span></label><span class="save">−16 %</span></div>
+          <div class="opt-cards opt-cards--2">
+            <div class="opt"><input type="radio" name="freq" id="f-once" value="once"><label for="f-once">{{ico:sparkle}}<b>Une visite</b><span>Quand vous en avez besoin</span></label></div>
+            <div class="opt"><input type="radio" name="freq" id="f-w" value="weekly" checked><label for="f-w">{{ico:refresh}}<b>Chaque semaine</b><span>Formule mensuelle</span></label></div>
           </div>
         </div>
 
         <div class="sim__group">
-          <h3><span class="n">3</span> Options</h3>
+          <h3><span class="n">3</span> Vos besoins en plus</h3>
           <div class="toggles">
-            <label class="tgl"><span>Repassage<small>+ 1 h</small></span><input type="checkbox" data-hours="1"><span class="sw"></span></label>
-            <label class="tgl"><span>Vitres intérieures<small>+ 1 h</small></span><input type="checkbox" data-hours="1"><span class="sw"></span></label>
-            <label class="tgl"><span>Intérieur du four<small>+ 30 min</small></span><input type="checkbox" data-hours=".5"><span class="sw"></span></label>
-            <label class="tgl"><span>Intérieur du frigo<small>+ 30 min</small></span><input type="checkbox" data-hours=".5"><span class="sw"></span></label>
-            <label class="tgl"><span>Placards &amp; armoires<small>+ 1 h</small></span><input type="checkbox" data-hours="1"><span class="sw"></span></label>
-            <label class="tgl"><span>Animaux à la maison<small>+ 30 min</small></span><input type="checkbox" data-hours=".5"><span class="sw"></span></label>
+            <label class="tgl"><span>Repassage<small>prend du temps sur la visite</small></span><input type="checkbox" data-hours="1"><span class="sw"></span></label>
+            <label class="tgl"><span>Vitres intérieures<small>prend du temps sur la visite</small></span><input type="checkbox" data-hours="1"><span class="sw"></span></label>
+            <label class="tgl"><span>Four et frigo<small>prend du temps sur la visite</small></span><input type="checkbox" data-hours=".5"><span class="sw"></span></label>
+            <label class="tgl"><span>Produits apportés par Nese Pro<small>avec supplément</small></span><input type="checkbox" id="sim-products"><span class="sw"></span></label>
           </div>
         </div>
       </div>
 
       <aside class="sim__result" data-reveal style="--d:.1s" aria-live="polite">
-        <span class="eyebrow">{{ico:euro}} Votre estimation</span>
-        <p style="color:rgba(255,255,255,.65);font-size:15px;margin-bottom:6px">Prix par passage</p>
-        <div class="sim__big"><span id="sim-price">0</span><small>€ TVAC</small></div>
+        <span class="eyebrow">{{ico:euro}} Votre formule</span>
+        <p class="sim__formula" id="sim-formula">Sérénité</p>
+        <div class="sim__big"><span id="sim-price">220</span><small id="sim-unit">€ / mois</small></div>
         <div class="sim__lines">
-          <div><span>Fréquence</span><b id="sim-freq">—</b></div>
-          <div><span>Durée estimée</span><b id="sim-hours">—</b></div>
-          <div><span>Tarif horaire</span><b id="sim-rate">—</b></div>
-          <div><span>Budget mensuel</span><b id="sim-month">—</b></div>
-          <div><span>Économie vs ponctuel</span><b id="sim-save">—</b></div>
+          <div><span>Temps estimé par visite</span><b id="sim-hours">—</b></div>
+          <div><span>Ce que comprend la formule</span><b id="sim-detail">—</b></div>
+          <div><span>Produits et matériel</span><b id="sim-prod">Les vôtres</b></div>
         </div>
-        <a class="btn btn--butter btn--block" href="contact.html">Recevoir ce devis <span class="btn__icon">{{ico:arrow-ur}}</span></a>
-        <p class="sim__fine">Estimation indicative pour un logement standard. Le prix définitif est confirmé gratuitement après un court échange avec notre équipe.</p>
+        <p class="sim__nego">{{ico:chat}} Tarif négociable : parlons-en lors de la visite gratuite.</p>
+        <a class="btn btn--butter btn--block" href="contact.html">Recevoir mon devis <span class="btn__icon">{{ico:arrow-ur}}</span></a>
+        <p class="sim__fine">Estimation indicative pour un logement standard. Le prix définitif est confirmé gratuitement, après une courte visite.</p>
       </aside>
     </form>
   </div>
@@ -99,7 +91,7 @@
       <div class="section-head__text">
         <span class="eyebrow">{{ico:euro}} Formules</span>
         <h2 class="h2" id="price-title">Choisissez votre rythme, <em>on s'occupe du reste.</em></h2>
-        <p class="lead">Déplacement, assurance et suivi compris. Vous ne payez que les heures prestées.</p>
+        <p class="lead">Pas de frais de dossier ni de déplacement. Vos produits, ou les nôtres moyennant un petit supplément.</p>
       </div>
       <div class="toggle" data-toggle role="group" aria-label="Type de client">
         <span class="toggle__pill"></span>
@@ -110,82 +102,82 @@
     <div class="plans-wrap">
       <div class="plans" id="plans-part">
         <article class="plan" data-reveal>
-          <div class="plan__name">Ponctuel</div>
-          <p class="plan__desc">Un coup de frais avant une réception, un retour de vacances…</p>
-          <div><span class="plan__from">À partir de</span><div class="plan__price">32<sup>€</sup><small>/ heure</small></div></div>
-          <ul><li>{{ico:check}} Minimum 3 heures</li><li>{{ico:check}} Matériel professionnel inclus</li><li>{{ico:check}} Idéal pour un besoin unique</li></ul>
+          <div class="plan__name">Essentielle</div>
+          <p class="plan__desc">Une visite de ménage, pour un studio ou un appartement.</p>
+          <div><span class="plan__from">2 heures de ménage</span><div class="plan__price">55<sup>€</sup><small>/ visite</small></div></div>
+          <ul><li>{{ico:check}} 2 heures de nettoyage</li><li>{{ico:check}} Pièces de vie, cuisine et salle de bain</li><li>{{ico:check}} Vos produits, ou les nôtres (supplément)</li></ul>
           <a class="btn btn--ghost-light" href="contact.html">Réserver <span>{{ico:arrow}}</span></a>
         </article>
         <article class="plan plan--featured" data-reveal style="--d:.08s">
-          <div class="plan__name">Chaque semaine <span class="badge">{{ico:star}} Le plus choisi</span></div>
+          <div class="plan__name">Sérénité <span class="badge">{{ico:star}} Chaque semaine</span></div>
           <p class="plan__desc">Une maison toujours nette, sans même y penser.</p>
-          <div><span class="plan__from">À partir de</span><div class="plan__price">27<sup>€</sup><small>/ heure</small></div></div>
-          <ul><li>{{ico:check}} Aide-ménagère attitrée</li><li>{{ico:check}} Créneau fixe réservé pour vous</li><li>{{ico:check}} Pause vacances sans frais</li><li>{{ico:check}} Repassage possible pendant le passage</li></ul>
-          <a class="btn" href="contact.html">Je choisis cette formule <span class="btn__icon">{{ico:arrow-ur}}</span></a>
+          <div><span class="plan__from">4 visites de 2 h par mois</span><div class="plan__price">220<sup>€</sup><small>/ mois</small></div></div>
+          <ul><li>{{ico:check}} Un passage chaque semaine</li><li>{{ico:check}} Toujours la même aide-ménagère</li><li>{{ico:check}} Créneau fixe réservé pour vous</li><li>{{ico:check}} Repassage possible pendant le passage</li></ul>
+          <a class="btn" href="contact.html">Je choisis Sérénité <span class="btn__icon">{{ico:arrow-ur}}</span></a>
         </article>
         <article class="plan" data-reveal style="--d:.16s">
-          <div class="plan__name">Toutes les 2 semaines</div>
-          <p class="plan__desc">Le bon équilibre pour un entretien régulier.</p>
-          <div><span class="plan__from">À partir de</span><div class="plan__price">29<sup>€</sup><small>/ heure</small></div></div>
-          <ul><li>{{ico:check}} Aide-ménagère attitrée</li><li>{{ico:check}} Créneau fixe</li><li>{{ico:check}} Report gratuit 48 h avant</li></ul>
+          <div class="plan__name">Confort</div>
+          <p class="plan__desc">Plus de temps, pour un grand logement ou un ménage plus poussé.</p>
+          <div><span class="plan__from">3 heures de ménage</span><div class="plan__price">80<sup>€</sup><small>/ visite</small></div></div>
+          <ul><li>{{ico:check}} 3 heures de nettoyage</li><li>{{ico:check}} Idéal pour une maison</li><li>{{ico:check}} Repassage ou vitres intérieures possibles</li></ul>
           <a class="btn btn--ghost-light" href="contact.html">Réserver <span>{{ico:arrow}}</span></a>
         </article>
       </div>
       <div class="plans" id="plans-pro" hidden>
         <article class="plan">
-          <div class="plan__name">Bureaux</div>
-          <p class="plan__desc">PME, indépendants, espaces de coworking.</p>
-          <div><span class="plan__from">À partir de</span><div class="plan__price">29<sup>€</sup><small>HTVA / h</small></div></div>
-          <ul><li>{{ico:check}} Open spaces et salles de réunion</li><li>{{ico:check}} Sanitaires et cuisine</li><li>{{ico:check}} Avant ou après les heures de bureau</li></ul>
+          <div class="plan__name">Bureaux &amp; commerces</div>
+          <p class="plan__desc">PME, indépendants, cabinets, boutiques.</p>
+          <div><span class="plan__from">Tarif au m²</span><div class="plan__price plan__price--text">Sur devis</div></div>
+          <ul><li>{{ico:check}} Un prix fixe par passage, pas à l'heure</li><li>{{ico:check}} Sanitaires, cuisine et accueil</li><li>{{ico:check}} Avant ou après vos heures d'ouverture</li></ul>
           <a class="btn btn--ghost-light" href="contact.html">Demander un devis <span>{{ico:arrow}}</span></a>
         </article>
         <article class="plan plan--featured">
-          <div class="plan__name">Commerces &amp; cabinets <span class="badge">{{ico:sparkle}} Sur mesure</span></div>
-          <p class="plan__desc">Cabinets médicaux, salons, boutiques, showrooms.</p>
-          <div><span class="plan__from">À partir de</span><div class="plan__price">31<sup>€</sup><small>HTVA / h</small></div></div>
-          <ul><li>{{ico:check}} Protocoles d'hygiène renforcés</li><li>{{ico:check}} Vitrine et accueil inclus</li><li>{{ico:check}} Interlocuteur dédié</li><li>{{ico:check}} Contrat flexible, sans durée imposée</li></ul>
-          <a class="btn" href="contact.html">Parler à un conseiller <span class="btn__icon">{{ico:arrow-ur}}</span></a>
+          <div class="plan__name">Restaurants <span class="badge">{{ico:sparkle}} Sur mesure</span></div>
+          <p class="plan__desc">Salle, cuisine et sanitaires, nettoyés chaque jour.</p>
+          <div><span class="plan__from">À l'heure, prix négocié</span><div class="plan__price plan__price--text">Sur devis</div></div>
+          <ul><li>{{ico:check}} Nettoyage quotidien</li><li>{{ico:check}} Intervention tôt le matin ou la nuit</li><li>{{ico:check}} Tout est prêt avant l'ouverture</li><li>{{ico:check}} Un interlocuteur unique</li></ul>
+          <a class="btn" href="contact.html">Parler à Jean-Jacques <span class="btn__icon">{{ico:arrow-ur}}</span></a>
         </article>
         <article class="plan">
-          <div class="plan__name">Copropriétés</div>
-          <p class="plan__desc">Halls, cages d'escalier et communs d'immeubles.</p>
-          <div><span class="plan__from">À partir de</span><div class="plan__price">149<sup>€</sup><small>/ mois</small></div></div>
-          <ul><li>{{ico:check}} Halls, escaliers et ascenseurs</li><li>{{ico:check}} Sortie des poubelles</li><li>{{ico:check}} Rapport de passage au syndic</li></ul>
+          <div class="plan__name">Immeubles</div>
+          <p class="plan__desc">Halls, cages d'escalier, communs et vitres.</p>
+          <div><span class="plan__from">Contrat régulier</span><div class="plan__price plan__price--text">Sur devis</div></div>
+          <ul><li>{{ico:check}} Halls, escaliers et ascenseurs</li><li>{{ico:check}} Vitres et façades, même en hauteur</li><li>{{ico:check}} Partout en Belgique</li></ul>
           <a class="btn btn--ghost-light" href="contact.html">Demander un devis <span>{{ico:arrow}}</span></a>
         </article>
       </div>
     </div>
-    <p class="pricing-note">{{ico:sparkle}} Prix TVAC pour les particuliers, HTVA pour les professionnels · Devis gratuit · Aucun frais de dossier</p>
+    <p class="pricing-note">{{ico:sparkle}} Tarifs négociables · Devis et visite gratuits · Annulation sans frais</p>
   </div>
 </section>
 
-<!-- ===================== FORFAITS ===================== -->
+<!-- ===================== PRESTATIONS PONCTUELLES ===================== -->
 <section class="section" aria-labelledby="forf-title">
   <div class="container">
     <div class="section-head">
       <div class="section-head__text" data-reveal>
-        <span class="eyebrow">{{ico:gift}} Forfaits</span>
-        <h2 class="h2" id="forf-title">Prestations ponctuelles, <em>prix fixés d'avance.</em></h2>
+        <span class="eyebrow">{{ico:gift}} Prestations ponctuelles</span>
+        <h2 class="h2" id="forf-title">Pour les grands moments, <em>un devis sur mesure.</em></h2>
       </div>
-      <p class="lead" data-reveal style="--d:.1s;max-width:420px">Pour les grands moments : déménagement, fin de chantier, changement de saison. Le prix est fixé avant de commencer.</p>
+      <p class="lead" data-reveal style="--d:.1s;max-width:420px">Déménagement, fin de chantier, changement de saison : chaque lieu est différent. On passe voir, puis on vous donne un prix fixe avant de commencer.</p>
     </div>
     <div class="forfaits">
-      <article class="forfait" data-reveal><span class="ico-box">{{ico:sparkle}}</span><h3>Grand nettoyage</h3><p>Appartement ou maison, du sol au plafond, recoins et placards compris.</p><div class="forfait__price">Dès<b>199 €</b></div></article>
-      <article class="forfait" data-reveal style="--d:.06s"><span class="ico-box">{{ico:key}}</span><h3>Fin de bail</h3><p>Kot ou studio prêt pour l'état des lieux. Appartements et maisons sur devis.</p><div class="forfait__price">Kot dès<b>129 €</b></div></article>
-      <article class="forfait" data-reveal style="--d:.12s"><span class="ico-box">{{ico:window}}</span><h3>Vitres</h3><p>Intérieur et extérieur, châssis et appuis compris, jusqu'à 10 fenêtres.</p><div class="forfait__price">Dès<b>69 €</b></div></article>
-      <article class="forfait" data-reveal style="--d:.18s"><span class="ico-box">{{ico:roller}}</span><h3>Après travaux</h3><p>Poussière fine, traces de chantier, sols et sanitaires : prêt à emménager.</p><div class="forfait__price">Dès<b>249 €</b></div></article>
+      <article class="forfait" data-reveal><span class="ico-box">{{ico:sparkle}}</span><h3>Grand nettoyage</h3><p>Appartement ou maison, du sol au plafond, recoins et placards compris.</p><div class="forfait__price">Sur devis<b>−20 % la 1re fois</b></div></article>
+      <article class="forfait" data-reveal style="--d:.06s"><span class="ico-box">{{ico:key}}</span><h3>Fin de bail</h3><p>Kot, studio, appartement ou maison prêt pour l'état des lieux.</p><div class="forfait__price">Prix fixe<b>Sur devis</b></div></article>
+      <article class="forfait" data-reveal style="--d:.12s"><span class="ico-box">{{ico:window}}</span><h3>Vitres &amp; façades</h3><p>Intérieur, extérieur, vérandas et façades, même en hauteur.</p><div class="forfait__price">Prix fixe<b>Sur devis</b></div></article>
+      <article class="forfait" data-reveal style="--d:.18s"><span class="ico-box">{{ico:roller}}</span><h3>Après travaux</h3><p>Poussière fine, traces de chantier, sols et sanitaires : prêt à emménager.</p><div class="forfait__price">Prix fixe<b>Sur devis</b></div></article>
     </div>
 
     <div style="margin-top:clamp(64px,8vw,110px)" data-reveal>
       <span class="eyebrow">{{ico:check}} Toujours inclus</span>
       <h2 class="h2" style="margin-top:18px">Ce que vous <em>ne paierez jamais en plus.</em></h2>
       <ul class="included">
-        <li><span class="tick">{{ico:check}}</span>Déplacement dans le Brabant wallon</li>
-        <li><span class="tick">{{ico:check}}</span>Assurance RC professionnelle</li>
-        <li><span class="tick">{{ico:check}}</span>Aide-ménagère attitrée</li>
-        <li><span class="tick">{{ico:check}}</span>Visite de découverte gratuite</li>
-        <li><span class="tick">{{ico:check}}</span>Garantie satisfaction 48 h</li>
-        <li><span class="tick">{{ico:check}}</span>Facture mensuelle claire</li>
+        <li><span class="tick">{{ico:check}}</span>Le déplacement</li>
+        <li><span class="tick">{{ico:check}}</span>L'assurance RC professionnelle</li>
+        <li><span class="tick">{{ico:check}}</span>Une aide-ménagère attitrée</li>
+        <li><span class="tick">{{ico:check}}</span>La visite gratuite avant de commencer</li>
+        <li><span class="tick">{{ico:check}}</span>La garantie satisfaction 48 h</li>
+        <li><span class="tick">{{ico:check}}</span>L'annulation d'un passage</li>
       </ul>
     </div>
   </div>
@@ -204,11 +196,13 @@
       </div>
     </div>
     <div data-acc="single" data-reveal style="--d:.1s">
-      <div class="acc is-open" data-acc-item><button class="acc__head" data-acc-head>Le devis est-il vraiment gratuit ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Oui, toujours. Le devis, la visite de découverte et les conseils sont offerts, sans aucun engagement de votre part.</p></div></div></div>
-      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Y a-t-il un minimum d'heures ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Pour un ménage régulier, le minimum est de 2 heures par passage. Pour une prestation ponctuelle, il est de 3 heures.</p></div></div></div>
-      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Les prix incluent-ils la TVA ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Les prix affichés pour les particuliers sont TVAC. Les tarifs professionnels sont indiqués HTVA.</p></div></div></div>
-      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Comment se passe la facturation ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Vous recevez une facture mensuelle détaillée, payable par virement ou par domiciliation. Aucun paiement en liquide à prévoir.</p></div></div></div>
-      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Et si je dois annuler un passage ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Jusqu'à 48 h avant : c'est gratuit. En dessous, le passage peut être facturé — mais on reste toujours arrangeants en cas d'imprévu.</p></div></div></div>
+      <div class="acc is-open" data-acc-item><button class="acc__head" data-acc-head>Le devis est-il vraiment gratuit ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Oui, toujours. Le devis et la visite avant de commencer sont offerts, sans aucun engagement de votre part.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Y a-t-il un minimum par visite ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Oui : une visite chez un particulier dure au minimum 2 heures (formule Essentielle).</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Les prix sont-ils négociables ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Oui. Nos formules donnent une base claire, mais pour un contrat régulier, un grand logement ou un local professionnel, on en discute ensemble.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Pourquoi les bureaux sont-ils facturés au m² ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Parce que vous payez un résultat, pas un chronomètre : un bureau propre au même prix, que le passage dure 40 minutes ou une heure. Les restaurants, nettoyés chaque jour, sont facturés à l'heure, à un prix négocié ensemble.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Qui fournit les produits ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Par défaut, nous utilisons vos produits et votre matériel. Si vous préférez que l'on apporte les nôtres, un petit supplément est ajouté.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Comment se passent l'annulation et le paiement ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Un passage annulé n'est pas facturé : prévenez-nous simplement le plus tôt possible. Le paiement se fait sur facture, par virement, ou en espèces si vous préférez.</p></div></div></div>
+      <div class="acc" data-acc-item><button class="acc__head" data-acc-head>Acceptez-vous les titres-services ?<span class="acc__icon">{{ico:plus}}</span></button><div class="acc__panel"><div><p>Non : Nese Pro est une société de nettoyage, pas une entreprise titres-services. Vous recevez une facture claire, et nous pouvons intervenir rapidement partout en Belgique.</p></div></div></div>
     </div>
   </div>
 </section>
